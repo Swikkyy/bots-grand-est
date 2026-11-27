@@ -96,6 +96,28 @@ def build_business(brief):
     return embeds
 
 
+def build_composants(brief):
+    items = brief.get("composants") or []
+    if not items:
+        return []
+    from analyst.pedagogy import fmt_num
+    lines = []
+    for c in items[:8]:
+        bits = []
+        if c.get("price_eur") is not None:
+            bits.append(f"**{fmt_num(c['price_eur'], 2)} €**" + (f" (-{c['discount_pct']:.0f} %)" if c.get("discount_pct") else ""))
+        if c.get("quantity"):
+            bits.append(f"lot de {c['quantity']}")
+        if c.get("price_per_gb"):
+            bits.append(f"{fmt_num(c['price_per_gb'], 3)} €/Go")
+        if c.get("fleet_models"):
+            bits.append("flotte pro : " + ", ".join(c["fleet_models"][:3]))
+        lines.append(f"`{c['score']}/10` **{c['component']}** · {c['condition']} · [{cut(c['title'], 85)}]({c['url']})\n  " +
+                     (" · ".join(bits) if bits else cut(c["source"], 40)))
+    return [{"title": "🔧 Composants & pièces — occasion / reconditionné", "color": 0x1ABC9C,
+             "description": fit_lines(lines), "footer": {"text": "Détails et raisons du score : data/processed_brief.json"}}]
+
+
 def build_tech(brief):
     labels = {"cyber": ("🔐 Radar Cyber", RED), "hardware": ("💻 Hardware & OS", BLUE), "ia": ("🤖 IA & Innovation", BLUE)}
     embeds = []
@@ -133,7 +155,7 @@ def build_bourse(brief):
 
 def build_brief_embeds(brief, now, manager_errors):
     embeds = [build_header(brief, now)]
-    for name, fn in (("business", build_business), ("tech", build_tech), ("bourse", build_bourse)):
+    for name, fn in (("business", build_business), ("composants", build_composants), ("tech", build_tech), ("bourse", build_bourse)):
         try:
             embeds += fn(brief)
         except Exception as exc:  # noqa: BLE001
