@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.0",
+  "worker": "worker_pc_grand_est",
+  "category": "business_pc",
+  "description": "Opportunités de reprise/rachat de PC dans le Grand Est",
+  "generated_at": "2026-11-27T21:20:55+01:00",
+  "duration_s": 9.1,
+  "status": "ok",
+  "errors": [],
+  "items": [
+    {
+      "id": "a4e7031b2dd3d0ab",
+      "title": "AX'CEPT — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602264670",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Charmont-sous-Barbuise (10) · activité détectée: ingénierie",
+      "published_at": "2026-11-25",
+      "region": "Aube (10)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "AX'CEPT",
+        "ville": "Charmont-sous-Barbuise",
+        "departement": "10",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "ingénierie"
+        ],
+        "tribunal": "Greffe du Tribunal de Commerce de Troyes"
+      }
+    },
+    {
+      "id": "49d058406dfeb588",
+      "title": "DELTA AUBE — Redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602264672",
+      "source": "BODACC",
+      "summary": "Redressement judiciaire · Lavau (10) · activité détectée: conseil",
+      "published_at": "2026-11-25",
+      "region": "Aube (10)",
+      "tags": [
+        "bodacc",
+        "redressement judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "DELTA AUBE",
+        "ville": "Lavau",
+        "departement": "10",
+        "procedure": "Redressement judiciaire",
+        "activite": [
+          "conseil"
+        ],
+        "tribunal": "Greffe du Tribunal de Commerce de Troyes"
+      }
+    },
+    {
+      "id": "07029ed647ca1d0f",
+      "title": "elite carte grise — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602264682",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Orvilliers-Saint-Julien (10) · activité détectée: bureau",
+      "published_at": "2026-11-25",
+      "region": "Aube (10)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "elite carte grise",
+        "ville": "Orvilliers-Saint-Julien",
+        "departement": "10",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "bureau"
+        ],
+        "tribunal": "Greffe du Tribunal de Commerce de Troyes"
+      }
+    },
+    {
+      "id": "8429cd007d20dbce",
+      "title": "213th — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602283966",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Longwy (54) · activité détectée: conseil",
+      "published_at": "2026-11-27",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "213th",
+        "ville": "Longwy",
+        "departement": "54",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "conseil"
+        ],
+        "tribunal": "Greffe du Tribunal de Commerce de Briey"
+      }
+    },
+    {
+      "id": "fb90a3f6f793a0c2",
+      "title": "ECO XPO — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602272801",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Nancy (54) · activité détectée: informatique, logiciel, numérique",
+      "published_at": "2026-11-26",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "ECO XPO",
+        "ville": "Nancy",
+        "departement": "54",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "informatique",
+          "logiciel",
+          "numérique"
+        ],
+        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+      }
+    },
+    {
+      "id": "5cc105146f64b07c",
+      "title": "ATLAS TELECOM — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602272800",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Ludres (54) · activité détectée: telecom",
+      "published_at": "2026-11-26",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "ATLAS TELECOM",
+        "ville": "Ludres",
+        "departement": "54",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "telecom"
+        ],
+        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+      }
+    },
+    {
+      "id": "bf2e991399339d76",
+      "title": "KBRESILIENCE — Redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602284109",
+      "source": "BODACC",
+      "summary": "Redressement judiciaire · OBERNAI (67) · activité détectée: conseil, formation",
+      "published_at": "2026-11-27",
+      "region": "Bas-Rhin (67)",
+      "tags": [
+        "bodacc",
+        "redressement judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "KBRESILIENCE",
+        "ville": "OBERNAI",
+        "departement": "67",
+        "procedure": "Redressement judiciaire",
+        "activite": [
+          "conseil",
+          "formation"
+        ],
+        "tribunal": "Greffe du Tribunal Judiciaire de Saverne"
+      }
+    },
+    {
+      "id": "2a5d2cf16f8d6796",
+      "title": "C-ASAP — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602284112",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · STRASBOURG (67) · activité détectée: conseil",
+      "published_at": "2026-11-27",
+      "region": "Bas-Rhin (67)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "C-ASAP",
+        "ville": "STRASBOURG",
+        "departement": "67",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "conseil"
+        ],
+        "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
+      }
+    },
+    {
+      "id": "00b7819761a6d9a2",
+      "title": "M.T.C. — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602284116",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · MITTELHAUSBERGEN (67) · activité détectée: conseil",
+      "published_at": "2026-11-27",
+      "region": "Bas-Rhin (67)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "M.T.C.",
+        "ville": "MITTELHAUSBERGEN",
+        "departement": "67",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "conseil"
+        ],
+        "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
+      }
+    },
+    {
+      "id": "c48629a76dd4b28d",
+      "title": "GOBABYGYM — Redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602266080",
+      "source": "BODACC",
+      "summary": "Redressement judiciaire · WILLGOTTHEIM (67) · activité détectée: conseil",
+      "published_at": "2026-11-25",
+      "region": "Bas-Rhin (67)",
+      "tags": [
+        "bodacc",
+        "redressement judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "GOBABYGYM",
+        "ville": "WILLGOTTHEIM",
+        "departement": "67",
+        "procedure": "Redressement judiciaire",
+        "activite": [
+          "conseil"
+        ],
+        "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
+      }
+    },
+    {
+      "id": "d1d13d6ee12fe98b",
+      "title": "ZN telecom — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602266562",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Epinal (88) · activité détectée: telecom",
+      "published_at": "2026-11-25",
+      "region": "Vosges (88)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "ZN telecom",
+        "ville": "Epinal",
+        "departement": "88",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "telecom"
+        ],
+        "tribunal": "Greffe du Tribunal de Commerce d'Epinal"
+      }
+    },
+    {
+      "id": "a1a76eadb3459d18",
+      "title": "BLAUDEZ, Mickaël, Jean — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602266548",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Fraize (88) · activité détectée: logiciel",
+      "published_at": "2026-11-25",
+      "region": "Vosges (88)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "BLAUDEZ, Mickaël, Jean",
+        "ville": "Fraize",
+        "departement": "88",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "logiciel"
+        ],
+        "tribunal": "Greffe du Tribunal de Commerce d'Epinal"
+      }
+    },
+    {
+      "id": "39ede99d381d6336",
+      "title": "Mulhouse. SACM : 40 ans après, la fin de la branche textile reste « un traumatisme » pour André Thévenot - L'Alsace",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWRSYzRpNFY0WW5UUXE5eFA3RHdtemR4djRhdDhTamxOVzBobnVZa0RiSnMwbHlTWExqbUhwLXlPU3BCbFBwTVpUZmtiYUJlWEJSVDZQcGJ5MEFIMC1wbmYxZDVHNHdoeEdZd21TMDJ0LV9vRHJWMDFfaGsxZmRFN3R2YklJUk5rZXNVcEpHa1pqT0czUTZkYmlFaEVqdXFxSjJaQXl5WXNPR041ZEp0d3dsOVdGU2tuS0lZb0pmNGtMQkNMcTZlbnFn?oc=5",
+      "source": "RSS · L'Alsace",
+      "summary": "Mulhouse. SACM : 40 ans après, la fin de la branche textile reste « un traumatisme » pour André Thévenot L'Alsace",
+      "published_at": "2026-11-21T06:30:00+00:00",
+      "region": "Haut-Rhin (68)",
+      "tags": [
+        "rss",
+        "presse"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "news",
+        "organisme": "L'Alsace",
+        "departement": "68"
+      }
+    }
+  ]
+}

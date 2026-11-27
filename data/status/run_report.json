@@ -1,0 +1,49 @@
+{
+  "started_at": "2026-11-27T21:20:46+01:00",
+  "finished_at": "2026-11-27T21:20:55+01:00",
+  "results": [
+    {
+      "worker": "worker_bourse",
+      "script": "workers/worker_bourse.py",
+      "status": "ok",
+      "returncode": 0,
+      "n_items": 6,
+      "errors": [],
+      "stderr_tail": "",
+      "duration_s": 2.1
+    },
+    {
+      "worker": "worker_encheres_it",
+      "script": "workers/worker_encheres_it.py",
+      "status": "partial",
+      "returncode": 0,
+      "n_items": 16,
+      "errors": [
+        "Scraping Interencheres: 403 Client Error: Forbidden for url: https://www.interencheres.com/materiel-informatique/",
+        "Scraping Agorastore: 404 Client Error: Not Found for url: https://www.agorastore.fr/fr/recherche?term=ordinateur+portable"
+      ],
+      "stderr_tail": "[WARN][worker_encheres_it] Scraping Interencheres: 403 Client Error: Forbidden for url: https://www.interencheres.com/materiel-informatique/\n[WARN][worker_encheres_it] Scraping Agorastore: 404 Client Error: Not Found for url: https://www.agorastore.fr/fr/recherche?term=ordinateur+portable\n",
+      "duration_s": 4.7
+    },
+    {
+      "worker": "worker_pc_grand_est",
+      "script": "workers/worker_pc_grand_est.py",
+      "status": "ok",
+      "returncode": 0,
+      "n_items": 13,
+      "errors": [],
+      "stderr_tail": "",
+      "duration_s": 9.3
+    },
+    {
+      "worker": "worker_tech_cyber",
+      "script": "workers/worker_tech_cyber.py",
+      "status": "ok",
+      "returncode": 0,
+      "n_items": 50,
+      "errors": [],
+      "stderr_tail": "",
+      "duration_s": 4.0
+    }
+  ]
+}
