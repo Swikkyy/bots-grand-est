@@ -20,8 +20,6 @@ WORKER_NAME = "worker_encheres_it"
 CATEGORY = "encheres"
 
 SOURCES = [  # best-effort : adaptez les URLs si un site change
-    {"name": "Interencheres", "url": "https://www.interencheres.com/materiel-informatique/"},
-    {"name": "Agorastore", "url": "https://www.agorastore.fr/recherche?term=ordinateur+portable"},
     {"name": "Ventes Domaniales", "url": "https://www.encheres-domaine.gouv.fr/hermes/"},
 ]
 
