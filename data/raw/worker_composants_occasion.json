@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "worker": "worker_composants_occasion",
+  "category": "composants_occasion",
+  "description": "Composants informatiques d'occasion / reconditionnés : offres, lots, baisses de prix",
+  "generated_at": "2026-11-27T21:44:43+01:00",
+  "duration_s": 2.5,
+  "status": "ok",
+  "errors": [],
+  "items": [
+    {
+      "id": "e6313c912d6c1fac",
+      "title": "PC Portable 13,6\" Apple MacBook Air M5 - 16 Go RAM, 512 Go SSD (Via 242€ cagnottés sur la carte) - Écully (69)",
+      "url": "https://www.dealabs.com/bons-plans/pc-portable-136-apple-macbook-air-m5-16-go-ram-512-go-ssd-via-242eur-cagnottes-avec-la-carte-club-carrefour-ecully-69-3473023",
+      "source": "Dealabs · nouveautés",
+      "summary": "SSD · neuf · 242 € (-83 %) · 15.125 €/Go",
+      "published_at": "2026-11-27T20:10:06+00:00",
+      "region": "",
+      "tags": [
+        "composants",
+        "ssd",
+        "neuf"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "composant",
+        "component": "SSD",
+        "condition": "neuf",
+        "quantity": null,
+        "discount_pct": 82.7,
+        "fleet_models": [],
+        "rare": false,
+        "price_eur": 242.0,
+        "old_price_eur": 1399.99,
+        "capacity_gb": 16.0,
+        "price_per_gb": 15.125,
+        "specs": {
+          "interface": null
+        },
+        "interest_score": 7,
+        "interest_reasons": [
+          "+3 baisse de prix 83 %",
+          "+1 forte rotation en reconditionnement"
+        ]
+      }
+    },
+    {
+      "id": "366be4b90ab49929",
+      "title": "Bon plan Black Friday : le PC portable Alienware 15 RTX 5060 à 1199 euros au lieu de 1849 euros sur Amazon - HardwareCooking",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTGx6c2h0YnhsVlY0VGhaNzlmUmJ4Si1tMGo2UTJ5RHlTTlRwOG9rZWJMaXdiNGU4VWF1d0F3REVsM0xINW15VDhGMVAzMnRJX0t1WVFId2tWNzNXdjRGOUNqVkp5WnN3Y1ZEbks3WUxiT09FOG9seUtDRm5FaTlaNjZYRFA3MjlMb3c?oc=5",
+      "source": "HardwareCooking",
+      "summary": "GPU · neuf · 1199 € (-35 %)",
+      "published_at": "2026-11-27T12:05:29+00:00",
+      "region": "",
+      "tags": [
+        "composants",
+        "gpu",
+        "neuf"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "composant",
+        "component": "GPU",
+        "condition": "neuf",
+        "quantity": null,
+        "discount_pct": 35.2,
+        "fleet_models": [],
+        "rare": false,
+        "price_eur": 1199.0,
+        "old_price_eur": 1849.0,
+        "capacity_gb": null,
+        "price_per_gb": null,
+        "specs": {},
+        "interest_score": 5,
+        "interest_reasons": [
+          "+2 baisse de prix 35 %"
+        ]
+      }
+    },
+    {
+      "id": "501ca802c85614d7",
+      "title": "Un passionné a repeint une carte graphique MSI d'occasion. Radeon RX 6800 XT en blanc - GameGPU",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd19HczFaSDBSNzRmQk5pT1U3VWhjVzlvWlZpbDRhX25jeGhOdGNHTU1VR1J4aWRDY1ZVTEtfS2pWR0hBbEJyNnJsaGdDYm9Jdk0wR09mTFI5VFRNTml3OGl6cmNHTFRmRkU0WFdtT050bUVUWGtKNWpzUlhseVJTVVBfbFNqZzZxb3lBMmNsemI0dFB3S2ctQjBBQzFzdmJub1dfMFJ1Y2lUWEZzZWtfOU5yQVVET1lh?oc=5",
+      "source": "GameGPU",
+      "summary": "GPU · occasion",
+      "published_at": "2026-11-26T19:07:51+00:00",
+      "region": "",
+      "tags": [
+        "composants",
+        "gpu",
+        "occasion"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "composant",
+        "component": "GPU",
+        "condition": "occasion",
+        "quantity": null,
+        "discount_pct": null,
+        "fleet_models": [],
+        "rare": false,
+        "price_eur": null,
+        "old_price_eur": null,
+        "capacity_gb": null,
+        "price_per_gb": null,
+        "specs": {},
+        "interest_score": 4,
+        "interest_reasons": [
+          "+1 état occasion"
+        ]
+      }
+    },
+    {
+      "id": "72e8024a8b65b659",
+      "title": "À l'occasion du Black Friday 2026, l'AMD Radeon RX 9070 GRE s'affiche à 693,86 € - Les Numériques",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM19KSnJ5YzRCZHdDNGtXSklWR2lRRlN3UGg3cFQwenNzOEhjcE1FNGRmcmpNcU94dG9rWjlxaENSVzdLVWgxWTQxRTNZT0xYd1ZDZkJHRnA1QnFweTloLWNSZ181a2Zucm5mSmJ0aHVyOUdnMHEyMTFBV3JLNl9xcjZmS0RnVTVpTnpYc3dlMllWVFZFSDVVVzUzZk5pc0tlNzRRVXNaWXZWc3E0RUZYMlZIMmozWm4yT1J2Wi1nUVBsMFB5SHZxS2lzSXozQlpmQlRQZG91dGQ?oc=5",
+      "source": "Les Numériques",
+      "summary": "GPU · occasion · 693.86 €",
+      "published_at": "2026-11-27T05:42:00+00:00",
+      "region": "",
+      "tags": [
+        "composants",
+        "gpu",
+        "occasion"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "composant",
+        "component": "GPU",
+        "condition": "occasion",
+        "quantity": null,
+        "discount_pct": null,
+        "fleet_models": [],
+        "rare": false,
+        "price_eur": 693.86,
+        "old_price_eur": null,
+        "capacity_gb": null,
+        "price_per_gb": null,
+        "specs": {},
+        "interest_score": 4,
+        "interest_reasons": [
+          "+1 état occasion"
+        ]
+      }
+    }
+  ]
+}

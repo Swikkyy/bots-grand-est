@@ -3,14 +3,33 @@
   "worker": "worker_encheres_it",
   "category": "encheres",
   "description": "Enchères publiques de matériel informatique (Grand Est)",
-  "generated_at": "2026-11-27T21:20:51+01:00",
-  "duration_s": 4.4,
-  "status": "partial",
-  "errors": [
-    "Scraping Interencheres: 403 Client Error: Forbidden for url: https://www.interencheres.com/materiel-informatique/",
-    "Scraping Agorastore: 404 Client Error: Not Found for url: https://www.agorastore.fr/fr/recherche?term=ordinateur+portable"
-  ],
+  "generated_at": "2026-11-27T21:44:43+01:00",
+  "duration_s": 2.1,
+  "status": "ok",
+  "errors": [],
   "items": [
+    {
+      "id": "0b36e3b7e179f9e7",
+      "title": "Matériel de boucherie et restauration, vente aux enchères, le 27 novembre 2026 à Troyes - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjJVUUtOOC13NTZaczlxeVJMNUtucDczN0FrR1E2UVBJVS1mVGhaeS1LclpEUWtkZGIxY1NiSjFjd2gwYlJYVWFYcWt2OXJjN3lFU3dGcFJSX3kwdHctSEdoejFEYzlGNVV6NExHRk1mLWRwVHlUNVpYYzMyejE1N1dFa2wzUkNLUl9jN2o4LVhGRHlQaUE?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "Matériel de boucherie et restauration, vente aux enchères, le 27 novembre 2026 à Troyes Interencheres",
+      "published_at": "2026-11-17T15:29:46+00:00",
+      "region": "Aube (10)",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": "10",
+        "organisme": "Interencheres",
+        "region_confirmee": true
+      }
+    },
     {
       "id": "be4b5dd825c7857e",
       "title": "STOCK PARAPHARMACIE - ELECTROPORTATIFS, vente aux enchères, le 1 décembre 2026 à Reims - Interencheres",
@@ -34,6 +53,28 @@
       }
     },
     {
+      "id": "2a143f60ea787b6f",
+      "title": "TROYES : trois affiches - Arrêté concernant l'échenillag... - 89939000-29 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQUZ6elpCRWpmd1dLVEJVN2RzcDBVSHY2QlJhY1BjX25kcWdoRUZQWHNuSDlmV3pqZ2FJRGNHMVVpd0Y0NHVaMHBNajl4SGRxdXhjM19NaENNTnIwX1VOZC16T0p0UW5RYzZrcVA3YWtmYV9jTXlrak02RlJ3elEwWnBoczgtNmU3VkYtc0RaUXFLQ0dNWllNQ2pqNlRZTUZSTVVPQnRuR2VYV1NYeXQ3cDlSb1ZTTkh6dmN2a3pqMA?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "TROYES : trois affiches - Arrêté concernant l'échenillag... - 89939000-29 Interencheres",
+      "published_at": "2026-11-19T17:12:46+00:00",
+      "region": "Aube (10)",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": "10",
+        "organisme": "Interencheres",
+        "region_confirmee": true
+      }
+    },
+    {
       "id": "5bfe03da259afc89",
       "title": "René KOSCHER (Metz, 1922 – 2005) Hameau sur une colline ... - 90141631-146 - Interencheres",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZWNSTmQtVXZPdVQzLXlVTldKWHhjVE5ZeE1XNjdITE84dDBvM2NETjNxMk9nUkdUdnlUUDVLaFE3QmpFVnhleUVzRl9UanZxTVg5eEtVVERlaW10MXRGWGJZWHRBYU9IcnpWb0l0cF9sbkdoU3BqdjI1QWRGenRsQnplaXFyUGJZeUZNZ29ob2N1STU2UjhNYWpsRDhYR3hBZmhiRHpGYW1SeFVSalJSNHlvUW9yb0RBaGc5TllPT2VBLUZaUWx1ck9QZnc2dDRIVjRNQ3ItakFnTmdJSUlkWE9ka3J6NmgwMWhrSEZwMGRKWjQ2X3VJNG1MdDdzVERFTG9EWGlVLWZWVzZuc3B6U0Fadw?oc=5",
@@ -51,6 +92,28 @@
         "kind": "enchere",
         "plateforme": "Interencheres",
         "departement": "57",
+        "organisme": "Interencheres",
+        "region_confirmee": true
+      }
+    },
+    {
+      "id": "487af3529878ab61",
+      "title": "Daum Nancy Vase En verre multicouche à décor dégagé à l'... - 89911886-21 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTXppSE4xY2lZU3VmLS00bVNVYUhER0FPRXpzZGFLaHU1SnJrc1VNWFZicUZ4djZjSTdEdjBzLUtwdjE2SE1mUFdmVkdFYlhSWWlHVzJ1UlpuUTJuSmw5Q29QS1h6UHZ1VlJZUnk3dWZ2THcwLXo1WXlhbFpBRHlvV2NZQnZBT1AwSUtJNUk5eHJWS2VMd2JJOWJTSUJpYWJlS3AwYjZrX25vTm1iZDA3cFd0Z19NSU9rbWdsczhIZHRnNUgyOXJBMWs0SnNHbzg?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "Daum Nancy Vase En verre multicouche à décor dégagé à l'... - 89911886-21 Interencheres",
+      "published_at": "2026-11-15T10:12:01+00:00",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": "54",
         "organisme": "Interencheres",
         "region_confirmee": true
       }
@@ -100,94 +163,6 @@
       }
     },
     {
-      "id": "c68830b52e9d41ad",
-      "title": "François FLECKINGER (Eguisheim, 1907 – Colmar, 1993) « V... - 90141669-162 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNclFDWUtwd1pPblZwZWJadXJYcV9PQUFkMnJfZG9uVkQyY1hKSUdPZFdNYlA0SDZyODdJdVZzX2p1aTRPTGY1ZGg2XzhxbUdfS2Rfc2pHS0JNWjQ3UEU4TXFNeS1VZ0JTTkszQzBSWGNVVEpMVFlRbnJXNnYyUDR2ZjNzOVhhamxiR0cwQThkLXJ5MUc4SDJRSGFzQmVhNEtjS1RLOG1hX3hYVFZ0eER1X0VIa3RpLVM1RE8yREk1YmRpMkVvM3dxaEp2Zkh4T0dsUTI4M0I0TkhJNEhOMm9ycl9JcmxnVlB3aTNWWmsyZ1g2OGptdnl4NjNSUkZsbnBOb1lncm9CU3dnWHNmNDA3a1JVWQ?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "François FLECKINGER (Eguisheim, 1907 – Colmar, 1993) « V... - 90141669-162 Interencheres",
-      "published_at": "2026-11-26T22:57:29+00:00",
-      "region": "Haut-Rhin (68)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "68",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
-      "id": "151763b62430a1a2",
-      "title": "- TROYES - AUBE : Personnalités - D'après Edelinck : Fra... - 89939491-28 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORXY2ekRoTXFKUTQ3bnJGVm9fQzZFWVdYRmxGRVF5RnlmUVYwYUpNLW10SmsyRXB2bnVvY1ZVX2QxODVHakVnZzdlSElPSDNOV2lQWmJWamIybGRoa2RqOHJGNjRuTDBoMHZnZ0lPZ1ROaEtEOGpnYWs5VFVBWUQ2RG1Lb2RFR1NpYlhTcUpNUTZ2ZUpTMmtzXzM4eHBId3FZd2JFaEhFckhKS2tIQU0xWVo5TUZobm1zNGJkQ1Q3dw?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "- TROYES - AUBE : Personnalités - D'après Edelinck : Fra... - 89939491-28 Interencheres",
-      "published_at": "2026-11-21T03:59:11+00:00",
-      "region": "Aube (10)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "10",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
-      "id": "13c5e1872bbdb328",
-      "title": "COFFINET L'abbé - Les peintres-verriers de Troyes pendant... - 89939235-42 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUnRtSEJuS2RTYVNmcUxZSW9INzRXR3RSYVM2eDVJN1dhY1AxUkphc01GN0ttVkFuMk1XRlRtSjJOUjI3bWZYTzIxS1FVTHFHZVA4cG96OG9tU2ZTakdrS0c2MjVCQ3QzMmNaSzZCNjkxTlRrTW5oUWVBWnM5ZS1QVk5lSGV4U3FPM3c2cXNvNld6cFdEUGZIS1R2ZEdtYTZWQVpacnVXLTQ3NzdXcEZSMUZKTVVKYmM1NXVQQm5Mbw?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "COFFINET L'abbé - Les peintres-verriers de Troyes pendant... - 89939235-42 Interencheres",
-      "published_at": "2026-11-19T17:12:45+00:00",
-      "region": "Aube (10)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "10",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
-      "id": "aa9701d56b9d855b",
-      "title": "[REIMS]. MARLOT (Guillaume). Metropolis Remensis historia... - 90036438-26 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSE5fQkV1ajRSSWl0ZUxJSGxLUlJEaEVFYlFSbGY4RzdGZ2EyQ1dmSmNMZU1zTk9XMGxPa0FrMm9qR3NqclItM1FrSjhRNDZWbmdCNnJyV0RHLUpETG8xVXRvUUh3ems3eWIzekJ0ME05NV9kWE1TVHdCWmdTS2dWT1JNaFp1d3NyemVGLVpJVzlxYUhnRzgtcjhMQTFGZkotU2lqY2phQWdwRlBGd1hZb0xwYU5tRWZTQlJraFZvQQ?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "[REIMS]. MARLOT (Guillaume). Metropolis Remensis historia... - 90036438-26 Interencheres",
-      "published_at": "2026-11-20T13:43:25+00:00",
-      "region": "Marne (51)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "51",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
       "id": "a79e7aafae186711",
       "title": "Ordinateur - Dell - Z230 d'occasion aux enchères - Agorastore",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdTc4WHU1dWUxWjhuWlBZdnRyWWh6ZDFvSk9tY0FnTjQzY3BGWFNOaEhRTWJ4QnZGOEtlbWNNTzRPNS1XWUUzbGQ3cUk2RVhneHVYRjNnM2FaTHZ2cDZhYkduckFJUmFnOFdYRUFvUk43UWhwNVN1Y0FZM3JSUjJ4VlJWWEtnblhwWFEzY3ltVHQxM2M?oc=5",
@@ -206,28 +181,6 @@
         "plateforme": "Agorastore",
         "departement": null,
         "organisme": "Agorastore",
-        "region_confirmee": false
-      }
-    },
-    {
-      "id": "ff566429c7102f5f",
-      "title": "Marché de l’intelligence artificielle | Rapport mondial 2034 - Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVB6Umc1VDQ1anpONk9xbjdKd0NJd2NDUWM1cm5RYTBKSVpuYlpIU3kybnBIcFZER1Zkclk5cjNiczZPcHJibXBROE1hNG1KeG1NcWxVdHFiXzlabjA4TXpsUE5QWm5rdkNzYTVvZGJQS1QzUGQ4OXZYTU56aVRxenZ3WkxZaWUxalhVMzFPbVVra3dqLUNoTWhZU2N4UQ?oc=5",
-      "source": "Ventes Domaniales (RSS)",
-      "summary": "Marché de l’intelligence artificielle | Rapport mondial 2034 Fortune Business Insights",
-      "published_at": "2026-11-09T08:00:00+00:00",
-      "region": "",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Ventes Domaniales",
-        "departement": null,
-        "organisme": "Ventes Domaniales",
         "region_confirmee": false
       }
     },

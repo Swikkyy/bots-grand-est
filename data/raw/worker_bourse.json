@@ -3,8 +3,8 @@
   "worker": "worker_bourse",
   "category": "bourse",
   "description": "Cours et indicateurs techniques de base",
-  "generated_at": "2026-11-27T21:20:48+01:00",
-  "duration_s": 1.1,
+  "generated_at": "2026-11-27T21:44:43+01:00",
+  "duration_s": 2.4,
   "status": "ok",
   "errors": [],
   "items": [
