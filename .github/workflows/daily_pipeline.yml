@@ -1,0 +1,82 @@
+name: Daily Pipeline
+
+on:
+  schedule:
+    # 8h00 à Paris = 06:00 UTC (été) ou 07:00 UTC (hiver) : on déclenche aux deux
+    # horaires et le job "guard" ne laisse passer que celui qui tombe à 08h Paris.
+    - cron: "0 6 * * 1-5"
+    - cron: "0 7 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-pipeline
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          HOUR=$(TZ=Europe/Paris date +%H)
+          echo "Heure à Paris : $HOUR h"
+          if [ "$HOUR" = "08" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; else echo "run=false" >> "$GITHUB_OUTPUT"; fi
+
+  pipeline:
+    needs: guard
+    if: needs.guard.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUNBUFFERED: "1"
+      DISCORD_WEBHOOK_MAIN: ${{ secrets.DISCORD_WEBHOOK_MAIN }}
+      DISCORD_WEBHOOK_LOGS: ${{ secrets.DISCORD_WEBHOOK_LOGS }}
+      BUSINESS_NAME: ${{ vars.BUSINESS_NAME }}
+      SENDER_NAME: ${{ vars.SENDER_NAME }}
+      SENDER_EMAIL: ${{ vars.SENDER_EMAIL }}
+      SENDER_PHONE: ${{ vars.SENDER_PHONE }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: |
+          pip install -r requirements.txt
+          python -m nltk.downloader punkt punkt_tab
+
+      - name: "Niveau 1 — Ouvriers"
+        run: python run_workers.py
+        continue-on-error: true
+
+      - name: "Niveau 2 — Analyste"
+        run: python -m analyst.analyzer
+        continue-on-error: true
+
+      - name: "Niveau 3 — Manager & Gardien"
+        run: python -m manager.orchestrator
+
+      - name: Commit automatique de data/
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Rien à committer"
+          else
+            git commit -m "chore(data): pipeline $(TZ=Europe/Paris date +%F) [skip ci]"
+            git pull --rebase origin "${{ github.ref_name }}" || true
+            git push
+          fi
