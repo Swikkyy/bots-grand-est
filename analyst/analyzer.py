@@ -74,6 +74,20 @@ def enrich_tech(item: dict) -> dict:
     }
 
 
+def enrich_composant(item: dict) -> dict:
+    d = item.get("data", {})
+    return {
+        "id": item["id"], "title": item["title"], "url": item["url"], "source": item["source"],
+        "published_at": item.get("published_at"), "component": d.get("component", ""),
+        "condition": d.get("condition", ""), "price_eur": d.get("price_eur"),
+        "old_price_eur": d.get("old_price_eur"), "discount_pct": d.get("discount_pct"),
+        "quantity": d.get("quantity"), "capacity_gb": d.get("capacity_gb"),
+        "price_per_gb": d.get("price_per_gb"), "specs": d.get("specs", {}),
+        "fleet_models": d.get("fleet_models", []), "score": d.get("interest_score", 3),
+        "score_reasons": d.get("interest_reasons", []),
+    }
+
+
 def enrich_other(item: dict) -> dict:
     return {"id": item["id"], "title": item["title"], "url": item["url"], "source": item["source"],
             "summary": item.get("summary", ""), "published_at": item.get("published_at"), "tags": item.get("tags", [])}
@@ -84,7 +98,7 @@ def run() -> dict:
     history = prune_history(load_json(S.HISTORY_FILE, {}))
     payloads = load_payloads()
 
-    business, encheres, other = [], [], {}
+    business, encheres, composants, other = [], [], [], {}
     tech_candidates = {t: [] for t in TOPICS}
     assets = []
     seen_ids, new_history = set(), {}
@@ -105,6 +119,8 @@ def run() -> dict:
                 business.append(enrich_business(item)); new_history[iid] = record
             elif cat == "encheres":
                 encheres.append(enrich_business(item)); new_history[iid] = record
+            elif cat == "composants_occasion":
+                composants.append(enrich_composant(item)); new_history[iid] = record
             elif cat == "tech_cyber":
                 topic = item.get("data", {}).get("topic", "")
                 tech_candidates.setdefault(topic, []).append((item, record))
@@ -126,7 +142,7 @@ def run() -> dict:
             except Exception as exc:  # noqa: BLE001
                 print(f"[analyst] tech item ignoré ({exc})", file=sys.stderr)
 
-    for lst in (business, encheres):
+    for lst in (business, encheres, composants):
         lst.sort(key=lambda x: x["score"], reverse=True)
 
     for a in assets:
@@ -136,6 +152,7 @@ def run() -> dict:
         "generated_at": now_iso(),
         "date": today.isoformat(),
         "business": {"opportunities": business, "encheres": encheres},
+        "composants": composants,
         "tech": tech,
         "bourse": {"weather": pedagogy.market_weather(assets), "assets": assets,
                    "lesson": pedagogy.concept_of_the_day(today)} if assets else None,
