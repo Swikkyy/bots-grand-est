@@ -3,18 +3,18 @@
   "worker": "worker_tech_cyber",
   "category": "tech_cyber",
   "description": "Veille cyber, hardware/OS et IA (RSS)",
-  "generated_at": "2026-11-27T21:44:47+01:00",
-  "duration_s": 4.1,
+  "generated_at": "2026-12-01T10:37:11+01:00",
+  "duration_s": 3.5,
   "status": "ok",
   "errors": [],
   "items": [
     {
-      "id": "4e6abb4a2a3ac559",
-      "title": "Multiples vulnérabilités dans Tenable Enclave Security (25 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/",
+      "id": "e800e1d52b97b6b2",
+      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
       "source": "CERT-FR Avis",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "published_at": "2026-11-25T00:00:00+00:00",
+      "summary": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "published_at": "2026-11-30T00:00:00+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -23,17 +23,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+        "content": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
         "alert": false
       }
     },
     {
-      "id": "66161f868dd73ca8",
-      "title": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
+      "id": "b2e43637ecb2c66c",
+      "title": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
       "source": "CERT-FR Avis",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "published_at": "2026-11-25T00:00:00+00:00",
+      "summary": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+      "published_at": "2026-11-30T00:00:00+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -42,17 +42,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
+        "content": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
         "alert": false
       }
     },
     {
-      "id": "98aa026d30ecd7ff",
-      "title": "Vulnérabilité dans Laravel (25 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
+      "id": "7a62f9808403f069",
+      "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
       "source": "CERT-FR Avis",
-      "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "published_at": "2026-11-25T00:00:00+00:00",
+      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "published_at": "2026-11-30T00:00:00+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -61,17 +61,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
+        "content": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
         "alert": false
       }
     },
     {
-      "id": "875f0d89fc504dc3",
-      "title": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
+      "id": "2fb42fcd454a0aff",
+      "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
       "source": "CERT-FR Avis",
-      "summary": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "published_at": "2026-11-25T00:00:00+00:00",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "published_at": "2026-11-30T00:00:00+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -80,17 +80,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+        "content": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
         "alert": false
       }
     },
     {
-      "id": "8775660e251ebff1",
-      "title": "Multiples vulnérabilités dans Symfony (25 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
+      "id": "8b514782e4f70546",
+      "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
       "source": "CERT-FR Avis",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "published_at": "2026-11-25T00:00:00+00:00",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+      "published_at": "2026-11-30T00:00:00+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -99,17 +99,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+        "content": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
         "alert": false
       }
     },
     {
-      "id": "a3aa588af9f78bea",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "id": "b54a7ac5548b058e",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
       "source": "BleepingComputer",
-      "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "published_at": "2026-11-27T19:26:04+00:00",
+      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+      "published_at": "2026-12-01T07:00:00+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -118,17 +118,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+        "content": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
         "alert": false
       }
     },
     {
-      "id": "5160caee55ecacfd",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "id": "9af1dab34b7b9efe",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
       "source": "BleepingComputer",
-      "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "published_at": "2026-11-27T18:57:42+00:00",
+      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+      "published_at": "2026-11-30T23:16:29+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -137,17 +137,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+        "content": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
         "alert": false
       }
     },
     {
-      "id": "dde7ec1efeee8be1",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "id": "2dcb26678f7f328f",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
       "source": "BleepingComputer",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "published_at": "2026-11-27T17:06:13+00:00",
+      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+      "published_at": "2026-11-30T21:26:26+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -156,17 +156,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
+        "content": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
         "alert": false
       }
     },
     {
-      "id": "cb18963f7b7c4045",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+      "id": "999cde8931123242",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
       "source": "BleepingComputer",
-      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "published_at": "2026-11-27T15:09:40+00:00",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "published_at": "2026-11-30T20:18:59+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -175,17 +175,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+        "content": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
         "alert": false
       }
     },
     {
-      "id": "351b5b8a0160f9e5",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+      "id": "2d9a7893fb600e16",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
       "source": "BleepingComputer",
-      "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-      "published_at": "2026-11-27T15:00:10+00:00",
+      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "published_at": "2026-11-30T16:20:14+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -194,17 +194,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
+        "content": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
         "alert": false
       }
     },
     {
-      "id": "16375a64e6446de6",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
+      "id": "f232f345f2e33b26",
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
       "source": "BleepingComputer",
-      "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-      "published_at": "2026-11-27T14:22:06+00:00",
+      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+      "published_at": "2026-11-30T15:01:11+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -213,17 +213,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
+        "content": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
         "alert": false
       }
     },
     {
-      "id": "e6b9ead62bcfd856",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
+      "id": "8a0a467fa8f7a846",
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
       "source": "BleepingComputer",
-      "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-      "published_at": "2026-11-27T11:18:36+00:00",
+      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+      "published_at": "2026-11-30T13:08:08+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -232,17 +232,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
+        "content": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
         "alert": false
       }
     },
     {
-      "id": "c7b7a6ada50a3023",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+      "id": "3b4f9d7071f1539d",
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
       "source": "BleepingComputer",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "published_at": "2026-11-27T10:10:15+00:00",
+      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+      "published_at": "2026-11-30T12:39:54+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -251,17 +251,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
+        "content": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
         "alert": false
       }
     },
     {
-      "id": "9c7fdeaf3b4ceabc",
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+      "id": "2aea3507c181fb60",
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
       "source": "BleepingComputer",
-      "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "published_at": "2026-11-27T09:56:36+00:00",
+      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+      "published_at": "2026-11-30T11:24:10+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -270,17 +270,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
+        "content": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
         "alert": false
       }
     },
     {
-      "id": "2a05d88537599d61",
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
+      "id": "5dd0ebae396a83c3",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
       "source": "BleepingComputer",
-      "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "published_at": "2026-11-27T09:08:16+00:00",
+      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+      "published_at": "2026-11-30T10:10:14+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -289,17 +289,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
+        "content": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
         "alert": false
       }
     },
     {
-      "id": "eb24adb962d6b1dd",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+      "id": "0d126f220352e4b4",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
       "source": "The Hacker News",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
-      "published_at": "2026-11-27T16:36:11+00:00",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
+      "published_at": "2026-12-01T07:38:25+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -308,17 +308,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
+        "content": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
         "alert": false
       }
     },
     {
-      "id": "faa444e2cead4761",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+      "id": "6f6a9b1bec4c0d8d",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
       "source": "The Hacker News",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "published_at": "2026-11-27T11:49:34+00:00",
+      "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+      "published_at": "2026-12-01T06:26:48+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -327,17 +327,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
+        "content": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
         "alert": false
       }
     },
     {
-      "id": "39c383ec9ee6097e",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+      "id": "c70cd6e7c3a6b696",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
       "source": "The Hacker News",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "published_at": "2026-11-27T10:32:18+00:00",
+      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+      "published_at": "2026-12-01T06:20:22+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -346,17 +346,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
+        "content": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
         "alert": false
       }
     },
     {
-      "id": "1575490f097dcf8c",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+      "id": "ce6c63dbc4fb99ec",
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
       "source": "The Hacker News",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-      "published_at": "2026-11-27T09:29:30+00:00",
+      "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
+      "published_at": "2026-12-01T05:27:31+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -365,17 +365,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
+        "content": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
         "alert": false
       }
     },
     {
-      "id": "cf84035141f50530",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+      "id": "224429cbb8286a14",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
       "source": "The Hacker News",
-      "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-      "published_at": "2026-11-27T06:04:20+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+      "published_at": "2026-12-01T05:10:24+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -384,17 +384,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
+        "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
         "alert": false
       }
     },
     {
-      "id": "4eca8ae0baa679c8",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+      "id": "835c0555449fd21e",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
       "source": "The Hacker News",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-      "published_at": "2026-11-27T05:48:20+00:00",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+      "published_at": "2026-12-01T02:29:47+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -403,17 +403,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
+        "content": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
         "alert": false
       }
     },
     {
-      "id": "24997bf997abf989",
-      "title": "NVIDIA accepte de verser 290 millions de dollars pour solder le litige sur le minage",
-      "url": "https://next.ink/270694/nvidia-accepte-de-verser-290-millions-de-dollars-pour-solder-le-litige-sur-le-minage/",
+      "id": "8fb9dfb0f48b8a1e",
+      "title": "Après son retour aux commandes de NVIDIA, Jensen Huang sur le gril au Congrès",
+      "url": "https://next.ink/271093/apres-son-retour-aux-commandes-de-nvidia-jensen-huang-sur-le-gril-au-congres/",
       "source": "Next",
-      "summary": "NVIDIA démine NVIDIA veut régler à l’amiable une plainte déposée par des investisseurs fin 2018. Ils reprochaient à l’entreprise d’avoir minimisé la part des ventes de cartes graphiques GeForce destinées au minage de cryptomonnaies, alors que ces ventes soutenaient la division gaming du groupe. NVIDIA ne reconnait aucune faute, mais s’engage à verser 290 millions de dollars. En 2017 - 2018, les ca",
-      "published_at": "2026-11-27T16:30:37+00:00",
+      "summary": "Ça chauffe Maintenant que Jensen Huang est de retour au poste de directeur général de NVIDIA, les affaires reprennent de plus belle avec une annonce en Israël. Mais le dirigeant est loin d’être sorti d’affaires : il devra s’expliquer devant le Congrès américain sur les exportations de puces vers la Chine, malgré les restrictions américaines. Grosse semaine pour Jensen Huang, revenu en piste à la t",
+      "published_at": "2026-12-01T06:55:00+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -422,17 +422,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "NVIDIA démine NVIDIA veut régler à l’amiable une plainte déposée par des investisseurs fin 2018. Ils reprochaient à l’entreprise d’avoir minimisé la part des ventes de cartes graphiques GeForce destinées au minage de cryptomonnaies, alors que ces ventes soutenaient la division gaming du groupe. NVIDIA ne reconnait aucune faute, mais s’engage à verser 290 millions de dollars. En 2017 - 2018, les cartes graphiques de NVIDIA étaient tout aussi difficiles à trouver qu’aujourd’hui à des prix décents, mais l’IA générative n’y était pour rien. Les GPU de NVIDIA étaient en effet prisés des mineurs de cryptomonnaies, jusqu’au crash de fin 2018. L’Ether avait alors perdu 94 % de sa valeur, le Bitcoin avait chuté de 80 % (en décembre 2018, la crypto vedette tournait autour de 4 000 dollars, contre environ 55 000 dollars actuellement). Des GeForce pour miner Pour capter ce nouveau marché, NVIDIA avait lancé début 2017 une gamme de GPU dédiés au minage de cryptos, les Pascal GTX 1000. Le catalogue comprenait par exemple la P106-100, dont la puce était dérivée de celle de la GeForce GTX 1060, un GPU gaming. Si les ventes de cette carte pour crypto étaient comptabilisées dans la catégorie OEM, les mineurs se ruaient aussi sur les GPU jeux vidéo pour faire tourner leurs affaires. Les ventes de ces cartes entraient alors dans le chiffre d’affaires de l’activité gaming. Dans sa communication aux investisseurs, quelle devait être la part de croissance à attribuer à l’activité de minage ? Le litige porte donc sur cette communication aux investisseurs pour expliquer la progression de ses ventes. Les plaignants estiment que NVIDIA a laissé croire que la contribution de l’activité crypto au chiffre d’affaires de l’entreprise était marginale. En novembre 2017, Jensen Huang admettait dans une interview à Gamesbeat que cette contribution au chiffre d’affaires était « faible, mais pas nulle ». En fait, selon les estimations des investisseurs, près des deux tiers des revenus de NVIDIA liés au minage provenaient de GPU GeForce comptabilisées comme du gaming. Quand les cours des cryptos se sont effondrés, miner est devenu moins rentable et la demande de cartes graphiques a reculé. En novembre 2018, le groupe reconnaissait que les revendeurs avaient des stocks sur les bras, tandis que les ventes de l’activité gaming déclinaient (et pour cause : plus personne n’achetait de GeForce pour le minage). Les plaignants soutiennent que leurs acquisitions d’actions l’ont été à des prix artificiellement gonflés, NVIDIA ayant sous-estimé publiquement le risque. 290 millions de dollars sans reconnaissance de faute Le directrice financière Colette Kress (qui a occupé le poste de directrice générale par intérim entre le départ et le retour de Jensen Huang aux commandes) avait expliqué en novembre 2018 que « les résultats de l’activité gaming ont été inférieurs aux attentes, car les stocks des revendeurs ont mis plus de temps que prévu à s’écouler après la fin du boom des cryptomonnaies ». Un",
+        "content": "Ça chauffe Maintenant que Jensen Huang est de retour au poste de directeur général de NVIDIA, les affaires reprennent de plus belle avec une annonce en Israël. Mais le dirigeant est loin d’être sorti d’affaires : il devra s’expliquer devant le Congrès américain sur les exportations de puces vers la Chine, malgré les restrictions américaines. Grosse semaine pour Jensen Huang, revenu en piste à la tête de NVIDIA après onze jours au purgatoire. Il sera auditionné ce mardi 1 er décembre en huis clos par les commissions de la Chambre des représentants chargées des affaires étrangères et de la Chine. Le lendemain, ce sera au tour du directeur juridique de l’entreprise, Tim Teter, de passer à la question de ces mêmes commissions. Il faudra surtout surveiller la seconde audition programmée jeudi, devant la commission bancaire du Sénat : l’événement sera en effet public. Jensen Huang devra notamment s’expliquer sur sa liaison présumée avec Alice Huang. Elle est soupçonnée par les services de renseignements américains d’espionner pour le compte de la Chine, ou à tout le moins de faciliter les exportations de GPU NVIDIA en Chine, malgré les restrictions US. Les puces de Megaspeed au cœur des soupçons Certains représentants sont particulièrement remontés contre le dirigeant. Le républicain Michael McCaul, membre influent de la commission des affaires étrangères de la Chambre des représentants, accuse ainsi Huang d’avoir « délibérément fermé les yeux » sur le détournement des puces NVIDIA vers la Chine via Megaspeed, l’entreprise d’Alice Huang. Le représentant a résumé simplement l’affaire à ABC News : « Je pense qu’il a déjà fait suffisamment de tort à notre sécurité nationale en vendant pour des dizaines de milliards de dollars de puces d’IA de pointe à une société écran contrôlée par un agent chinois. Ces puces ont ensuite été détournées vers la Chine, notre principal adversaire dans cette rivalité entre grandes puissances. Elles peuvent lui permettre de mettre au point des systèmes d’armes sophistiqués braqués sur les États-Unis. » Le conseil d’administration de NVIDIA, un temps opposé au retour du cofondateur au poste de CEO, aurait reçu ensuite des assurances du gouvernement américain – dont Donald Trump lui-même – que redonner les manettes du groupe à Jensen Huang ne posait aucun risque pour la sécurité nationale. Mais les enquêtes diront peut-être autre chose. NVIDIA réinstalle Jensen Huang à son poste de CEO ! Le New York Times a ainsi écrit qu’Alice Huang aurait été en liaison avec les renseignements chinois entre 2025 et 2026, et que son partenaire commercial au sein de Megaspeed était employé par ces mêmes renseignements. Cette entreprise aurait bel et bien servi d’intermédiaire entre des donneurs d’ordre chinois et NVIDIA pour des composants normalement soumis à restrictions. NVIDIA promet de mieux suivre ses GPU NVIDIA marche donc sur des œufs. Afin de montrer que les pratiques sont en train de changer (et pour donner des munitions à Jensen Huan",
         "alert": false
       }
     },
     {
-      "id": "54fd3b4276e819df",
-      "title": "Oui, on peut faire tourner macOS sur une base Linux",
-      "url": "https://next.ink/270674/oui-on-peut-faire-tourner-macos-sur-une-base-linux/",
+      "id": "7b5a439e59ea8810",
+      "title": "IA dans les soins : la CNIL et la HAS joignent leurs forces dans un guide",
+      "url": "https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide/",
       "source": "Next",
-      "summary": "Bon, par contre... Un projet libre parvient à faire démarrer le bureau de macOS 27 à l’intérieur de Linux, sans machine virtuelle entre les deux. La prouesse technique est réelle, mais le résultat reste une expérience de laboratoire, réservée à du matériel précis et au prix de protections de sécurité désactivées. Un vieux rêve sur le point de se réaliser ? Le projet xnulinux , publié sur GitHub pa",
-      "published_at": "2026-11-27T15:51:00+00:00",
+      "summary": "Fourni sans paracétamol Le 27 novembre 2026, la Haute Autorité de santé (HAS) et la CNIL ont publié un guide commun sur l’usage des systèmes d’intelligence artificielle dans les soins. Il rassemble en onze fiches les obligations découlant déjà du règlement européen sur l’IA, du RGPD et du code de la santé publique, et y ajoute 72 principes de bonne pratique, dont 25 qualifiés de prioritaires. Les ",
+      "published_at": "2026-11-30T16:18:00+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -441,17 +441,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Bon, par contre... Un projet libre parvient à faire démarrer le bureau de macOS 27 à l’intérieur de Linux, sans machine virtuelle entre les deux. La prouesse technique est réelle, mais le résultat reste une expérience de laboratoire, réservée à du matériel précis et au prix de protections de sécurité désactivées. Un vieux rêve sur le point de se réaliser ? Le projet xnulinux , publié sur GitHub par Heyang Zhou et ses contributeurs, l’aborde en tout cas par un angle inédit. Cette fois, pas de simulation ou de traduction des programmes : il installe le noyau de macOS directement à l’intérieur du noyau Linux, comme on y ajouterait un simple pilote. Une seule commande suffit alors (en théorie) à faire apparaître le bureau de macOS 27, avec le Finder, le Dock et Safari, selon la documentation du projet. Les programmes macOS et Linux fonctionnent côte à côte sur les mêmes processeurs. Le point de départ est légal et public, puisqu’Apple publie le code source de XNU, le noyau de macOS. Le but de xnulinux est alors de compiler ce code puis de le transformer en module que Linux peut charger à chaud. Un autre module sert d’intermédiaire, permettant à Linux de prêter à macOS de la mémoire, des ressources CPU, de l’espace disque, etc. Les deux systèmes partagent le même matériel, rien n’est virtualisé. Techniquement, le projet arrive donc à faire démarrer tout l’espace utilisateur de macOS sur un socle Linux (Ubuntu dans le cas présent). Source : xnulinux Simple comme bonj… Ah non C’est facile non ? Malheureusement, pas du tout. La démonstration présentée sur le dépôt GitHub est très exigeante. Il faut impérativement un ordinateur équipé d’un processeur Arm récent, en pratique un Mac équipé d’une puce M et d’au moins 24 Go pour y faire tourner une machine virtuelle Linux, ou carrément un DGX Spark de NVIDIA. Même dans ce deuxième cas, il faudra quand même un Mac avec macOS 27 et Xcode pour préparer une image système. Les limitations techniques sont également nombreuses et mises en avant dans la documentation. Par exemple, le lancement des programmes est environ trois fois plus lent que dans une machine virtuelle classique. Tous les calculs graphiques sont assurés par le processeur, faute d’accès fiable à la carte graphique. Surtout, tout cela ne peut fonctionner qu’au prix de la désactivation de plusieurs protections de macOS, dont SIP (mécanisme de vérification d’intégrité du système) et le contrôle des signatures de code. Le projet est clairement dans un état de « preuve de concept », mais la présentation indique que de nombreux aspects sont temporaires, notamment les contournements des protections. En outre, si le projet montre que ce fonctionnement est possible, la question de son intérêt reste entière. Si l’on possède un Mac, on a déjà macOS. Si l’intérêt est de pouvoir faire tourner macOS, le budget d’un DGX Spark peut passer dans un Mac Studio. On est pour l’instant davantage sur une curiosité de laboratoire. Mais quand même, c’est bien cool.",
+        "content": "Fourni sans paracétamol Le 27 novembre 2026, la Haute Autorité de santé (HAS) et la CNIL ont publié un guide commun sur l’usage des systèmes d’intelligence artificielle dans les soins. Il rassemble en onze fiches les obligations découlant déjà du règlement européen sur l’IA, du RGPD et du code de la santé publique, et y ajoute 72 principes de bonne pratique, dont 25 qualifiés de prioritaires. Les travaux ont débuté par une autosaisine de la HAS en 2025. Ils ont ensuite été rattachés à la convention de partenariat signée le 10 mars 2026 par Lionel Collet et Marie-Laure Denis, à la tête respectivement de la HAS et de la CNIL. Le rapport final, publié le 27 novembre , s’appuie sur des entretiens avec 31 parties prenantes, une revue ciblée de la littérature, un groupe de travail de 11 experts (cliniciens, juristes, ingénieurs biomédicaux et un représentant de France Assos Santé) et une consultation publique ouverte du 5 mars au 16 avril 2026 (79 contributions). Le rapport part d’un constat : il y a un décalage entre la diffusion des outils d’IA et leur encadrement. Le guide cite le baromètre de la Fédération hospitalière de France (juillet 2025), selon lequel 65 % des 110 structures publiques interrogées utilisent déjà un SIA (système d’IA) en production. Il cite aussi le baromètre Ifop réalisé auprès de 1 051 agents hospitaliers entre juin et septembre 2025 : 32 % utilisaient l’IA générative avec des outils personnels et 6 % seulement avaient été formés. L’ANSM rappelle que les chatbots IA ne remplacent pas le conseil d’un médecin Le guide vise donc les « déployeurs » (établissements, laboratoires, centres d’imagerie, libéraux…) et les utilisateurs de SIA du secteur sanitaire, quels que soient la taille de la structure, le statut réglementaire de l’outil (dispositif médical ou non) et son niveau de risque. Onze fiches, de l’achat au retrait de l’outil Chaque fiche du guide distingue les obligations légales et les principes de bonne pratique. Le non-respect des premières expose à des conséquences juridiques tandis que les seconds n’ont pas valeur contraignante. Voici les onze fiches, avec à chaque fois les principes prioritaires : Organisation interne et gouvernance : gouvernance dédiée à l’IA, cartographie des SIA, implication des représentants des usagers. Acquisition et contractualisation : cahier des charges, vérification de la conformité réglementaire du SIA. Sensibilisation, formation, habilitation : sensibilisation de tout le personnel, formation des utilisateurs. Information des usagers : information sur les réutilisations de données, diffusion de la politique d’usage, information des patients concernés. Consentement et droits : information et accord pour les enregistrements vocaux, vidéo et photographiques. Organisation des soins : adéquation du SIA au besoin local, analyse de l’impact organisationnel. Au cours de l’utilisation : jugement professionnel face aux biais, usage conforme à la notice. Supervision humaine : traçabilité et analyse d",
         "alert": false
       }
     },
     {
-      "id": "f836aa1776bc97b4",
-      "title": "Ariane succède officiellement à la DINUM et pourra imposer ses outils aux ministères",
-      "url": "https://next.ink/270519/ariane-succede-officiellement-a-la-dinum-et-pourra-imposer-ses-outils-aux-ministeres/",
+      "id": "df09bbe4ce4c3ac0",
+      "title": "Les ordinateurs ne savent pas bien compter, et ça perturbe les IA génératives",
+      "url": "https://next.ink/270755/les-ordinateurs-ne-savent-pas-bien-compter-et-ca-perturbe-les-ia-generatives/",
       "source": "Next",
-      "summary": "Obligation de suivre le fil d'Ariane Le décret officialisant la transformation de la DINUM en une nouvelle autorité nommée Ariane a été publié au Journal officiel. Cette « autorité de référence de l’intelligence artificielle et du numérique de l’État » aura des pouvoirs élargis, dont celui d’imposer aux ministères une liste d’outils qu’elle mettra à leur disposition. En parallèle, la DITP se voit ",
-      "published_at": "2026-11-27T14:07:51+00:00",
+      "summary": "On commence la semaine en douceur ! Même avec toute la meilleure volonté du monde, les réponses des IA ont une part d’aléatoire. Ce n’est (pour une fois) pas entièrement de leur faute, mais celle des ordinateurs qui ne peuvent pas toujours calculer de manière exacte de simples additions, entrainant l’effondrement d’un pilier des mathématiques dans les processeurs : l’addition n’est plus associativ",
+      "published_at": "2026-11-30T12:40:29+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -460,17 +460,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Obligation de suivre le fil d'Ariane Le décret officialisant la transformation de la DINUM en une nouvelle autorité nommée Ariane a été publié au Journal officiel. Cette « autorité de référence de l’intelligence artificielle et du numérique de l’État » aura des pouvoirs élargis, dont celui d’imposer aux ministères une liste d’outils qu’elle mettra à leur disposition. En parallèle, la DITP se voit confier une partie des services de la DINUM pour créer un service d’« accompagnement au numérique et à l’innovation » . Ariane sera bien le nouveau nom de la nouvelle autorité qui chapeautera le numérique de l’État à partir du 1ᵉʳ janvier 2027, venant remplacer la DINUM. Un décret daté du 26 novembre a paru au Journal officiel, publié 27 novembre au matin, annonçant sa création. Comme la DINUM, Ariane répondra directement au Premier ministre. Ce texte confirme qu’Ariane est bien une transformation de la DINUM et non une nouvelle entité qui la remplacerait. Un autre décret publié en parallèle concerne la DITP, transformée en « direction interministérielle de la transformation et des services publics » (DITSP), qui doit reprendre les services d’« accompagnement de services numériques (ASN) » de la DINUM. Pourtant critiquée en 2024 par la Cour des comptes , la DINUM assumait (dans son rapport d’activité 2025 en juin dernier) avoir continué dans la même direction que sa feuille de route présentée en 2023. Elle revendiquait pleinement son rôle de chef d’orchestre du numérique non classifié de l’État, notamment pour la simplification, la sécurisation et la souveraineté. La création d’Ariane pousse encore plus loin. Pour certains , le départ cet été de Stéphanie Schaer (remplacée par Walter Arnaud) marquait l’influence des représentants de start-up nationales contre une politique volontariste de la DINUM d’imposer ses outils aux ministères, dont la Suite Numérique et Visio. Mais le décret de création d’Ariane ne va pas dans ce sens, bien au contraire. L’État veut généraliser « Visio », l’outil de webconf de La Suite Numérique d’ici 2027 Une DINUM renforcée En effet, c’est une DINUM renforcée qui est en train d’être créée sous le nom d’Ariane. Le texte affirme que cette autorité « garantit la cohérence du système d’information et de communication non classifié de l’État ». Ainsi, Ariane « oriente, soutient et coordonne les actions des administrations de l’État, des organismes placés sous sa tutelle et, le cas échéant, des autres administrations visant à améliorer la qualité, l’efficacité, la frugalité, la fiabilité et la sécurité numérique des services rendus par le système d’information et de communication de l’État ». C’est bien elle qui élabore « la stratégie et la doctrine technique en matière de numérique et d’intelligence artificielle de l’État », même si le texte prévoit qu’elle le fasse en lien avec la nouvelle DITSP, les ministères et autres administrations. Ariane sera aussi chargée de prendre en compte, dans cette doctrine, les prescriptions de l’ANSS",
+        "content": "On commence la semaine en douceur ! Même avec toute la meilleure volonté du monde, les réponses des IA ont une part d’aléatoire. Ce n’est (pour une fois) pas entièrement de leur faute, mais celle des ordinateurs qui ne peuvent pas toujours calculer de manière exacte de simples additions, entrainant l’effondrement d’un pilier des mathématiques dans les processeurs : l’addition n’est plus associative. Il y a quelque temps, nous avions expliqué le fonctionnement des nombres en informatique . Les ordinateurs ne comprennent que deux choses : 0 et 1, ils sont binaires. Il faut tout construire à partir de là, à commencer par les nombres entiers relatifs (positifs et négatifs), les décimaux, etc. Pour les entiers, on parle de INT (integer) avec les INT4, INT8, INT16, INT32 ou encore INT64 ; chacun avec respectivement 4, 8, 16, 32 et 64 bits. Même chose avec les nombres à virgule flottante, ou FP, généralement de 4 à 64 bits également. Petit avertissement : si vous n’êtes pas à l’aise avec ces notions, mieux vaut lire les deux articles ci-dessous : Les nombres en informatique : entiers, virgule flottante, simple et double précision (FP32/64), Tensor Float (TF32)… #Nextquick : comment fonctionnent les IA génératives, en 5 minutes Représenter 0,1 en binaire (virgule flottante) : bon courage… Des nombres, il en existe une infinité en mathématiques, impossible donc de tous les représenter avec un nombre fini de bits. Conséquence, il y a des approximations, et il ne faut parfois pas chercher loin : prenons 0,1 qui n’est représentable dans aucun des formats FP4 à FP64. FP4 : 0, soit une erreur de 100 % FP8 : 0,1015625 (13/128), soit une erreur de 1,6 % (variante E4M3 avec exposant sur 4 bits) FP8 : 0,09375 (3/32), soit une erreur de 6,25 % (variante E5M2 avec exposant sur 5 bits) FP16 : 0,0999755859375 (819/8192), soit une erreur de 0,0244 % (2,4 × 10⁻² %) FP32 : 0,100000001490116119384765625 (13421773/2²⁷), soit une erreur de 0,00000149 % (1,5 × 10⁻⁶ %) FP64 : 0,1000000000000000055511151231257827021181583404541015625 (3602879701896397/2⁵⁵), soit une erreur de 5,6 × 10⁻¹⁵ % Un ordinateur compte en base 2 (0 et 1, deux possibilités), alors que nous comptons en base 10 (0 à 9, dix possibilités). En mathématiques, un nombre à virgule fini peut forcément s’écrire sous la forme d’un entier divisé par une puissance de 10. En informatique, c’est la même chose, mais en base 2. Pour qu’un nombre à virgule fini ait une représentation finie dans le monde binaire, il faut donc qu’il puisse se mettre sous la forme d’une fraction avec le dénominateur qui est une puissance de 2. Ce n’est pas le cas de tous les nombres, loin de là. 0,1 est un exemple : 0,1 = 1/10, mais 10 n’est pas une puissance de 2 (2, 4, 8, 16, 32, 64, 128, 256, 512…). Attention, on parle ici de fraction irréductible : 5/10 = 1/2 et peut s’écrire parfaitement en binaire avec 0,1₂. On convertit à la main deux nombres : 0,375 et 0,1 Pour convertir un nombre à virgule, on multiplie donc par 2 autant de fois qu",
         "alert": false
       }
     },
     {
-      "id": "799483c9cb5cfe87",
-      "title": "Olala ! On a testé des IA génératives sur CPU, avec 5 machines et plus de 1 000 prompts",
-      "url": "https://next.ink/268574/olala-on-a-teste-des-ia-generatives-sur-cpu-avec-5-machines-et-plus-de-1-000-prompts/",
+      "id": "74243d0f1db92a84",
+      "title": "Linux Mint 27 bêta : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+      "url": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
       "source": "Next",
-      "summary": "Plus, c’est pas toujours mieux Combien de tokens par seconde est capable de générer Olala sur un processeur ? Nous l’avons mesuré sur cinq machines. Nous avons également comparé Olala à six autres modèles, toujours sur un CPU. Next vous propose enfin un petit outil dans le navigateur pour comparer visuellement la vitesse d’affichage des réponses des LLM. Olala est le nom de la première intelligenc",
-      "published_at": "2026-11-27T10:34:49+00:00",
+      "summary": "Un peu de cannelle ? La bêta publique de Linux Mint 27 est disponible depuis peu, et avec elle une vaste modernisation de la base, qui passe à Ubuntu 26.04. Inaugurant une nouvelle convention de nommage, cette version 27, surnommée « Adrien », embarque bon nombre de nouveautés, dont Cinnamon 6.8, une prise en charge complète de Wayland et plusieurs nouvelles applications. Comment ça 27, alors que ",
+      "published_at": "2026-11-30T09:26:00+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -479,17 +479,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Plus, c’est pas toujours mieux Combien de tokens par seconde est capable de générer Olala sur un processeur ? Nous l’avons mesuré sur cinq machines. Nous avons également comparé Olala à six autres modèles, toujours sur un CPU. Next vous propose enfin un petit outil dans le navigateur pour comparer visuellement la vitesse d’affichage des réponses des LLM. Olala est le nom de la première intelligence artificielle générative développée par OVH. Elle est issue du rachat de Dragon LLM, dont les équipes ont intégré OVHai LLM. En plus d’être souverain (modulo les données de pré-entrainement, dont plus de 50 % viennent de chez NVIDIA), le modèle a une particularité : « Olala-v1.0-mini-7A1B a été conçu avec pour objectif principal un déploiement basé sur l’inférence par processeur (CPU) ». #Nextquick : comment fonctionnent les IA génératives, en 5 minutes Son architecture est composée d’un « nombre élevé d’experts peu coûteux à stocker dans la mémoire vive (RAM), seuls environ 1 milliard de paramètres sont lus par jeton (token), et le cache KV est, par conception, de taille réduite ». Nous avons déjà longuement détaillé ces différents points dans la première partie de notre dossier sur Olala . Olala : on a disséqué le modèle d’OVH Avec Olala, OVH vise un « Mythos européen » et un modèle à 3 000 milliards de paramètres Après les promesses, place aux benchs. Dans cette actualité, nous n’allons pas analyser la qualité des réponses, chacun peut se faire une idée précise via le chatbot disponible en ligne , avec quatre niveaux de raisonnement (de aucun à approfondi), mais la vitesse de traitement des tokens. Le nombre de tokens/s correspond à la vitesse à laquelle le modèle traite les données pour vous répondre. Si le modèle « raisonne », les tokens générés pendant la phase de réflexion doivent être pris en compte. Ils ne sont pas forcément visibles dans le message en sortie, mais ils sont calculés durant les phases intermédiaires. CPU vs GPU vs LLM : le premier est souvent à la traine Avec la généralisation du raisonnement, vous attendez parfois de quelques secondes à plusieurs minutes avant d’avoir une réponse d’un chatbot branché à un LLM. Un constat valable aussi bien pour les modèles commerciaux comme ChatGPT et Claude que pour les modèles à poids ouverts comme Olala, Mistral, Qwen et GLM. Au début de l’année, nous avions déjà comparé CPU et GPU sur le LLM Gemma 4 de Google , un modèle de 26 milliards de paramètres, avec 3,89 milliards actifs par token (c’est un MoE qui n’active que certains experts par couche pour limiter les calculs). Sur un serveur avec 24 cœurs CPU, le temps de réponse était 30 fois plus lent que sur un VPS (serveur privé virtuel) avec un GPU L40S de NVIDIA. [Tuto] Utiliser des IA génératives en local et influence du GPU sur les performances Au-delà des chiffres, on peut voir sur la vidéo dans l’actualité que le temps d’attente entre chaque mot est lent, très lent. Que ce soit pour générer du texte ou du code, c’est la même chose. Les",
+        "content": "Un peu de cannelle ? La bêta publique de Linux Mint 27 est disponible depuis peu, et avec elle une vaste modernisation de la base, qui passe à Ubuntu 26.04. Inaugurant une nouvelle convention de nommage, cette version 27, surnommée « Adrien », embarque bon nombre de nouveautés, dont Cinnamon 6.8, une prise en charge complète de Wayland et plusieurs nouvelles applications. Comment ça 27, alors que l’actuelle version stable est la 22.3 ? Comme nous l’avions indiqué, Clément Lefebvre, développeur principal de Mint, a changé la nomenclature de son système . D’abord, le rythme de parution passe à une version par an, en fin d’année, en reprenant le numéro de l’année suivante. Une pratique courante dans le monde logiciel, Apple l’ayant par exemple adoptée depuis ses versions 26. Ensuite, les noms des versions : puisque Mint a déjà fait le tour de l’alphabet avec des prénoms féminins, c’est désormais au tour des masculins, d’où « Adrien » qui inaugure le nouveau cycle. Linux Mint 27 se présente quoi qu’il en soit comme une version majeure, bâtie sur Ubuntu 26.04 LTS et un noyau Linux 7.0. Pour rappel, l’actuelle branche 22.X repose sur Ubuntu 24.04, Mint n’utilisant que les moutures LTS (long term support) de Canonical. Le saut est donc important. Cinnamon 6.8 et Wayland La version 6.8 de Cinnamon est sortie séparément fin octobre. Elle est donc intégrée dans l’édition standard de Linux Mint 27, avec pour principale nouveauté le support complet de Wayland. Entre autres prises en charge, on retrouve l’accélération 3D, le HiDPI, la mise à l’échelle fractionnaire, les dispositions de clavier, les méthodes de saisie et les gestes sur écran tactile et pavé tactile. L’économiseur d’écran et l’écran de verrouillage ont été réécrits pour l’occasion et intégrés à Cinnamon. Ils fonctionnent sous Wayland comme sous X11 (qui ne disparait pas). Source : Next Le gestionnaire de fichiers Nemo évolue fortement. Il gagne ainsi un volet d’aperçu (on l’ouvre avec F7 ou depuis la barre d’état) pour l’audio, les images et les vidéos. Ce volet affiche aussi des métadonnées, comme la date et l’appareil de prise de vue. Les dossiers s’affichent plus vite, car le délai minimal de 200 ms de Cinnamon 6.6 a été supprimé. La recherche interactive est remplacée par une barre de recherche avec une vue filtrée. On note aussi un gros changement pour la barre de progression d’une copie vers un périphérique amovible : elle tient désormais compte du cache. Elle peut donc mettre plus de temps à atteindre 100 %, mais l’écriture est alors réellement terminée. Dans les notes de version, on peut également voir l’arrivée d’une nouvelle visionneuse de dispositions de clavier pour remplacer gnome-kbd (qui n’est plus maintenu). Les captures d’écran sont gérées elles aussi par un nouvel outil, qui permet de capturer une fenêtre avec son ombre ou non, de choisir l’écran ou encore de recadrer l’image avant de la copier ou de l’enregistrer. On peut lire en outre la prise en charge de WPA3 pour le Wi-Fi",
         "alert": false
       }
     },
     {
-      "id": "2abdb824d9fa04cc",
-      "title": "La faille NFS2ROOT permet de prendre le contrôle de NAS et nœuds Kubernetes",
-      "url": "https://next.ink/270556/la-faille-nfs2root-permet-de-prendre-le-controle-de-nas-et-noeuds-kubernetes/",
+      "id": "8c55c84fb1da679b",
+      "title": "☕️ Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows",
+      "url": "https://next.ink/brief-article/microsoft-se-prepare-a-supprimer-le-client-telnet-dans-une-prochaine-version-de-windows/",
       "source": "Next",
-      "summary": "Bien cachée depuis 12 ans La vulnérabilité CVE-2026-99362, surnommée NFS2ROOT et corrigée le 19 novembre, permet à n’importe quel client qui atteint le port 2049 d’un serveur NFS Linux d’écrire dans la mémoire du noyau, sans s’authentifier. Présente depuis 12 ans dans le noyau, elle a été repérée la première fois par un chercheur de l’ANSSI, Jérémy Jean. Le serveur NFS ( Network File System ) inté",
-      "published_at": "2026-11-27T08:44:42+00:00",
+      "summary": "Microsoft vient d’ajouter le client Telnet à la liste des fonctions obsolètes de Windows. L’éditeur se prépare donc à évincer le vénérable telnet.exe de son système d’exploitation. Il ne fournit toutefois aucune date, se contentant d’indiquer que Telnet sera « supprimé de Windows dans une version ultérieure », probablement courant 2027. Telnet a été désactivé par défaut dans Windows depuis Vista, ",
+      "published_at": "2026-11-30T09:03:07+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -498,17 +498,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Bien cachée depuis 12 ans La vulnérabilité CVE-2026-99362, surnommée NFS2ROOT et corrigée le 19 novembre, permet à n’importe quel client qui atteint le port 2049 d’un serveur NFS Linux d’écrire dans la mémoire du noyau, sans s’authentifier. Présente depuis 12 ans dans le noyau, elle a été repérée la première fois par un chercheur de l’ANSSI, Jérémy Jean. Le serveur NFS ( Network File System ) intégré au noyau Linux (nfsd) est aujourd’hui très utilisé, notamment dans les NAS et les nœuds de stockage Kubernetes. Le 19 novembre, une faille critique a été corrigée pour ce composant dans le noyau Linux et a été rétroportée pour toutes les branches actuellement supportées . Avec un score CVSS 3.1 de 9,8 sur 10 , elle atteint presque la sévérité maximale. Une réponse rangée dans un espace vide Le problème se situe dans le fonctionnement du protocole NFS. Il permet ainsi à un client de renvoyer une requête interrompue sans qu’elle soit exécutée deux fois. Pour éviter ce scénario, le serveur garde en mémoire une copie de sa dernière réponse pour chaque session. C’est au client d’indiquer la place à réserver à cette copie. Or, rien ne l’empêche de demander zéro octet. Le défaut vient d’une vérification manquante, car en envoyant une requête d’une longueur bien précise, l’attaquant fait croire au serveur que sa réponse a été préparée sans erreur, alors qu’elle ne l’a pas été entièrement. Le serveur range ensuite cette réponse complète dans l’espace de zéro octet réservé plus tôt. Vous l’aurez deviné, la réponse déborde alors sur les zones voisines de la mémoire du noyau. Le débordement porte sur 80 octets, dont 61 hors de l’espace prévu. Selon OpenSec , l’attaquant peut choisir le contenu de 40 d’entre eux. Le même défaut permet aussi de lire une partie de la mémoire voisine. Tout cela se produit avant que le serveur vérifie l’identité du client : l’attaquant n’a besoin ni de compte, ni d’accès à un partage, expliquant en partie la note très élevée de la faille. Le défaut a été introduit en mars 2014, avec la version 3.16 de Linux, et il est resté dans le noyau depuis tout ce temps. Source : OpenSec Une prise de contrôle revendiquée, mais pas publiée OpenSec, qui détaille le fonctionnement de la faille, décrit une chaîne d’exploitation en cinq étapes : La première écriture hors limites corrompt les données de gestion de l’emplacement voisin Une requête rejouée renvoie alors 3,8 Ko de mémoire du noyau, suffisant pour calculer le décalage de KASLR, la protection qui rend aléatoire l’emplacement du noyau en mémoire Un pointeur spécialement conçu conduit le noyau à libérer un objet choisi par l’attaquant L’attaquant remplit cette mémoire avec une fausse fonction de rappel, construite à partir de noms de clients NFS Quand il coupe la connexion, nfsd appelle la fausse fonction, et le noyau exécute /bin/sh avec les droits root Dans la courte vidéo publiée par OpenSec, la machine visée affiche « root », puis « uid=0(root) », puis s’éteint, constituant la preuve de ",
+        "content": "Microsoft vient d’ajouter le client Telnet à la liste des fonctions obsolètes de Windows. L’éditeur se prépare donc à évincer le vénérable telnet.exe de son système d’exploitation. Il ne fournit toutefois aucune date, se contentant d’indiquer que Telnet sera « supprimé de Windows dans une version ultérieure », probablement courant 2027. Telnet a été désactivé par défaut dans Windows depuis Vista, mais le composant dédié reste accessible, même dans Windows 11, au travers des fonctionnalités optionnelles du système. Telnet reste activable sous Windows 11 – capture d’écran Next Créé en 1969 et formalisé grâce au travail de codification de John Postel dans les années 70, Telnet est pour mémoire un protocole de communication client serveur, utile pour paramétrer ou tester certains matériels ne disposant pas d’une interface de gestion web. Son usage est déconseillé depuis longtemps, dans la mesure où il n’apporte ni authentification du serveur, ni création d’un canal chiffré et authentifié, contrairement à SSH, apparu dans les années 90. Il reste cependant employé dans certains réseaux, comme l’a mis en lumière la découverte, début 2026, d’une faille de sécurité exposant les services Telnet accessibles sur Internet . Telnet permet aussi (et surtout !) de regarder Star Wars en ASCII – capture d’écran Next Outre Telnet, Microsoft a également programmé la fin prochaine du support de Media Transfer Protocol (MTP) via Bluetooth, le protocole restant disponible via USB.",
         "alert": false
       }
     },
     {
-      "id": "766f2e438f4ed374",
-      "title": "Claude sait maintenant produire des applications à partir d’artefacts",
-      "url": "https://next.ink/270124/claude-sait-maintenant-produire-des-applications-a-partir-dartefacts/",
+      "id": "c87bb93c65fec8ed",
+      "title": "La RAM hors de prix pourrait durer jusqu’en 2028",
+      "url": "https://next.ink/270739/la-ram-hors-de-prix-pourrait-durer-jusquen-2028/",
       "source": "Next",
-      "summary": "Danger d'addiction Dans un élan ressemblant à celui des Progressive Web Apps en son temps, Claude peut maintenant produire des applications à partir des artefacts, sur Windows et macOS pour l’instant. Elles peuvent se comporter comme des applications classiques, selon le niveau de permission accordé. Claude, via son application de bureau, peut produire facilement des artefacts. Il s’agit, dans les",
-      "published_at": "2026-11-26T08:20:00+00:00",
+      "summary": "J'ai le portefeuille qui RAMe C’est la question à 1 000 milliards de dollars : quand va-t-on pouvoir acheter des appareils électroniques à des prix décents ? La crise de la mémoire fait flamber les prix des smartphones, ordinateurs, consoles, de tout ce qui a besoin d’un peu de RAM et de stockage flash pour fonctionner. Il se pourrait qu’une éclaircie apparaisse dans la tempête, mais pas avant 202",
+      "published_at": "2026-11-30T08:04:16+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -517,17 +517,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Danger d'addiction Dans un élan ressemblant à celui des Progressive Web Apps en son temps, Claude peut maintenant produire des applications à partir des artefacts, sur Windows et macOS pour l’instant. Elles peuvent se comporter comme des applications classiques, selon le niveau de permission accordé. Claude, via son application de bureau, peut produire facilement des artefacts. Il s’agit, dans les grandes lignes, de petites pages web que Claude fabrique pour répondre à un besoin exprimé dans un échange. Cela peut être un document, un tableau, un graphique, voire un outil interactif plus complet ou un jeu. L’objet est produit à part et classé dans une section dédiée, depuis laquelle on peut rouvrir les artefacts existants. On peut aussi les modifier via des prompts et les partager à d’autres personnes. S’il fallait Claude jusqu’à présent pour y accéder et les lancer, une nouvelle fonction permet de les installer pour leur insuffler une forme d’indépendance. « Install as app » Si vous possédez l’application Claude sur Windows et macOS et que vous installez la dernière mise à jour, une fonction apparait désormais en bêta : « Install as app », ou en français « Installer en tant qu’application ». On peut l’activer depuis un artefact. Le résultat est alors simple : ce qui s’ouvrait auparavant dans Claude se lance désormais dans une fenêtre dédiée, comme le ferait un site web dans un navigateur compatible avec les Progressive Web Apps. L’artefact devient en effet une application web, avec plusieurs réglages supplémentaires possibles. Si la présence de Claude reste nécessaire, l’application peut être épinglée à la barre des tâches ou au Dock et être lancée indépendamment. Il n’y a ni empaquetage ni signature à faire. L’application utilise le compte Claude de l’utilisateur, ce qui évite toute clé d’API ou connexion séparée. Par défaut, les permissions accordées à l’application sont celles d’une page web. L’application ne peut donc pas faire davantage, à moins de recevoir des permissions spécifiques. Tout accès à une fonction système comme le microphone ou la caméra réclame une autorisation. On peut également lui accorder les notifications, l’affichage au premier plan ou – tout aussi intéressant – les raccourcis globaux. Ces derniers permettent pour rappel d’intercepter un appel à une fonction et de la prendre en charge au sein de l’application. C’est ce que font par exemple les clients e-mail quand vous cliquez sur un lien « mailto: ». Enfin, on peut accorder à l’application un accès complet à l’ordinateur. Exemples, garde-fous et limitations Pour bien montrer l’utilité de la fonction, Anthropic fournit plusieurs exemples : Linnet (un éditeur d’images prenant en charge les couches), Phosphor (un gestionnaire de fichiers), Sift (pour définir des règles de présentation et d’organisation sur des dossiers), Tern (un terminal appelant Claude pour expliquer et aider) et Vitals (une petite application pour surveiller les performances de la machine). Chaque lien ",
+        "content": "J'ai le portefeuille qui RAMe C’est la question à 1 000 milliards de dollars : quand va-t-on pouvoir acheter des appareils électroniques à des prix décents ? La crise de la mémoire fait flamber les prix des smartphones, ordinateurs, consoles, de tout ce qui a besoin d’un peu de RAM et de stockage flash pour fonctionner. Il se pourrait qu’une éclaircie apparaisse dans la tempête, mais pas avant 2028. Il faudra faire le dos rond au moins jusqu’en 2028, prévoit S&P Global. Le cabinet projette en effet que les expansions des capacités de production de DRAM chez les fabricants ne feront sentir leurs effets que dans deux ans. D’ici la fin de cette année, ces capacités devrait représenter l’équivalent de 184 000 plaquettes de silicium de 300 mm supplémentaires chaque mois. Elles atteindront 434 000 fin 2027, puis quasiment doubler en 2028 (819 000), selon l’analyse partagée par GamesIndustry.biz . Image : S&P Global Ces disques servent à fabriquer les puces mémoire. À partir de 2028, l’offre pourrait alors rattraper la demande et les prix commenceraient à baisser… mais il faudra que la demande reste stable et que les nouveaux sites de production démarrent comme prévu. Globalement, S&P Global prévoit une capacité mondiale de production de DRAM en hausse de 82 % d’ici la fin 2030, pour atteindre 3,64 millions de plaquettes de silicium par mois. Samsung, SK hynix et Micron représenteront alors environ 80 % de la hausse. 2028 est une estimation optimiste si l’on en croit SK hynix, qui prévoit une pénurie jusqu’en 2030. Mémoire : pénurie jusqu’à fin 2030, des puces SK hynix en partie « Made in USA » Les datacenters auront la priorité Gardons la tête froide. « Si la demande des centres de données augmente, elle pourrait rapidement absorber une partie de l’offre supplémentaire », prévient l’analyste Neil Barbour. « Les fabricants de mémoire augmentent leurs capacités de production sans viser spécifiquement le marché grand public. La construction de centres de données leur permet d’enregistrer des revenus et des marges records. Ces capacités supplémentaires sont donc avant tout destinées à répondre à cette demande. » Les serveurs IA des centres de données utilisent de la HBM, une mémoire à haut débit utilisée par les GPU, et de la DDR5 comme mémoire vive pour leurs processeurs. La production de mémoires DDR4 et DDR5 pour les PC et autres appareils grand public peut donc rester sous pression de la demande énorme des datacenters. « Si la construction de centres de données plafonne pour des raisons réglementaires ou simplement parce que la demande est moins forte que prévu, une plus grande partie de ces capacités pourrait être consacrée à la DRAM classique », ajoute Neil Barbour. D’après ces données du cabinet, « on ne pourra guère commencer à en parler avant 2028. » La DDR4 commence à lâcher du lest Depuis le « jeudi noir » du 5 novembre , les actions des grands acteurs de l’IA ont essuyé une déculottée plus ou moins sévère : quasiment - 20 % pour NVIDIA entre le",
         "alert": false
       }
     },
     {
-      "id": "8a0cc257d860eb75",
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+      "id": "94314837b3a0a593",
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
       "source": "Ars Technica",
-      "summary": "The message from the Trump administration to one of the world’s leading semiconductor companies was clear: Give the US government a chunk of your company. Right now. Or else. Do not make the “mistake of thinking that this is a negotiation,” Commerce Department lawyer David Shapiro told the chief financial officer of the Intel Corporation in August 2025, according to internal notes from a company c",
-      "published_at": "2026-11-27T12:05:01+00:00",
+      "summary": "As Nvidia CEO Jensen Huang prepares to face Congress for the first time, his company remains in damage-control mode. Nvidia must defend its decision to reinstate Huang while confronting evidence that some of its most advanced chips were illegally diverted to China on his watch. This weekend, Bloomberg reported that evidence includes powerful Blackwell chips found in a Chinese data center linked to",
+      "published_at": "2026-11-30T18:28:09+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -536,36 +536,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "The message from the Trump administration to one of the world’s leading semiconductor companies was clear: Give the US government a chunk of your company. Right now. Or else. Do not make the “mistake of thinking that this is a negotiation,” Commerce Department lawyer David Shapiro told the chief financial officer of the Intel Corporation in August 2025, according to internal notes from a company call contained in a federal lawsuit. “The President is expecting to announce a deal on these terms on Friday.” Shapiro acknowledged that “the Board could choose not to accept the offer,” according to a summary of his remarks prepared for Intel’s directors. But the Trump administration official “noted that rejection will have consequences that [Shapiro] cannot predict.” Read full article Comments",
+        "content": "As Nvidia CEO Jensen Huang prepares to face Congress for the first time, his company remains in damage-control mode. Nvidia must defend its decision to reinstate Huang while confronting evidence that some of its most advanced chips were illegally diverted to China on his watch. This weekend, Bloomberg reported that evidence includes powerful Blackwell chips found in a Chinese data center linked to Alice Huang, the former Megaspeed founder, accused Chinese spy , and one of the women with whom Huang admitted to having an affair. Donald Trump and his administration pushed Nvidia to reinstate Huang. It seems the Trump administration offered reassurances that it would not investigate Nvidia for criminal misconduct, as Trump has repeatedly claimed there is no evidence that Huang’s leadership of Nvidia posed a national security threat. Read full article Comments",
         "alert": false
       }
     },
     {
-      "id": "24a3737a5088d9a0",
-      "title": "Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets",
-      "url": "https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/",
-      "source": "Ars Technica",
-      "summary": "On Tuesday, a US jury convicted one of China’s key telecommunications and AI giants, Huawei Technologies, of stealing trade secrets from US tech firms and evading sanctions against Iran. Although the longrunning charges stem back to 2018, the verdict coming now threatens to inflame US-China tensions at a sensitive time, just as Donald Trump prepares to increase tariffs on China . In a press releas",
-      "published_at": "2026-11-25T16:33:45+00:00",
-      "region": "",
-      "tags": [
-        "hardware"
-      ],
-      "lang": "en",
-      "dedupe": true,
-      "data": {
-        "topic": "hardware",
-        "content": "On Tuesday, a US jury convicted one of China’s key telecommunications and AI giants, Huawei Technologies, of stealing trade secrets from US tech firms and evading sanctions against Iran. Although the longrunning charges stem back to 2018, the verdict coming now threatens to inflame US-China tensions at a sensitive time, just as Donald Trump prepares to increase tariffs on China . In a press release , however, the US Department of Justice celebrated the outcome as critical to protecting the US financial system, the global telecommunications industry, and US national security. The jury convicted Huawei of charges including bank fraud, conspiracy to defraud the US, money laundering conspiracy, and “substantive” violations of the International Emergency Economic Powers Act. Read full article Comments",
-        "alert": false
-      }
-    },
-    {
-      "id": "705bbf5c49e83088",
-      "title": "Fin du support de Windows Server 2016 : le plan d’action des PME avant le 12 janvier 2027 - Solutions-Numeriques",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONlNwOEI0YkRqdjFCNk5QcmNRbkh6aUNZRFBMTzR3dTh5aTllWWxfcVVYaE1RQnA2blZPazgtNUkyMUVKcThMNWJVTnpQSWZDakwyaDQ4bzk1NXAtbWNQUWIxNFA2WnBlRzI1cFBpWGlZRURDdlRQVWhfM2Q0WVlOUk5Rb3ZoSnJTa3RWMFpRbmdZR2ZVeGZFTXQ2TzVXS3YwS0diUHp6X2JoYU5Fa2Z2QUo0UEd0R3EwRm5yNE9rckJDUQ?oc=5",
+      "id": "b5270187d2cb40e4",
+      "title": "AWS défie Microsoft 365 et Google Workspace avec sa bureautique pilotée par des agents IA - Solutions-Numeriques",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3FUTkpCMzVSdkdrVEIxeTFXV3AxblBqZXkyZDNseWduQ2prejVoMG9TbElJMk5WdVU5aDNjcWcwcmZzWUZwRkZGZWdmZmJYYUR5MFpFMGNiLW1NelFSLVl2Slp0UzVqNnBRNFI5OW5OTmFkZWlCTlRZRml2bktWM1lwazRiN0tJa1dGTDVOZktUWklMSWJFRDlycTdBWHhuYTcyaEtHQVo5ZmNyQk9oYjFMaw?oc=5",
       "source": "Google News · fin de support Windows",
-      "summary": "Fin du support de Windows Server 2016 : le plan d’action des PME avant le 12 janvier 2027 Solutions-Numeriques",
-      "published_at": "2026-11-26T12:14:06+00:00",
+      "summary": "AWS défie Microsoft 365 et Google Workspace avec sa bureautique pilotée par des agents IA Solutions-Numeriques",
+      "published_at": "2026-12-01T09:17:52+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -574,17 +555,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Fin du support de Windows Server 2016 : le plan d’action des PME avant le 12 janvier 2027 Solutions-Numeriques",
+        "content": "AWS défie Microsoft 365 et Google Workspace avec sa bureautique pilotée par des agents IA Solutions-Numeriques",
         "alert": false
       }
     },
     {
-      "id": "95724a0ef26bb4fb",
-      "title": "Windows : Microsoft acte la fin prochaine du client Telnet - PC Astuces",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQlBKNHY2alllMlhVSkRDNmZFa0lRN0czQk5wT3laN004MmhDc2dhczJmdGJ3TTR3S25rYlgwTzFJOXczTGRhSXZGT2N6WW1lRnU4dGtKVXBOc09hVG5PQUZhNzZ5VkVzZmtzblBDb0Y2MGYwRkpmN1JqUGhNWEtKQloybUI0SDlIQkUxTy1kSlZsV29lTFdwVVdWQWdEems?oc=5",
+      "id": "71725c2856012e3b",
+      "title": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows - Next.ink",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZEVDNS1abHNPbFQzX1h4Tm1FRTZIZmQ4UlcxVzQtTFFxNHBDVjRXRmZ0NjU2TDREZnFNYklvX190ajAtbnQ3LWxQWEdMRXF6cEQ2dlhKX0FENUF6MVpmX19xY2Z1UXNtSEJ2RmF3V2MxRU9YRnl3RERpSFV6UGdhRTBOZk1JWnhnMHRJVGlGQXBuclJ3a3c1Q0laRmV1N2FDY0VwWENCZ2xybXR0UWY2R0dzVGQyTG1nLXZj?oc=5",
       "source": "Google News · fin de support Windows",
-      "summary": "Windows : Microsoft acte la fin prochaine du client Telnet PC Astuces",
-      "published_at": "2026-11-26T14:02:58+00:00",
+      "summary": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows Next.ink",
+      "published_at": "2026-11-30T09:03:07+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -593,17 +574,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Windows : Microsoft acte la fin prochaine du client Telnet PC Astuces",
+        "content": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows Next.ink",
         "alert": false
       }
     },
     {
-      "id": "80edf5faa388d7df",
-      "title": "Black Friday : dernière chance pour profiter d'Office 2024 à 21,27 € et de Windows 11 Pro à 12,25 € chez Godeal24 - iPhoneAddict.fr",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0JvS0x1RUJmVXZaNHB5bU9ZQWFJcmNLSXRNRmdfenllazR4V1NNMUxKXzZjLU5zTHJ0cU51ZVFzbldIdEkxYW1vRzlCQndPVGYySm1HZFAtbS13dXdDUFFUX0EtcjVhSFhwUnM4SHBWRGgyUzROSVZRWGZtTUZGQmZpOXFGRnJRSk1acjUwYk8zVFA1eVNVMFh4SUQ2REhRLUkzeVQ3TDZVX1U0bHJEbjFCdktTZ2YySHpMWG1NN2hSdkE?oc=5",
+      "id": "68c8b0f3b63f4e3b",
+      "title": "Rétablissement de la possibilité d'exécuter des applications Android sur Windows 11 26H2 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR1VKQkQyODJqdUVNODJvbnBWV1JScjJuSkRncG5jVjMwWm92THVreTJtQnRoOWNLLUZWZ1IxZFNOZWpCMjh1YnAwLWhLNU1ENGVhZTR0anpLWG5QY3hhVDZ0TmxoUFltMDVDX1pxZkoweWxXdGs1Sk81YXFUbjZabVhkN3piMXRUVXNySTFXbHM?oc=5",
       "source": "Google News · fin de support Windows",
-      "summary": "Black Friday : dernière chance pour profiter d'Office 2024 à 21,27 € et de Windows 11 Pro à 12,25 € chez Godeal24 iPhoneAddict.fr",
-      "published_at": "2026-11-26T10:54:31+00:00",
+      "summary": "Rétablissement de la possibilité d'exécuter des applications Android sur Windows 11 26H2 Vietnam.vn",
+      "published_at": "2026-12-01T04:10:46+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -612,17 +593,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Black Friday : dernière chance pour profiter d'Office 2024 à 21,27 € et de Windows 11 Pro à 12,25 € chez Godeal24 iPhoneAddict.fr",
+        "content": "Rétablissement de la possibilité d'exécuter des applications Android sur Windows 11 26H2 Vietnam.vn",
         "alert": false
       }
     },
     {
-      "id": "4f8de176f968a555",
-      "title": "25 ans après sa sortie, Windows XP est toujours plus populaire que d'autres OS récents de Microsoft - BuzzArena",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcll1dHE0bHRRajR1bzBQNDRQZVZ1bDhYUjA0aUlzeWh6UEZWbFl5RUp0SnJHNjYzNGQxb09vTUEzdWF2SDQzY1hhSTJleWZfZE11Y2RQdVVldWU4SmdHWl9BbFdkNlpvQmtpUy1LY1k2TTdwUTRaQVBZTS1JekI3SVpZTVdjMjdhQ2tTOGpDSjBpcHFsVWQ0TnBBZkZhYjIwLWF4UEtHTENXQlVCZk40TnZDZm54X2E5emg5bks0XzItTUdPd1UxOWdYcw?oc=5",
+      "id": "9522f8bd3d18f74a",
+      "title": "Microsoft fait marche arrière : ces trois fonctions IA ne verront pas le jour dans Edge - PC Astuces",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTkM1WkF5SHhsV09EdDdHUjBocVhsa1RqcVV6T1E4c213NjItTUd2VXNqNVRtNjZieWNtOTBBVVhZcVRraUl2bXg5VHNYbjdrWVdNZ0J4eWhpOVlXdlVwbGhmczJEOVVjU1BwWWo5Z0RLcVlDa1MtNGNjS1dHZEhfVk5xb1ItS3pjRFNrdjNPRU1YTmhtcU1NTHl3UW5MWmdGMXI4cGJ4ZVVRRkFmTHlSX3FkVWd3TjdjbHRSSURBTDZKaEhiTkE?oc=5",
       "source": "Google News · fin de support Windows",
-      "summary": "25 ans après sa sortie, Windows XP est toujours plus populaire que d'autres OS récents de Microsoft BuzzArena",
-      "published_at": "2026-11-26T22:43:50+00:00",
+      "summary": "Microsoft fait marche arrière : ces trois fonctions IA ne verront pas le jour dans Edge PC Astuces",
+      "published_at": "2026-11-30T08:04:30+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -631,17 +612,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "25 ans après sa sortie, Windows XP est toujours plus populaire que d'autres OS récents de Microsoft BuzzArena",
+        "content": "Microsoft fait marche arrière : ces trois fonctions IA ne verront pas le jour dans Edge PC Astuces",
         "alert": false
       }
     },
     {
-      "id": "5b4141159fbd1b67",
-      "title": "512 Go SSD, 16 Go RAM, Intel Ultra 5, Windows 11 Pro... et -40% sur ce mini PC du tonnerre ⚡ - 01net.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRURlYkNwN1FWLVJzejVrZGVWVUlXUVRLb201M1N5UExhRUNXand5RV84eXEyM3hLNEdjeG9GMks3NnNCWXlEd2hjZ0d2YVhRbGRFNHFkLW9EQkFZQ1g4Q01UZ2ZEVEFSSko5YVFfd211aFlTcGIwbHdSRlFlVTRubEEzTzBEbU1hWG5aNDNJQml1cXFWemVvWFVjUkVWRlVuMHB4NURhU3Y4b2tnODNLdUpPS0dqRnpwTEpvSkd2eEVrQ0E?oc=5",
+      "id": "e96ae9d1a2bb0f36",
+      "title": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public - Next.ink",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFBoWWtnbmxpSHUwUlVOcmVQZC1GVmR6VWdNTUJmYlIxUnJfLURfSnlCMWpzak03WlFaTGR2RUhwbGdDUVhOc2RKb1BiNU96dXJJZkcyMkk3UjFlMVROY2EyV19uU3JhRzA1RkQ2QWd3OGVocmh3WnJFd194X0IwU29XOEljaWtMQ25nRl9HX0lZX0V0WGlqdmdsWWYyRnBzWk1WQw?oc=5",
       "source": "Google News · prix SSD RAM",
-      "summary": "512 Go SSD, 16 Go RAM, Intel Ultra 5, Windows 11 Pro... et -40% sur ce mini PC du tonnerre ⚡ 01net.com",
-      "published_at": "2026-11-27T14:27:22+00:00",
+      "summary": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public Next.ink",
+      "published_at": "2026-11-30T15:31:00+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -650,17 +631,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "512 Go SSD, 16 Go RAM, Intel Ultra 5, Windows 11 Pro... et -40% sur ce mini PC du tonnerre ⚡ 01net.com",
+        "content": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public Next.ink",
         "alert": false
       }
     },
     {
-      "id": "35431a613c9e4eae",
-      "title": "La mémoire pourrait coûter deux fois moins cher en 2028, mais rester sous tension en 2027 - Pause Hardware",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tQkt5bmxrdlRQT21UcF9ZTzU1UmRMTHFxTTBmdWtGeEZYOE5oMV8wT0hJaU0wOWJhazNRdU1NTDcwU1Z3RDZxTkp6bjEyTC1aNDhEamJoTDdxNWtmRDU3Um1aVnpvdG9HWDVXazZQRTQ?oc=5",
+      "id": "28710d3f4f1e82d5",
+      "title": "Prix des smartphones : la mémoire pèse sur 2027 - BlogNT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaU9mdG9YRUNyU1ZEMVdJNzBlMUMzaEZWb3F2SlNfc3dGYWpQUFRlU09Mal9La0xzS1FkamdUWV9SQTl5OVdiVW96d3RoQ1o3X0M5OVhlQXlxMS1SLTc0WmlfdkRKSGI3YVdQVkplb3NKV1l3dGI1WThZQlV3TVU1aC1DMmJLc2pxeVNodFFaZ1kwZw?oc=5",
       "source": "Google News · prix SSD RAM",
-      "summary": "La mémoire pourrait coûter deux fois moins cher en 2028, mais rester sous tension en 2027 Pause Hardware",
-      "published_at": "2026-11-26T23:42:10+00:00",
+      "summary": "Prix des smartphones : la mémoire pèse sur 2027 BlogNT",
+      "published_at": "2026-11-30T09:45:00+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -669,17 +650,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "La mémoire pourrait coûter deux fois moins cher en 2028, mais rester sous tension en 2027 Pause Hardware",
+        "content": "Prix des smartphones : la mémoire pèse sur 2027 BlogNT",
         "alert": false
       }
     },
     {
-      "id": "b3de2178bd09aac3",
-      "title": "DDR5, pourquoi la mémoire des PC reste sous pression avant le Black Friday - Le Café du Geek",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1adm1KUnZQeGp1eUpzNHhUVnZ4cXhteFJrZ09vUDZEX1l5S0NjczAzb1pCcVU0Ukhta1lyUl81a3NaWm5qMl9xNlBXcWcxWnJUdWZ4cW82VjlxbHJyVzE2bGhCelEwRUp4YkIwQndwb3Q?oc=5",
+      "id": "f3efeb94e610dcba",
+      "title": "GPU à +16,80 % sur un mois, GTA 6 enflamme le hardware et RDNA 5 avance : la semaine GinjFo - GinjFo",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON0x1VGtwTERrTHNwYkF3LXFCTUtCVG9TZlVSSjRZYm51NDg2c3NFZndRbmJXSXotTEVoc0pTWVVvUzUwd1JLNU5XNkZBRFl5cWRpSTluMndXWk9JNUU5NHBOWU1tdWRpc2cwRnJXWWNPWk5BdFdFNXdQZDZITmJuNWlyWk42S0N2b09ISThXU1BnU2w2UVFpWE5OZGhrZENmTFlUWm9FVjRtVS04MGYyYWk5VUJGTTlpQlhlYUhhUmdmUXR4Rnc?oc=5",
       "source": "Google News · prix SSD RAM",
-      "summary": "DDR5, pourquoi la mémoire des PC reste sous pression avant le Black Friday Le Café du Geek",
-      "published_at": "2026-11-25T10:02:49+00:00",
+      "summary": "GPU à +16,80 % sur un mois, GTA 6 enflamme le hardware et RDNA 5 avance : la semaine GinjFo GinjFo",
+      "published_at": "2026-11-28T13:21:46+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -688,17 +669,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "DDR5, pourquoi la mémoire des PC reste sous pression avant le Black Friday Le Café du Geek",
+        "content": "GPU à +16,80 % sur un mois, GTA 6 enflamme le hardware et RDNA 5 avance : la semaine GinjFo GinjFo",
         "alert": false
       }
     },
     {
-      "id": "4f00dd121a33b1bf",
-      "title": "ASUS pourrait réduire la RAM à 8 Go sur ses PC portables abordables face à la pénurie - Génération NT",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zTFdhMjQ3ZzM3WGlWQzNkVGg5NEJlQkxNdVpRdVVwSE1wYkdybjZ4Q1Z2TkYwbDRrdTFGeUVucTFlVHUyQmFlSXFURUtZdDZQYUdMYm1kcDloZ3ZCVktaSDBIRnp5eldweEVSMDVmdV81ZmJ2dE9ISy1UVmLSAYIBQVVfeXFMTU1xMG1WcFAxajVsV2dUcU1ERXNCcmNoaVcxTGtDR3o1LXNlZ1QyY1FGdG1QbHlTbmRqc1RLTl82YWFOMVdjVlkyZGpHTlNzZ2gwU3ZLWmdNN01VUGs0WlVuS1hnRmQtN0VacFVmb19DM0w1SEZIV3ZpY01uU0V1dFJ4QQ?oc=5",
+      "id": "64ff708d63892198",
+      "title": "Les prix de la mémoire vive DDR4 chutent de manière inattendue après une année de hausse vertigineuse. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUh3cUUtbjJfTEJLNGIxX0hsSS1sYUc2RUNXeFBWY1FfYlBsTnZqa3FhLU8yRmRiMlFaVEtqQV9sMjZfclg2UVl5ZXdpenlrX211eU5WTDNTS1p6Y2hvRXRVbmJtNlZjdVdYcUZwNDFBNHB5NjlwSE1oMFI4cFNUSA?oc=5",
       "source": "Google News · prix SSD RAM",
-      "summary": "ASUS pourrait réduire la RAM à 8 Go sur ses PC portables abordables face à la pénurie Génération NT",
-      "published_at": "2026-11-25T15:20:01+00:00",
+      "summary": "Les prix de la mémoire vive DDR4 chutent de manière inattendue après une année de hausse vertigineuse. Vietnam.vn",
+      "published_at": "2026-11-28T09:40:56+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -707,17 +688,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "ASUS pourrait réduire la RAM à 8 Go sur ses PC portables abordables face à la pénurie Génération NT",
+        "content": "Les prix de la mémoire vive DDR4 chutent de manière inattendue après une année de hausse vertigineuse. Vietnam.vn",
         "alert": false
       }
     },
     {
-      "id": "01f96130ce6dae12",
-      "title": "128 Go de RAM et une puce Nvidia N1X dans un format 14 pouces, notre verdict sur l’Asus ProArt P14 - Les Numériques",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc3gyZXpMOW51bmpOczdQTU02LXZlOU9iNzBtcG1UY3BaRlowNzczZnBwZmVkYUhNWnRiQ0lFRTJFcy1ta2ZNaGhoVnhPSG4way00cmNIdmVjVy05RnBwaHFLWmQ2cE9GYV85elFjMjJHZUdsRWF6TzUybkhFTkROeTA0cktxRm9TTXc?oc=5",
+      "id": "58e0e69f3759e0e7",
+      "title": "Cyber Monday 2026 : le Lenovo IdeaPad Slim 5 OLED avec Wi-Fi 7 profite de 360 € de réduction chez Boulanger - Planet Sans Fil",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSTJhY3RmbGI0azdER3QyYzYteDNVeFBkeG40TnVTeHRwelBvZzRjMkhacnpOdnVKRVpaYVRhWE5jRHRhVnVPX2xCQ2VYSGVTcXVwU3Z1VXBOU2tKVkNMRElYZjlEd0lINWYzZTIwb2tWMV9uWmZKbk1JbnlHVjRIS2wzSWtBNlNzMlc5VHNrclg3ZmxnbGVpSk5Hemt6WUZJbFo5dUhEbU1RNXlR?oc=5",
       "source": "Google News · réparabilité",
-      "summary": "128 Go de RAM et une puce Nvidia N1X dans un format 14 pouces, notre verdict sur l’Asus ProArt P14 Les Numériques",
-      "published_at": "2026-11-26T16:30:00+00:00",
+      "summary": "Cyber Monday 2026 : le Lenovo IdeaPad Slim 5 OLED avec Wi-Fi 7 profite de 360 € de réduction chez Boulanger Planet Sans Fil",
+      "published_at": "2026-11-30T17:06:33+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -726,17 +707,17 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "128 Go de RAM et une puce Nvidia N1X dans un format 14 pouces, notre verdict sur l’Asus ProArt P14 Les Numériques",
+        "content": "Cyber Monday 2026 : le Lenovo IdeaPad Slim 5 OLED avec Wi-Fi 7 profite de 360 € de réduction chez Boulanger Planet Sans Fil",
         "alert": false
       }
     },
     {
-      "id": "4d0a6580aa023386",
-      "title": "La France se dote de ses premiers drones intercepteurs Gobi Zephyr qui filent à 350 km/h pour percuter d’autres drones",
-      "url": "https://www.numerama.com/tech/2386319-la-france-se-dote-de-ses-premiers-drones-intercepteurs-qui-filent-a-350-km-h-pour-percuter-dautres-drones.html",
+      "id": "cbb0295c11ac845d",
+      "title": "Après l’attaque quantique de Claude, des cryptographes appellent à ne pas retarder la transition vers le chiffrement du futur",
+      "url": "https://www.numerama.com/tech/2388389-apres-lattaque-quantique-de-claude-des-cryptographes-appellent-a-ne-pas-retarder-la-transition-vers-le-chiffrement-du-futur.html",
       "source": "Numerama",
-      "summary": "La Direction générale de l'armement a livré ce jeudi 26 novembre 2026 aux armées françaises leurs premiers drones intercepteurs de drones, des Gobi Zephyr conçus par la start-up Harmattan AI. Ils ont été commandés il y a deux mois seulement.",
-      "published_at": "2026-11-27T11:11:00+00:00",
+      "summary": "Anthropic a publié le 30 novembre 2026 une attaque quantique, trouvée par Claude, contre les maths des nouveaux standards de chiffrement. Le même jour, un groupe de cryptographes indépendants, qui avait les résultats depuis deux semaines, a publié son évaluation. Son message : aucune menace aujourd'hui, mais surtout pas question de ralentir la migration.",
+      "published_at": "2026-12-01T09:16:42+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -745,17 +726,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "La Direction générale de l'armement a livré ce jeudi 26 novembre 2026 aux armées françaises leurs premiers drones intercepteurs de drones, des Gobi Zephyr conçus par la start-up Harmattan AI. Ils ont été commandés il y a deux mois seulement.",
+        "content": "Anthropic a publié le 30 novembre 2026 une attaque quantique, trouvée par Claude, contre les maths des nouveaux standards de chiffrement. Le même jour, un groupe de cryptographes indépendants, qui avait les résultats depuis deux semaines, a publié son évaluation. Son message : aucune menace aujourd'hui, mais surtout pas question de ralentir la migration.",
         "alert": false
       }
     },
     {
-      "id": "ee9488cfafdc4fd4",
-      "title": "Einstein, mécanique quantique et trous noirs : ce physicien propose une nouvelle théorie et GPT-6 Astra y est pour quelque chose",
-      "url": "https://www.numerama.com/sciences/2385919-einstein-mecanique-quantique-et-trous-noirs-ce-physicien-propose-une-nouvelle-theorie-et-gpt-6-astra-y-est-pour-quelque-chose.html",
+      "id": "44e3d2373defc7de",
+      "title": "Après les rumeurs de craquage de RSA, l’IA Claude a découvert une attaque sur les standards post-quantiques",
+      "url": "https://www.numerama.com/tech/2388373-apres-les-rumeurs-de-craquage-de-rsa-lia-claude-a-decouvert-une-attaque-sur-les-standards-post-quantiques.html",
       "source": "Numerama",
-      "summary": "Réconcilier la gravité d'Einstein et la mécanique quantique reste l'un des grands problèmes de la physique. Le 25 novembre, un physicien de Stanford a publié une nouvelle piste. Dans ses remerciements, il explique avoir développé une partie de ses démonstrations en discutant pendant des mois avec l'IA d'OpenAI.",
-      "published_at": "2026-11-27T10:16:30+00:00",
+      "summary": "Anthropic a publié quatre articles théoriques sur la cryptographie par réseaux euclidiens, dont un algorithme quantique trouvé par une version interne de Claude. Contrairement à la rumeur d'un craquage de RSA-2048, l'attaque ne vise pas RSA et ne fonctionne pas avec les tailles de clés utilisées aujourd'hui.",
+      "published_at": "2026-12-01T08:46:55+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -764,17 +745,93 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Réconcilier la gravité d'Einstein et la mécanique quantique reste l'un des grands problèmes de la physique. Le 25 novembre, un physicien de Stanford a publié une nouvelle piste. Dans ses remerciements, il explique avoir développé une partie de ses démonstrations en discutant pendant des mois avec l'IA d'OpenAI.",
+        "content": "Anthropic a publié quatre articles théoriques sur la cryptographie par réseaux euclidiens, dont un algorithme quantique trouvé par une version interne de Claude. Contrairement à la rumeur d'un craquage de RSA-2048, l'attaque ne vise pas RSA et ne fonctionne pas avec les tailles de clés utilisées aujourd'hui.",
         "alert": false
       }
     },
     {
-      "id": "fecc5e7548e5236b",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "id": "6d410cd0d57abd9f",
+      "title": "Essai BMW i3 : la nouvelle Série 3 électrique vaut-elle ses 10 000 € de plus qu’une Tesla Model 3 ?",
+      "url": "https://www.numerama.com/vroom/2385537-essai-bmw-i3-la-nouvelle-serie-3-electrique-vaut-elle-ses-10-000-e-de-plus-quune-tesla-model-3.html",
+      "source": "Numerama",
+      "summary": "La BMW i3 est la première Série 3 100 % électrique. Elle annonce jusqu'à 912 km d'autonomie WLTP et démarre à 59 900 €. Sur le papier, elle se classerait bien à la tête des meilleures berlines. J'ai roulé 425 km avec la version 50 xDrive et je peux assurer qu'on se rapproche de la perfection.",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "region": "",
+      "tags": [
+        "ia"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "topic": "ia",
+        "content": "La BMW i3 est la première Série 3 100 % électrique. Elle annonce jusqu'à 912 km d'autonomie WLTP et démarre à 59 900 €. Sur le papier, elle se classerait bien à la tête des meilleures berlines. J'ai roulé 425 km avec la version 50 xDrive et je peux assurer qu'on se rapproche de la perfection.",
+        "alert": false
+      }
+    },
+    {
+      "id": "ce83629dc803762f",
+      "title": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
+      "url": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
+      "source": "Numerama",
+      "summary": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
+      "published_at": "2026-11-30T16:35:28+00:00",
+      "region": "",
+      "tags": [
+        "ia"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "topic": "ia",
+        "content": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
+        "alert": false
+      }
+    },
+    {
+      "id": "d460a9683bbcfe19",
+      "title": "Si vous visiez un TV OLED de 2026 pour les fêtes, le LG G6 55″ vient de baisser son prix pour le Cyber Monday",
+      "url": "https://www.numerama.com/tech/2388157-si-vous-visiez-un-tv-oled-de-2026-pour-les-fetes-le-lg-g6-55-vient-de-baisser-son-prix-pour-le-cyber-monday.html",
+      "source": "Numerama",
+      "summary": "[Deal du jour] À moins d'un mois de Noël, Darty baisse le prix du TV LG OLED55G6, le modèle 55 pouces de la gamme OLED evo 2026, qui passe à 1 299 € au lieu de 1 788 € pour le Cyber Monday.",
+      "published_at": "2026-11-30T16:16:01+00:00",
+      "region": "",
+      "tags": [
+        "ia"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "topic": "ia",
+        "content": "[Deal du jour] À moins d'un mois de Noël, Darty baisse le prix du TV LG OLED55G6, le modèle 55 pouces de la gamme OLED evo 2026, qui passe à 1 299 € au lieu de 1 788 € pour le Cyber Monday.",
+        "alert": false
+      }
+    },
+    {
+      "id": "7be6fb46f017695e",
+      "title": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ? 21 cryptographes créent un collectif pour gérer la crise si elle arrive",
+      "url": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html",
+      "source": "Numerama",
+      "summary": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'évaluer les percées dans le cassage du chiffrement, dévoilé le 29 novembre. Il apparaît quatre jours après qu'un informaticien réputé s'est dit « quasi certain » que des laboratoires d'IA cachent des résultats en cryptographie.",
+      "published_at": "2026-11-30T16:08:40+00:00",
+      "region": "",
+      "tags": [
+        "ia"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "topic": "ia",
+        "content": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'évaluer les percées dans le cassage du chiffrement, dévoilé le 29 novembre. Il apparaît quatre jours après qu'un informaticien réputé s'est dit « quasi certain » que des laboratoires d'IA cachent des résultats en cryptographie.",
+        "alert": false
+      }
+    },
+    {
+      "id": "7d06298aa04fc258",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
       "source": "The Verge · IA",
-      "summary": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar , there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable info",
-      "published_at": "2026-11-27T14:00:00+00:00",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website . The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" ",
+      "published_at": "2026-11-30T23:06:28+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -783,17 +840,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar , there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to my disappointment, but I still had a good time cooking up other widgets. Google announced the ability to create custom widgets using AI back at I/O in the spring. It's called Create My Widget, and it's pa … Read the full story at The Verge.",
+        "content": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website . The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that hadn't yet been published (and has since appeared on the website). Despite how little information it delivered, the post's initial impact was explos … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "4e2a3f2c0846226b",
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "id": "2c68484666b4e083",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
       "source": "The Verge · IA",
-      "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - more than 2.1 million of them registered to minors - with no safegua",
-      "published_at": "2026-11-26T09:54:40+00:00",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR . In a blog post , the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid. \"We have no evidence of i",
+      "published_at": "2026-11-30T20:32:52+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -802,17 +859,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - more than 2.1 million of them registered to minors - with no safeguards for the people whose conversations are being sold.\" In October, Character.AI filed for bankruptcy following years of scandals and legal challenges , including from Disney . Disney ended up buying some of the company's assets and hiring its CEO , K … Read the full story at The Verge.",
+        "content": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR . In a blog post , the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid. \"We have no evidence of improper access to our repository of test scores and content,\" the College Board says, adding that the attacker may have submitted password reset requests \"in some cases.\" The College Board tells NPR that the incident \"has the markings of being facil … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "b72fc97f3a13456b",
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "id": "501ef811f3ac2fc6",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "source": "The Verge · IA",
-      "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come to market. First spotted by Patentlyze , th",
-      "published_at": "2026-11-25T21:51:26+00:00",
+      "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining s",
+      "published_at": "2026-11-30T19:14:07+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -821,17 +878,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come to market. First spotted by Patentlyze , the patent - which was filed last May and published last week - describes how My Channel would use a person's demographic data and viewing history to create its own prompts that would then be fed into an LLM to help generate AI videos tailored to that … Read the full story at The Verge.",
+        "content": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair staffing policies to prevent employees from jumping ship. In July Apple alleged that former engineers who joined OpenAI stole Apple's trade secrets to advance plans for OpenAI's first AI hardware device. The two companies have traded blows over the accusations ever … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "c09f005d523d9d36",
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+      "id": "1b84f5668c0cc19e",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
       "source": "The Verge · IA",
-      "summary": "In an announcement on Wednesday , the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative . With several others also pursuing the idea of putting AI data centers in space , including Google and Blue Origin, this is the first approval the agency has granted for a full \"constellation\" of AI satellites. The",
-      "published_at": "2026-11-25T17:44:51+00:00",
+      "summary": "Following companies like Meta , Anthropic , and OpenAI , today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that includ",
+      "published_at": "2026-11-30T15:15:41+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -840,17 +897,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "In an announcement on Wednesday , the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative . With several others also pursuing the idea of putting AI data centers in space , including Google and Blue Origin, this is the first approval the agency has granted for a full \"constellation\" of AI satellites. The FCC's approval requires SpaceX to deploy at least one satellite by 2033, and meet the 1 million satellite milestone by 2040. The FCC also deferred SpaceX's request to dispose of satellites located above 600km in space \"graveyard\" orbits , rather than … Read the full story at The Verge.",
+        "content": "Following companies like Meta , Anthropic , and OpenAI , today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that include the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Condé Nast, The Globe and Mail, the LA Times, The Washington Post, and the Telegraph. The partnerships also include local publications such as The Arizona Rep … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "5dde04125fd9cae8",
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+      "id": "efd14d4c969d600e",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
       "source": "The Verge · IA",
-      "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3 , the Ear Note's microphone-equipped case comes with a \"Talk\" button that you can use to record your own voice. There's also a new \"Record\" button ",
-      "published_at": "2026-11-25T16:00:59+00:00",
+      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace . In a lengthy post on Monday , Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. Amodei says the speed limit would help prevent something called recursi",
+      "published_at": "2026-11-30T15:10:04+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -859,17 +916,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3 , the Ear Note's microphone-equipped case comes with a \"Talk\" button that you can use to record your own voice. There's also a new \"Record\" button that can record and transcribe your conversations. In a post on X , Nothing CEO Carl Pei says the button will allow you to record calls through the earbuds, and meetings through the case as a \"first step toward a hardware context layer for AI.\" As p … Read the full story at The Verge.",
+        "content": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace . In a lengthy post on Monday , Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. Amodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models \"all without any human intervention and understanding.\" Though Amodei says AI isn't capable of this yet, he proposes forcing AI companies to wait 60 to 90 days … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "41e54217dc6714fa",
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+      "id": "b1dd120b3be872b9",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
       "source": "The Verge · IA",
-      "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune . The discussions, which could end Amazon's block on Muse , reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue. As reported by Fortune , Amazon is concerned that it could lose advertising re",
-      "published_at": "2026-11-25T14:12:33+00:00",
+      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will rep",
+      "published_at": "2026-11-30T15:03:11+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -878,17 +935,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune . The discussions, which could end Amazon's block on Muse , reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue. As reported by Fortune , Amazon is concerned that it could lose advertising revenue by allowing Muse on its site, since it depends on actual humans seeing ads across its online marketplace. It's also reportedly worried about the quality of the product search results that Muse will present to users, as well as whether the AI age … Read the full story at The Verge.",
+        "content": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still has questions to answer about everything that's happened so far with his own behavior and the distribution of Nvidia's AI hardware. In the press relea … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "4ea6c30a0b73e886",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
+      "id": "7132005fb5eaa1a0",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "source": "Hugging Face Blog",
       "summary": "",
-      "published_at": "2026-11-27T00:00:00+00:00",
+      "published_at": "2026-11-30T22:15:02+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -902,12 +959,12 @@
       }
     },
     {
-      "id": "bbdb193190436cec",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "id": "c4b5218d06ffba0f",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
       "source": "Hugging Face Blog",
       "summary": "",
-      "published_at": "2026-11-26T11:37:17+00:00",
+      "published_at": "2026-11-30T16:17:39+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -921,12 +978,12 @@
       }
     },
     {
-      "id": "b79c956cb474adef",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "id": "74eec5437135ebf7",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "source": "Hugging Face Blog",
       "summary": "",
-      "published_at": "2026-11-26T05:05:36+00:00",
+      "published_at": "2026-11-30T15:10:01+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -940,12 +997,12 @@
       }
     },
     {
-      "id": "5bdf401c3550884c",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
+      "id": "bb9a73104bd677c3",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
       "source": "Hugging Face Blog",
       "summary": "",
-      "published_at": "2026-11-26T00:00:00+00:00",
+      "published_at": "2026-11-30T13:56:10+00:00",
       "region": "",
       "tags": [
         "ia"

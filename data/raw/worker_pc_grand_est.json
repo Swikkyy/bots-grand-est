@@ -3,18 +3,18 @@
   "worker": "worker_pc_grand_est",
   "category": "business_pc",
   "description": "Opportunités de reprise/rachat de PC dans le Grand Est",
-  "generated_at": "2026-11-27T21:44:49+01:00",
-  "duration_s": 8.7,
+  "generated_at": "2026-12-01T10:37:18+01:00",
+  "duration_s": 12.2,
   "status": "ok",
   "errors": [],
   "items": [
     {
-      "id": "a4e7031b2dd3d0ab",
-      "title": "AX'CEPT — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602264670",
+      "id": "afcb9591ac6c4704",
+      "title": "5 RM — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602303517",
       "source": "BODACC",
-      "summary": "Liquidation judiciaire · Charmont-sous-Barbuise (10) · activité détectée: ingénierie",
-      "published_at": "2026-11-25",
+      "summary": "Liquidation judiciaire · Troyes (10) · activité détectée: conseil",
+      "published_at": "2026-11-30",
       "region": "Aube (10)",
       "tags": [
         "bodacc",
@@ -24,64 +24,12 @@
       "dedupe": true,
       "data": {
         "kind": "bodacc",
-        "organisme": "AX'CEPT",
-        "ville": "Charmont-sous-Barbuise",
+        "organisme": "5 RM",
+        "ville": "Troyes",
         "departement": "10",
         "procedure": "Liquidation judiciaire",
-        "activite": [
-          "ingénierie"
-        ],
-        "tribunal": "Greffe du Tribunal de Commerce de Troyes"
-      }
-    },
-    {
-      "id": "49d058406dfeb588",
-      "title": "DELTA AUBE — Redressement judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602264672",
-      "source": "BODACC",
-      "summary": "Redressement judiciaire · Lavau (10) · activité détectée: conseil",
-      "published_at": "2026-11-25",
-      "region": "Aube (10)",
-      "tags": [
-        "bodacc",
-        "redressement judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "DELTA AUBE",
-        "ville": "Lavau",
-        "departement": "10",
-        "procedure": "Redressement judiciaire",
         "activite": [
           "conseil"
-        ],
-        "tribunal": "Greffe du Tribunal de Commerce de Troyes"
-      }
-    },
-    {
-      "id": "07029ed647ca1d0f",
-      "title": "elite carte grise — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602264682",
-      "source": "BODACC",
-      "summary": "Liquidation judiciaire · Orvilliers-Saint-Julien (10) · activité détectée: bureau",
-      "published_at": "2026-11-25",
-      "region": "Aube (10)",
-      "tags": [
-        "bodacc",
-        "liquidation judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "elite carte grise",
-        "ville": "Orvilliers-Saint-Julien",
-        "departement": "10",
-        "procedure": "Liquidation judiciaire",
-        "activite": [
-          "bureau"
         ],
         "tribunal": "Greffe du Tribunal de Commerce de Troyes"
       }
@@ -113,57 +61,55 @@
       }
     },
     {
-      "id": "fb90a3f6f793a0c2",
-      "title": "ECO XPO — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602272801",
+      "id": "bc21839b605c4104",
+      "title": "EX PROFESSO AGENCEMENT — Redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602303813",
       "source": "BODACC",
-      "summary": "Liquidation judiciaire · Nancy (54) · activité détectée: informatique, logiciel, numérique",
-      "published_at": "2026-11-26",
-      "region": "Meurthe-et-Moselle (54)",
+      "summary": "Redressement judiciaire · HOERDT (67) · activité détectée: agence",
+      "published_at": "2026-11-30",
+      "region": "Bas-Rhin (67)",
       "tags": [
         "bodacc",
-        "liquidation judiciaire"
+        "redressement judiciaire"
       ],
       "lang": "fr",
       "dedupe": true,
       "data": {
         "kind": "bodacc",
-        "organisme": "ECO XPO",
-        "ville": "Nancy",
-        "departement": "54",
-        "procedure": "Liquidation judiciaire",
+        "organisme": "EX PROFESSO AGENCEMENT",
+        "ville": "HOERDT",
+        "departement": "67",
+        "procedure": "Redressement judiciaire",
         "activite": [
-          "informatique",
-          "logiciel",
-          "numérique"
+          "agence"
         ],
-        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+        "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
       }
     },
     {
-      "id": "5cc105146f64b07c",
-      "title": "ATLAS TELECOM — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602272800",
+      "id": "9d8025c1b9967211",
+      "title": "SUR LE CHEMIN — Redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602293109",
       "source": "BODACC",
-      "summary": "Liquidation judiciaire · Ludres (54) · activité détectée: telecom",
-      "published_at": "2026-11-26",
-      "region": "Meurthe-et-Moselle (54)",
+      "summary": "Redressement judiciaire · ILLKIRCH-GRAFFENSTADEN (67) · activité détectée: conseil",
+      "published_at": "2026-11-29",
+      "region": "Bas-Rhin (67)",
       "tags": [
         "bodacc",
-        "liquidation judiciaire"
+        "redressement judiciaire"
       ],
       "lang": "fr",
       "dedupe": true,
       "data": {
         "kind": "bodacc",
-        "organisme": "ATLAS TELECOM",
-        "ville": "Ludres",
-        "departement": "54",
-        "procedure": "Liquidation judiciaire",
+        "organisme": "SUR LE CHEMIN",
+        "ville": "ILLKIRCH-GRAFFENSTADEN",
+        "departement": "67",
+        "procedure": "Redressement judiciaire",
         "activite": [
-          "telecom"
+          "conseil"
         ],
-        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+        "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
       }
     },
     {
@@ -246,91 +192,13 @@
       }
     },
     {
-      "id": "c48629a76dd4b28d",
-      "title": "GOBABYGYM — Redressement judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602266080",
-      "source": "BODACC",
-      "summary": "Redressement judiciaire · WILLGOTTHEIM (67) · activité détectée: conseil",
-      "published_at": "2026-11-25",
-      "region": "Bas-Rhin (67)",
-      "tags": [
-        "bodacc",
-        "redressement judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "GOBABYGYM",
-        "ville": "WILLGOTTHEIM",
-        "departement": "67",
-        "procedure": "Redressement judiciaire",
-        "activite": [
-          "conseil"
-        ],
-        "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
-      }
-    },
-    {
-      "id": "d1d13d6ee12fe98b",
-      "title": "ZN telecom — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602266562",
-      "source": "BODACC",
-      "summary": "Liquidation judiciaire · Epinal (88) · activité détectée: telecom",
-      "published_at": "2026-11-25",
-      "region": "Vosges (88)",
-      "tags": [
-        "bodacc",
-        "liquidation judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "ZN telecom",
-        "ville": "Epinal",
-        "departement": "88",
-        "procedure": "Liquidation judiciaire",
-        "activite": [
-          "telecom"
-        ],
-        "tribunal": "Greffe du Tribunal de Commerce d'Epinal"
-      }
-    },
-    {
-      "id": "a1a76eadb3459d18",
-      "title": "BLAUDEZ, Mickaël, Jean — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602266548",
-      "source": "BODACC",
-      "summary": "Liquidation judiciaire · Fraize (88) · activité détectée: logiciel",
-      "published_at": "2026-11-25",
-      "region": "Vosges (88)",
-      "tags": [
-        "bodacc",
-        "liquidation judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "BLAUDEZ, Mickaël, Jean",
-        "ville": "Fraize",
-        "departement": "88",
-        "procedure": "Liquidation judiciaire",
-        "activite": [
-          "logiciel"
-        ],
-        "tribunal": "Greffe du Tribunal de Commerce d'Epinal"
-      }
-    },
-    {
-      "id": "39ede99d381d6336",
-      "title": "Mulhouse. SACM : 40 ans après, la fin de la branche textile reste « un traumatisme » pour André Thévenot - L'Alsace",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWRSYzRpNFY0WW5UUXE5eFA3RHdtemR4djRhdDhTamxOVzBobnVZa0RiSnMwbHlTWExqbUhwLXlPU3BCbFBwTVpUZmtiYUJlWEJSVDZQcGJ5MEFIMC1wbmYxZDVHNHdoeEdZd21TMDJ0LV9vRHJWMDFfaGsxZmRFN3R2YklJUk5rZXNVcEpHa1pqT0czUTZkYmlFaEVqdXFxSjJaQXl5WXNPR041ZEp0d3dsOVdGU2tuS0lZb0pmNGtMQkNMcTZlbnFn?oc=5",
-      "source": "RSS · L'Alsace",
-      "summary": "Mulhouse. SACM : 40 ans après, la fin de la branche textile reste « un traumatisme » pour André Thévenot L'Alsace",
-      "published_at": "2026-11-21T06:30:00+00:00",
-      "region": "Haut-Rhin (68)",
+      "id": "85b4814b1e2e8646",
+      "title": "Des orages potentiellement violents vont circuler en soirée. - Tarbes Infos",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80U01LRnNZenJtZ3Rib3pTMmp3U193aXRjWVhYNlZjaThsYWJ4dlZLdFRHWThqQmMxblZ3XzNjZlhzQU1WX1pOU3dNZUxyWHBOQWV4WVR1MzlhTlRmaURJ?oc=5",
+      "source": "RSS · Tarbes Infos",
+      "summary": "Des orages potentiellement violents vont circuler en soirée. Tarbes Infos",
+      "published_at": "2026-11-29T16:31:01+00:00",
+      "region": "",
       "tags": [
         "rss",
         "presse"
@@ -339,8 +207,8 @@
       "dedupe": true,
       "data": {
         "kind": "news",
-        "organisme": "L'Alsace",
-        "departement": "68"
+        "organisme": "Tarbes Infos",
+        "departement": null
       }
     }
   ]

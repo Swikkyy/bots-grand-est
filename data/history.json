@@ -398,5 +398,175 @@
     "first_seen": "2026-11-27",
     "title": "Amazon is reportedly in talks to end Muse AI shopping block",
     "worker": "worker_tech_cyber"
+  },
+  "ef5ac705dbec109d": {
+    "first_seen": "2026-12-01",
+    "title": "La demande en mémoire pour l'IA a fait grimper les prix des RTX 3080 d'occasion en Europe jusqu'à 47",
+    "worker": "worker_composants_occasion"
+  },
+  "54d26a229170c12e": {
+    "first_seen": "2026-12-01",
+    "title": "DAUM NANCY et ÉTABLISSEMENTS GALLÉ Réunion de 2 petites ... - 89710216-377 - Interencheres",
+    "worker": "worker_encheres_it"
+  },
+  "dc16df7780b8e22c": {
+    "first_seen": "2026-12-01",
+    "title": "VAUDEY Jean-Baptiste, architecte à Troyes, ép. XVIII's : ... - 89939463-11 - Interencheres",
+    "worker": "worker_encheres_it"
+  },
+  "1aaffab98ae25be9": {
+    "first_seen": "2026-12-01",
+    "title": "Amalric WALTER (1870-1959), Nancy. Beau support de pendul... - 89922897-220 - Interencheres",
+    "worker": "worker_encheres_it"
+  },
+  "b1bf77ff37177b70": {
+    "first_seen": "2026-12-01",
+    "title": "LOT DE 6 UNITÉS CENTRALES HP Z420 - SANS DISQUE DUR - BON ÉTAT d'occasion aux enchères - Agorastore",
+    "worker": "worker_encheres_it"
+  },
+  "5bc06e6fe0416f90": {
+    "first_seen": "2026-12-01",
+    "title": "Site chinois fiable et pas cher : top 23 des sites 2026 - LEPTIDIGITAL",
+    "worker": "worker_encheres_it"
+  },
+  "afcb9591ac6c4704": {
+    "first_seen": "2026-12-01",
+    "title": "5 RM — Liquidation judiciaire",
+    "worker": "worker_pc_grand_est"
+  },
+  "bc21839b605c4104": {
+    "first_seen": "2026-12-01",
+    "title": "EX PROFESSO AGENCEMENT — Redressement judiciaire",
+    "worker": "worker_pc_grand_est"
+  },
+  "9d8025c1b9967211": {
+    "first_seen": "2026-12-01",
+    "title": "SUR LE CHEMIN — Redressement judiciaire",
+    "worker": "worker_pc_grand_est"
+  },
+  "85b4814b1e2e8646": {
+    "first_seen": "2026-12-01",
+    "title": "Des orages potentiellement violents vont circuler en soirée. - Tarbes Infos",
+    "worker": "worker_pc_grand_est"
+  },
+  "0d126f220352e4b4": {
+    "first_seen": "2026-12-01",
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "worker": "worker_tech_cyber"
+  },
+  "b54a7ac5548b058e": {
+    "first_seen": "2026-12-01",
+    "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+    "worker": "worker_tech_cyber"
+  },
+  "6f6a9b1bec4c0d8d": {
+    "first_seen": "2026-12-01",
+    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+    "worker": "worker_tech_cyber"
+  },
+  "c70cd6e7c3a6b696": {
+    "first_seen": "2026-12-01",
+    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+    "worker": "worker_tech_cyber"
+  },
+  "ce6c63dbc4fb99ec": {
+    "first_seen": "2026-12-01",
+    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+    "worker": "worker_tech_cyber"
+  },
+  "224429cbb8286a14": {
+    "first_seen": "2026-12-01",
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "worker": "worker_tech_cyber"
+  },
+  "835c0555449fd21e": {
+    "first_seen": "2026-12-01",
+    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "worker": "worker_tech_cyber"
+  },
+  "9af1dab34b7b9efe": {
+    "first_seen": "2026-12-01",
+    "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+    "worker": "worker_tech_cyber"
+  },
+  "b5270187d2cb40e4": {
+    "first_seen": "2026-12-01",
+    "title": "AWS défie Microsoft 365 et Google Workspace avec sa bureautique pilotée par des agents IA - Solution",
+    "worker": "worker_tech_cyber"
+  },
+  "8fb9dfb0f48b8a1e": {
+    "first_seen": "2026-12-01",
+    "title": "Après son retour aux commandes de NVIDIA, Jensen Huang sur le gril au Congrès",
+    "worker": "worker_tech_cyber"
+  },
+  "68c8b0f3b63f4e3b": {
+    "first_seen": "2026-12-01",
+    "title": "Rétablissement de la possibilité d'exécuter des applications Android sur Windows 11 26H2 - Vietnam.v",
+    "worker": "worker_tech_cyber"
+  },
+  "94314837b3a0a593": {
+    "first_seen": "2026-12-01",
+    "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+    "worker": "worker_tech_cyber"
+  },
+  "58e0e69f3759e0e7": {
+    "first_seen": "2026-12-01",
+    "title": "Cyber Monday 2026 : le Lenovo IdeaPad Slim 5 OLED avec Wi-Fi 7 profite de 360 € de réduction chez Bo",
+    "worker": "worker_tech_cyber"
+  },
+  "7b5a439e59ea8810": {
+    "first_seen": "2026-12-01",
+    "title": "IA dans les soins : la CNIL et la HAS joignent leurs forces dans un guide",
+    "worker": "worker_tech_cyber"
+  },
+  "e96ae9d1a2bb0f36": {
+    "first_seen": "2026-12-01",
+    "title": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public - Next.ink",
+    "worker": "worker_tech_cyber"
+  },
+  "df09bbe4ce4c3ac0": {
+    "first_seen": "2026-12-01",
+    "title": "Les ordinateurs ne savent pas bien compter, et ça perturbe les IA génératives",
+    "worker": "worker_tech_cyber"
+  },
+  "cbb0295c11ac845d": {
+    "first_seen": "2026-12-01",
+    "title": "Après l’attaque quantique de Claude, des cryptographes appellent à ne pas retarder la transition ver",
+    "worker": "worker_tech_cyber"
+  },
+  "44e3d2373defc7de": {
+    "first_seen": "2026-12-01",
+    "title": "Après les rumeurs de craquage de RSA, l’IA Claude a découvert une attaque sur les standards post-qua",
+    "worker": "worker_tech_cyber"
+  },
+  "7d06298aa04fc258": {
+    "first_seen": "2026-12-01",
+    "title": "Anthropic says its AI hasn’t broken current encryption standards",
+    "worker": "worker_tech_cyber"
+  },
+  "7132005fb5eaa1a0": {
+    "first_seen": "2026-12-01",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "worker": "worker_tech_cyber"
+  },
+  "2c68484666b4e083": {
+    "first_seen": "2026-12-01",
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "worker": "worker_tech_cyber"
+  },
+  "501ef811f3ac2fc6": {
+    "first_seen": "2026-12-01",
+    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "worker": "worker_tech_cyber"
+  },
+  "6d410cd0d57abd9f": {
+    "first_seen": "2026-12-01",
+    "title": "Essai BMW i3 : la nouvelle Série 3 électrique vaut-elle ses 10 000 € de plus qu’une Tesla Model 3 ?",
+    "worker": "worker_tech_cyber"
+  },
+  "ce83629dc803762f": {
+    "first_seen": "2026-12-01",
+    "title": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq",
+    "worker": "worker_tech_cyber"
   }
 }

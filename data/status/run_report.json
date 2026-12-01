@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-11-27T21:44:40+01:00",
-  "finished_at": "2026-11-27T21:44:49+01:00",
+  "started_at": "2026-12-01T10:37:05+01:00",
+  "finished_at": "2026-12-01T10:37:18+01:00",
   "results": [
     {
       "worker": "worker_bourse",
@@ -10,14 +10,14 @@
       "n_items": 6,
       "errors": [],
       "stderr_tail": "",
-      "duration_s": 3.1
+      "duration_s": 2.0
     },
     {
       "worker": "worker_composants_occasion",
       "script": "workers/worker_composants_occasion.py",
       "status": "ok",
       "returncode": 0,
-      "n_items": 4,
+      "n_items": 1,
       "errors": [],
       "stderr_tail": "[INFO][worker_composants_occasion] source facultative ignorée Dealabs · composants PC: 404 Client Error: Not Found for url: https://www.dealabs.com/rss/groupe/composants-pc\n",
       "duration_s": 2.8
@@ -27,30 +27,30 @@
       "script": "workers/worker_encheres_it.py",
       "status": "ok",
       "returncode": 0,
-      "n_items": 14,
+      "n_items": 12,
       "errors": [],
       "stderr_tail": "",
-      "duration_s": 2.4
+      "duration_s": 2.2
     },
     {
       "worker": "worker_pc_grand_est",
       "script": "workers/worker_pc_grand_est.py",
       "status": "ok",
       "returncode": 0,
-      "n_items": 13,
+      "n_items": 8,
       "errors": [],
       "stderr_tail": "",
-      "duration_s": 9.0
+      "duration_s": 12.4
     },
     {
       "worker": "worker_tech_cyber",
       "script": "workers/worker_tech_cyber.py",
       "status": "ok",
       "returncode": 0,
-      "n_items": 50,
+      "n_items": 53,
       "errors": [],
       "stderr_tail": "",
-      "duration_s": 4.2
+      "duration_s": 3.7
     }
   ]
 }
