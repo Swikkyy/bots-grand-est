@@ -21,14 +21,27 @@ jobs:
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
+      - uses: actions/checkout@v4
       - id: check
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "Lancement manuel : on exécute"
             echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
           fi
-          HOUR=$(TZ=Europe/Paris date +%H)
-          echo "Heure à Paris : $HOUR h"
-          if [ "$HOUR" = "08" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; else echo "run=false" >> "$GITHUB_OUTPUT"; fi
+          HOUR=$(TZ=Europe/Paris date +%-H)
+          TODAY=$(TZ=Europe/Paris date +%F)
+          DONE=$(python3 -c "import json;print(json.load(open('data/processed_brief.json')).get('date',''))" 2>/dev/null || echo "")
+          echo "Paris : $TODAY, ${HOUR}h — dernier briefing : ${DONE:-aucun}"
+          if [ "$DONE" = "$TODAY" ]; then
+            echo "Briefing déjà envoyé aujourd'hui : on saute"
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif [ "$HOUR" -ge 8 ] && [ "$HOUR" -le 11 ]; then
+            echo "Fenêtre 8h-11h Paris : on exécute"
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Hors fenêtre (déclenchement du mauvais fuseau) : on saute"
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
 
   pipeline:
     needs: guard
