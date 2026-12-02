@@ -728,5 +728,90 @@
     "first_seen": "2026-12-02",
     "title": "Muse Charm launches this week, and it’s going on sale today",
     "worker": "worker_tech_cyber"
+  },
+  "5254fcf71553867a": {
+    "first_seen": "2026-12-02",
+    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+    "worker": "worker_tech_cyber"
+  },
+  "36c2066eae7b8cff": {
+    "first_seen": "2026-12-02",
+    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "worker": "worker_tech_cyber"
+  },
+  "7343e67e25338b41": {
+    "first_seen": "2026-12-02",
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "worker": "worker_tech_cyber"
+  },
+  "8b96bb6dc6553aef": {
+    "first_seen": "2026-12-02",
+    "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+    "worker": "worker_tech_cyber"
+  },
+  "3c4279d263c6f9d9": {
+    "first_seen": "2026-12-02",
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "worker": "worker_tech_cyber"
+  },
+  "22681f46e42948cf": {
+    "first_seen": "2026-12-02",
+    "title": "Why the Service Desk Must Rethink Identity Verification",
+    "worker": "worker_tech_cyber"
+  },
+  "5b0a8462d3450b0d": {
+    "first_seen": "2026-12-02",
+    "title": "Japan's largest power company JERA hacked, operations unaffected",
+    "worker": "worker_tech_cyber"
+  },
+  "3c4f943793a10d26": {
+    "first_seen": "2026-12-02",
+    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "worker": "worker_tech_cyber"
+  },
+  "74243d0f1db92a84": {
+    "first_seen": "2026-12-02",
+    "title": "Linux Mint 27 bêta : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+    "worker": "worker_tech_cyber"
+  },
+  "71725c2856012e3b": {
+    "first_seen": "2026-12-02",
+    "title": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows - next.ink",
+    "worker": "worker_tech_cyber"
+  },
+  "9522f8bd3d18f74a": {
+    "first_seen": "2026-12-02",
+    "title": "Microsoft fait marche arrière : ces trois fonctions IA ne verront pas le jour dans Edge - PC Astuces",
+    "worker": "worker_tech_cyber"
+  },
+  "2b9bec48546b046b": {
+    "first_seen": "2026-12-02",
+    "title": "Tesla profite à fond du boom de l’électrique en Europe",
+    "worker": "worker_tech_cyber"
+  },
+  "5990e61e52293b5d": {
+    "first_seen": "2026-12-02",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "worker": "worker_tech_cyber"
+  },
+  "2888346cff138ca3": {
+    "first_seen": "2026-12-02",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "worker": "worker_tech_cyber"
+  },
+  "02b55af279b7c5dc": {
+    "first_seen": "2026-12-02",
+    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+    "worker": "worker_tech_cyber"
+  },
+  "e2ea87cb4bd00fc2": {
+    "first_seen": "2026-12-02",
+    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "worker": "worker_tech_cyber"
+  },
+  "74eec5437135ebf7": {
+    "first_seen": "2026-12-02",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "worker": "worker_tech_cyber"
   }
 }

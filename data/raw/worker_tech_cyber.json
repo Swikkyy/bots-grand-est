@@ -3,8 +3,8 @@
   "worker": "worker_tech_cyber",
   "category": "tech_cyber",
   "description": "Veille cyber, hardware/OS et IA (RSS)",
-  "generated_at": "2026-12-02T11:17:12+01:00",
-  "duration_s": 4.6,
+  "generated_at": "2026-12-02T11:36:21+01:00",
+  "duration_s": 3.6,
   "status": "ok",
   "errors": [],
   "items": [
@@ -731,6 +731,25 @@
       }
     },
     {
+      "id": "2b9bec48546b046b",
+      "title": "Tesla profite à fond du boom de l’électrique en Europe",
+      "url": "https://www.numerama.com/vroom/2389831-tesla-profite-a-fond-du-boom-de-lelectrique-en-europe.html",
+      "source": "Numerama",
+      "summary": "Alors qu’en 2025, certains prédisaient la fin de Tesla, la marque américaine signe un spectaculaire retour en force en Europe fin 2026. Mais derrière les chiffres, une dépendance au Model Y qui pourrait finir par poser problème.",
+      "published_at": "2026-12-02T10:21:22+00:00",
+      "region": "",
+      "tags": [
+        "ia"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "topic": "ia",
+        "content": "Alors qu’en 2025, certains prédisaient la fin de Tesla, la marque américaine signe un spectaculaire retour en force en Europe fin 2026. Mais derrière les chiffres, une dépendance au Model Y qui pourrait finir par poser problème.",
+        "alert": false
+      }
+    },
+    {
       "id": "fd654ce9a8be5382",
       "title": "L’IA de Tesla et SpaceX a passé trois heures à jouer à Diablo 4 avec des humains, et c’est moins anecdotique qu’il n’y paraît",
       "url": "https://www.numerama.com/pop-culture/2389631-lia-de-tesla-et-spacex-a-passe-trois-heures-a-jouer-a-diablo-4-avec-des-humains-et-cest-moins-anecdotique-quil-ny-parait.html",
@@ -784,25 +803,6 @@
       "data": {
         "topic": "ia",
         "content": "L'Observatoire européen austral (ESO) a dénoncé le 26 novembre 2026 l'autorisation donnée par le régulateur américain à SpaceX de lancer jusqu'à un million de satellites de calcul. Selon ses simulations, des centaines de ces engins seraient visibles pendant une grande partie de chaque nuit.",
-        "alert": false
-      }
-    },
-    {
-      "id": "3263219c7c75ff19",
-      "title": "Volkswagen ID. Cross à l’essai : j’ai été surprise par son confort pour ce gabarit",
-      "url": "https://www.numerama.com/vroom/2388287-au-volant-du-volkswagen-id-cross-jai-ete-surprise-par-son-confort-pour-ce-gabarit.html",
-      "source": "Numerama",
-      "summary": "Après l’ID. Polo, Volkswagen nous a fait essayer son SUV urbain électrique, l’ID. Cross. Spacieux pour ce gabarit et bluffant de confort sur la route, notre modèle d’essai doit toutefois beaucoup à une option indisponible au lancement. On vous dit tout.",
-      "published_at": "2026-12-02T06:07:00+00:00",
-      "region": "",
-      "tags": [
-        "ia"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "topic": "ia",
-        "content": "Après l’ID. Polo, Volkswagen nous a fait essayer son SUV urbain électrique, l’ID. Cross. Spacieux pour ce gabarit et bluffant de confort sur la route, notre modèle d’essai doit toutefois beaucoup à une option indisponible au lancement. On vous dit tout.",
         "alert": false
       }
     },

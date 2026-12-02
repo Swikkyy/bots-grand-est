@@ -1,461 +1,202 @@
 {
-  "generated_at": "2026-12-02T11:18:21+01:00",
+  "generated_at": "2026-12-02T11:37:20+01:00",
   "date": "2026-12-02",
   "business": {
     "opportunities": [],
-    "encheres": [
-      {
-        "id": "75d41aa126ac0ab3",
-        "kind": "enchere",
-        "title": "Atelier JANIN à Nancy, Lorraine (attribué à). Paire de vi... - 89922913-235 - Interencheres",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTJYLU45WlVQUk9rXzNkVG91b1FMblI2RmhXVTJBSENNSkpXV2tuVTFZdVUtQTNTbm0tbHZyM0FraVhlakVpT0VZbFJScE13SlBrVnFudG9hMFRYcGNBUTZ4ZFkxVHVaM0VhLXBJc3Vsb1EyNlJpd2FSWlVBamdTOFd2WUk3dDVuRDVvM3Q0QnhpMTlmQndTNEFwX3hJcFRReXpWcnZweS1OOG5IX1E?oc=5",
-        "source": "Interencheres (RSS)",
-        "organisme": "Interencheres",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-01T13:20:41+00:00",
-        "deadline": null,
-        "score": 5,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)"
-        ],
-        "pitch": {
-          "subject": "Demande d'informations – lot informatique « Atelier JANIN à Nancy, Lorraine (attribué à). Paire de vi... - 89922913-235 - Interenchere »",
-          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « Atelier JANIN à Nancy, Lorraine (attribué à). Paire de vi... - 89922913-235 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Commissaire-priseur / plateforme Interencheres (voir la fiche du lot)",
-          "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
-        }
-      },
-      {
-        "id": "04dc03a2943d084d",
-        "kind": "enchere",
-        "title": "DAUM, Nancy - Lorraine. Grand vase ovoïde à col ourlé Art... - 89922898-221 - Interencheres",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRXNmUktUTTJqX0lzRjRaZ1Etd2hYWEhaUExGbmVFZWJFSUltaDJlWURwWHVqTWRkRXcwZ2xOQ1FIV0psT182UjFmR1l5aFBuT2VZNHZaMlJtTE9YUDM4UDVXNW45UVN5TUhQaUp0RFZhbzBvZGNkWHU4OW5MVjFqZmlBeU50OUl3Nks4MGdFZUl4U2I0M0pGcmNseDMxMjVKMnBuUUQ4blo5TThtUWc?oc=5",
-        "source": "Interencheres (RSS)",
-        "organisme": "Interencheres",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-01T13:20:42+00:00",
-        "deadline": null,
-        "score": 5,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)"
-        ],
-        "pitch": {
-          "subject": "Demande d'informations – lot informatique « DAUM, Nancy - Lorraine. Grand vase ovoïde à col ourlé Art... - 89922898-221 - Interenchere »",
-          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « DAUM, Nancy - Lorraine. Grand vase ovoïde à col ourlé Art... - 89922898-221 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Commissaire-priseur / plateforme Interencheres (voir la fiche du lot)",
-          "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
-        }
-      },
-      {
-        "id": "b8fb64a159f7a621",
-        "kind": "enchere",
-        "title": "Ateliers Emile GALLE, Nancy - Lorraine (d'après). Clef de... - 89922876-199 - Interencheres",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaTZ6clpwUmlvYWNDTnJoTUlmVkthTjBOZjdrSHFwZTFCVklySVdpdjlmRFloc3h5ZW5rdDNVQVl2em9CNGZ4VmlrSlhMVFJ6Q3J3LWNNa1pvTTEzWjlfLVlDY1FkUEk1TFhZVW00NlBtQ0huUFlBTTAycTRZUUdrNjVMXzFlb1NnQmY4TmVjN21jdVVvQlpkUzZEbnBicUJMRnRjRlBHeUx0Zm1IeFE?oc=5",
-        "source": "Interencheres (RSS)",
-        "organisme": "Interencheres",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-01T13:20:41+00:00",
-        "deadline": null,
-        "score": 5,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)"
-        ],
-        "pitch": {
-          "subject": "Demande d'informations – lot informatique « Ateliers Emile GALLE, Nancy - Lorraine (d'après). Clef de... - 89922876-199 - Interenchere »",
-          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « Ateliers Emile GALLE, Nancy - Lorraine (d'après). Clef de... - 89922876-199 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Commissaire-priseur / plateforme Interencheres (voir la fiche du lot)",
-          "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
-        }
-      },
-      {
-        "id": "87db8245b3d4b5cc",
-        "kind": "enchere",
-        "title": "DAUM, Nancy - Lorraine. Très belle paire de tulipes Art N... - 89922878-201 - Interencheres",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQjdSbkthMGFoanVwT01Gb2lvRkxJWEhIb0FndGRpNmFXbnNIOVNWb0hVMXpmS2tGemYwdUdGRWVVdEwyNk9acTkwdy1UWFlPWDQyUGQzUWwxNV9Ya05NOHYwdENYODFlQW5hU2c3WEt4a3FwSm93cllmbUhpNVFFaXQyaTlrczJFbC1UeDg3QmJNS2RyMjlGaUxBUjVidkxVU2ZfMVZoQjNSd1o1WFE?oc=5",
-        "source": "Interencheres (RSS)",
-        "organisme": "Interencheres",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-01T13:20:41+00:00",
-        "deadline": null,
-        "score": 5,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)"
-        ],
-        "pitch": {
-          "subject": "Demande d'informations – lot informatique « DAUM, Nancy - Lorraine. Très belle paire de tulipes Art N... - 89922878-201 - Interenchere »",
-          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « DAUM, Nancy - Lorraine. Très belle paire de tulipes Art N... - 89922878-201 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Commissaire-priseur / plateforme Interencheres (voir la fiche du lot)",
-          "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
-        }
-      },
-      {
-        "id": "507a4349d2106f74",
-        "kind": "enchere",
-        "title": "DAUM NANCY vase quadrangulaire en pâte de verre givré, dé... - 90221816-59 - Interencheres",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObThIcnJKQzFndUVsM3ZqakxBZElSZ043UjJPbXAwNlJXNHdGV0ZqX09EVVFWdS0wU3JRYkx2Z0tKajNxbzlyRVd4UUd4aWRFeGxKNjhNUTdlR0l6Y0dLNVlmYzU5VmhpMk1EdF9HX0lnX2x1MU9qX1FYalp2NVFqWmR3MFQwQ1ZvZldPdmlLRU50M2RQNGM3R2ZJNXIwM3J3dnc?oc=5",
-        "source": "Interencheres (RSS)",
-        "organisme": "Interencheres",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-11-30T18:11:58+00:00",
-        "deadline": null,
-        "score": 5,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)"
-        ],
-        "pitch": {
-          "subject": "Demande d'informations – lot informatique « DAUM NANCY vase quadrangulaire en pâte de verre givré, dé... - 90221816-59 - Interencheres »",
-          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « DAUM NANCY vase quadrangulaire en pâte de verre givré, dé... - 90221816-59 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Commissaire-priseur / plateforme Interencheres (voir la fiche du lot)",
-          "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
-        }
-      },
-      {
-        "id": "a45e7a7b663857ae",
-        "kind": "enchere",
-        "title": "Scanner 3Shape avec son système informatique Vente en l'... - 90237096-41 - Interencheres",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFU2VmpyTExqSFJqcGJ5Q1hrRVVGamVxWDdzTWZVVW9RYXdPUHhiNE9CMHdqTnRETzVZU1JyMWxiMGtwY19waWM3Y3hpaE05Y0p6QnBWYTEtN3M5Y1F6R01ad1ZNaHNhZFQwcUoxMXdZT3NpaEwzNW8zbWhaNjk0aDdnelByNjJ3UTdnOU1USFlDNDl2elp2U3ppdlRVaFFGYjFfUWg1aXBqYjJBd09TVg?oc=5",
-        "source": "Interencheres (RSS)",
-        "organisme": "Interencheres",
-        "region": "",
-        "departement": null,
-        "published_at": "2026-12-01T05:58:00+00:00",
-        "deadline": null,
-        "score": 2,
-        "score_reasons": [
-          "-2 localisation non confirmée"
-        ],
-        "pitch": {
-          "subject": "Demande d'informations – lot informatique « Scanner 3Shape avec son système informatique Vente en l'... - 90237096-41 - Interencheres »",
-          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « Scanner 3Shape avec son système informatique Vente en l'... - 90237096-41 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Commissaire-priseur / plateforme Interencheres (voir la fiche du lot)",
-          "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
-        }
-      },
-      {
-        "id": "24ee7734ce1d22c7",
-        "kind": "enchere",
-        "title": "Millau : le stock du Darty liquidé aux enchères au centre commercial La Capelle - Millavois.com",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUlJRjFneUdJb0lmWF8zYy0yaGdIaGloQURYMjREcnptcERibExyV1VDOUVfWFIxQktaR3FWWEtmNFBnOF81X3kxYW93eE1Rem1qVWlnUTVlTS1PeEVYVk1qdGtKQnJaWkF4RWxkNVF0RmVYc0FpdGZ2OE5UenNiRTFjZ1RUUHk5WUozNTdwbjZLWS1JaXhqWmNvVGc3VGJTOExNX3V3WnVfSWlncnJjMHctb213Y0dT?oc=5",
-        "source": "Presse (RSS)",
-        "organisme": "Presse",
-        "region": "",
-        "departement": null,
-        "published_at": "2026-11-19T08:00:00+00:00",
-        "deadline": null,
-        "score": 2,
-        "score_reasons": [
-          "-2 localisation non confirmée"
-        ],
-        "pitch": {
-          "subject": "Demande d'informations – lot informatique « Millau : le stock du Darty liquidé aux enchères au centre commercial La Capelle - Millavoi »",
-          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « Millau : le stock du Darty liquidé aux enchères au centre commercial La Capelle - Millavois.com ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Commissaire-priseur / plateforme Presse (voir la fiche du lot)",
-          "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
-        }
-      }
-    ]
+    "encheres": []
   },
-  "composants": [
-    {
-      "id": "e4590ac8834b0509",
-      "title": "Un joueur achète un Gigabyte Aero X16 avec une RTX 5070 et 32 Go de RAM pour 535 € au lieu de 1 600 € grâce à une offre surprenante - La Crème Du Gaming",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdVFzU1VoeWFvMzhPUzRmM2RuZlJZVk1FOGtBY1NaUkppc1BLRTZvSk94LTBMbjkxaGYzNjZnSnFLQjRsR0JEa09OMXVnMXl5U2VtT2ZNN3RxakdzdmZfWmI2a0otOU1ZeVJRVDN2dUZrUmNsODZTOWVtZTF6LXFsd3ZrbmJ5U1hMMmltM2JwT2QxMnd0TWJYdENVVDB2bWJDVm81M2pZNWlZTnNkUEl6MmZPS1U3MHJEWktpNWtwMWJrT3BCODB3ZlRiM0p1bGpRVFJUNC1fMnJhVWUwLWk4X1NXOU11TFJSZ0QyVDJZenVESk40N1hiekNzMmZhWVdUMkxDVVFOalJfQUpmbGdtUWVB?oc=5",
-      "source": "La Crème Du Gaming",
-      "published_at": "2026-12-01T14:00:48+00:00",
-      "component": "RAM",
-      "condition": "neuf",
-      "price_eur": 535.0,
-      "old_price_eur": 1600.0,
-      "discount_pct": 66.6,
-      "quantity": null,
-      "capacity_gb": 32.0,
-      "price_per_gb": 16.719,
-      "specs": {
-        "ddr": null,
-        "format": null,
-        "ecc": false
-      },
-      "fleet_models": [],
-      "score": 7,
-      "score_reasons": [
-        "+3 baisse de prix 67 %",
-        "+1 forte rotation en reconditionnement"
-      ]
-    }
-  ],
+  "composants": [],
   "tech": {
     "cyber": [
       {
-        "id": "ef1451dd452cae74",
+        "id": "5254fcf71553867a",
         "topic": "cyber",
-        "title_fr": "Le FBI met en garde contre des escrocs se faisant passer pour des investisseurs en capital-risque européens",
-        "title_original": "FBI warns of scammers impersonating European venture capitalists",
-        "summary_fr": "Le FBI a averti les start-ups technologiques à travers les États-Unis que des criminels les prenaient pour cible en se faisant passer pour des investisseurs en capital-risque européens. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+        "title_fr": "La divulgation de la cryptographie d’Anthropic suscite des réactions négatives après la panique liée à RSA",
+        "title_original": "Anthropic cryptography disclosure draws backlash after RSA panic",
+        "summary_fr": "Anthropic fait l’objet de critiques concernant la manière dont elle a géré ses dernières recherches en cryptographie assistée par l’IA, après plusieurs jours de spéculations généralisées selon lesquelles un modèle d’IA de pointe aurait réussi à déchiffrer le chiffrement RSA-2048 [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
         "source": "BleepingComputer",
-        "published_at": "2026-12-02T10:16:28+00:00",
+        "published_at": "2026-12-01T17:50:15+00:00",
         "alert": false
       },
       {
-        "id": "9bc0688df64a0bc7",
+        "id": "36c2066eae7b8cff",
         "topic": "cyber",
-        "title_fr": "Le nouveau malware Android TZRat détourne discrètement les téléphones et diffuse les écrans des victimes",
-        "title_original": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-        "summary_fr": "Des chercheurs en cybersécurité ont révélé des informations sur une nouvelle famille de logiciels malveillants pour Android, appelée TZRat, capable de prendre le contrôle des appareils infectés et de diffuser l'écran de la victime sur un serveur distant. C'était fin septembre et début octobre 2026, selon la société slovaque de cybersécurité",
-        "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+        "title_fr": "WhatsApp va forcer les utilisateurs d'iPhone à mettre à jour iOS alors que les attaques de logiciels malveillants basés sur des sites Web se multiplient",
+        "title_original": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+        "summary_fr": "Lundi, WhatsApp, propriété de Meta, a exhorté les utilisateurs d'iOS d'Apple à mettre à jour leurs appareils vers la dernière version, suite à la découverte d'un logiciel malveillant utilisé pour infecter les iPhones vulnérables fonctionnant sous des versions plus anciennes du système d'exploitation mobile. « Une vulnérabilité présente dans les anciennes versions d'iOS permet à des logiciels malveillants de compromettre votre iPhone simplement en visitant un site Web malveillant, ce qui met toutes vos applications, y compris WhatsApp, en danger. »",
+        "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
         "source": "The Hacker News",
-        "published_at": "2026-12-02T09:26:17+00:00",
+        "published_at": "2026-12-01T16:50:26+00:00",
         "alert": false
       },
       {
-        "id": "1653c3f80e0f36a4",
+        "id": "7343e67e25338b41",
         "topic": "cyber",
-        "title_fr": "Google améliore les fonctionnalités de sécurité et de protection contre les escroqueries d’Android",
-        "title_original": "Google upgrades Android security and scam protection features",
-        "summary_fr": "Google a annoncé de nouvelles améliorations en matière de sécurité et de confidentialité sur Android afin de protéger les utilisateurs contre les escroqueries en ligne, les appels suspects et les attaques d’ingénierie sociale. [...]",
-        "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-        "source": "BleepingComputer",
-        "published_at": "2026-12-02T08:54:02+00:00",
-        "alert": false
-      },
-      {
-        "id": "46b7b897dd282c52",
-        "topic": "cyber",
-        "title_fr": "Microsoft détaille une attaque d’un FAI assistée par l’IA qui a compromis trois serveurs pairs en 13 minutes",
-        "title_original": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-        "summary_fr": "Microsoft a révélé des détails concernant une « intrusion rapide et adaptative » chez un fournisseur d'accès Internet (FAI) non précisé, qui a impliqué l'utilisation d'une plateforme de test de sécurité native d'intelligence artificielle (IA) appelée CyberStrikeAI. « Les techniques étaient en grande partie connues, mais l'opération a consisté à placer des shells PHP sur trois serveurs pairs en 13 minutes et à modifier à plusieurs reprises les identifiants, les outils et les itinéraires.",
-        "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+        "title_fr": "Google et Anthropic AI ont découvert une faille UEFI vieille de 18 ans qui peut contourner le démarrage sécurisé",
+        "title_original": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+        "summary_fr": "Les modèles d'IA de Google et d'Anthropic ont découvert indépendamment l'un de l'autre une faille critique dans le code de démarrage réseau d'EDK II plusieurs mois avant sa divulgation en octobre, ont indiqué les deux entreprises dans des articles publiés la semaine dernière et lundi. Ce bug vieux de 18 ans, identifié sous la référence CVE-2026-97631, permet à un pirate informatique qui parvient à accéder à une machine via le réseau pendant son démarrage d’exécuter du code sur celle-ci avant le chargement du système d’exploitation.",
+        "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
         "source": "The Hacker News",
-        "published_at": "2026-12-02T06:22:12+00:00",
+        "published_at": "2026-12-01T16:31:45+00:00",
         "alert": false
       },
       {
-        "id": "35b39193e3dc6c9e",
+        "id": "8b96bb6dc6553aef",
         "topic": "cyber",
-        "title_fr": "Un bug dans les sandboxes Docker pourrait entraîner la fuite de clés API d’IA via des mises à jour malveillantes",
-        "title_original": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-        "summary_fr": "Une vulnérabilité dans Docker Sandboxes, un outil permettant d’exécuter des agents de codage d’IA dans des environnements isolés, pourrait divulguer les clés API des développeurs à un attaquant qui distribuerait des mises à jour malveillantes à des kits d’agents tiers. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+        "title_fr": "Google permet aux utilisateurs de refuser l'entraînement de l'IA sur l'activité de recherche sans désactiver l'historique de recherche",
+        "title_original": "Google lets users opt out of AI training on Search activity without disabling Search history",
+        "summary_fr": "Google déploie un nouveau paramètre de confidentialité qui vous permet d'empêcher que votre activité de recherche soit utilisée pour entraîner ses modèles d'IA générative, sans avoir à désactiver entièrement l'historique de recherche. [...]",
+        "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
         "source": "BleepingComputer",
-        "published_at": "2026-12-01T21:59:05+00:00",
+        "published_at": "2026-12-01T16:10:33+00:00",
         "alert": false
       },
       {
-        "id": "a603c4b69b241f9b",
+        "id": "3c4279d263c6f9d9",
         "topic": "cyber",
-        "title_fr": "De fausses applications d'authentification à deux facteurs et d'IA sur le Microsoft Store dissimulent des portes dérobées",
-        "title_original": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-        "summary_fr": "De fausses applications Windows déguisées en outils d'authentification à deux facteurs et en outil d'amélioration d'images par IA étaient disponibles sur le Microsoft Store entre septembre et novembre. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-        "source": "BleepingComputer",
-        "published_at": "2026-12-01T20:35:25+00:00",
+        "title_fr": "Une faille dans les bacs à sable de Docker permet aux mises à jour malveillantes du kit d'agents d'IA de voler les clés API des développeurs",
+        "title_original": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+        "summary_fr": "Une faille dans les sandboxes Docker, qui exécutent des agents de codage IA dans des machines virtuelles isolées, signifiait qu'un kit d'agent tiers pouvait voler les clés API que le produit est conçu pour maintenir hors de portée de l'agent. Après une approbation du développeur, une mise à jour ultérieure de ce kit pourrait envoyer sa véritable clé Anthropic, OpenAI ou GitHub à un serveur contrôlé par l’attaquant, sans nouvelle invite, Endor Labs",
+        "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+        "source": "The Hacker News",
+        "published_at": "2026-12-01T15:40:23+00:00",
         "alert": false
       },
       {
-        "id": "1a5276229f80058a",
+        "id": "22681f46e42948cf",
         "topic": "cyber",
-        "title_fr": "Le Royaume-Uni enquête sur une cyberattaque présumée utilisant l'IA visant le ministère des Pensions",
-        "title_original": "UK probes suspected AI-powered cyberattack on pensions department",
-        "summary_fr": "Le ministère du Travail et des Retraites (DWP) du Royaume-Uni a été compromis la semaine dernière lors d’une cyberattaque qui s’est probablement appuyée sur des outils d’intelligence artificielle. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+        "title_fr": "Pourquoi le centre d'assistance doit repenser la vérification d'identité",
+        "title_original": "Why the Service Desk Must Rethink Identity Verification",
+        "summary_fr": "Le clonage vocal et les deepfakes alimentés par l'IA rendent les méthodes traditionnelles de vérification d'identité de plus en plus peu fiables pour les centres d'assistance informatique. Specops Software explique comment la vérification d'identité obligatoire et le renforcement des contrôles de récupération de compte peuvent contribuer à se défendre contre les attaques par usurpation d'identité.",
+        "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
         "source": "BleepingComputer",
-        "published_at": "2026-12-01T19:59:41+00:00",
+        "published_at": "2026-12-01T15:01:11+00:00",
         "alert": false
       },
       {
-        "id": "d42389b7dd0e427e",
+        "id": "5b0a8462d3450b0d",
         "topic": "cyber",
-        "title_fr": "Le Canada affirme qu’une attaque menée par l’IA a compromis son système de licences d’exportation",
-        "title_original": "Canada says AI-driven attack breached its export permit system",
-        "summary_fr": "Le gouvernement fédéral du Canada a mis son nouveau système de contrôle des exportations en ligne (NEXCOL) hors ligne après que des pirates informatiques l’ont piraté à l’aide d’outils alimentés par l’IA. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+        "title_fr": "JERA, la plus grande entreprise d'électricité du Japon, a été victime d'un piratage informatique, mais ses activités n'ont pas été affectées",
+        "title_original": "Japan's largest power company JERA hacked, operations unaffected",
+        "summary_fr": "JERA, la plus grande entreprise de production d'électricité du Japon, a révélé une violation de données ce week-end après que des pirates aient pénétré dans ses systèmes et volé des données. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
         "source": "BleepingComputer",
-        "published_at": "2026-12-01T18:07:57+00:00",
+        "published_at": "2026-12-01T14:18:36+00:00",
+        "alert": false
+      },
+      {
+        "id": "3c4f943793a10d26",
+        "topic": "cyber",
+        "title_fr": "Des pirates inondent Hugging Face et GitHub de plus de 5 000 appâts malveillants sous forme de faux logiciels de triche pour jeux vidéo",
+        "title_original": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+        "summary_fr": "Les attaquants ont inondé Hugging Face et GitHub de milliers de fausses pages de triche de jeux qui orientent les utilisateurs vers des logiciels malveillants, et la seule charge utile récupérée jusqu'à présent est un programme Windows conçu pour voler les mots de passe des navigateurs, les cookies et les sessions de jeu. La société de sécurité de la chaîne d'approvisionnement logicielle JFrog a déclaré aujourd'hui avoir identifié 3 501 Hugging Face Spaces, les pages d'applications hébergées de la plateforme d'IA, liées à 1 559",
+        "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+        "source": "The Hacker News",
+        "published_at": "2026-12-01T12:36:27+00:00",
         "alert": false
       }
     ],
     "hardware": [
       {
-        "id": "2b198f86e8031f19",
+        "id": "74243d0f1db92a84",
         "topic": "hardware",
-        "title_fr": "Windows 11 : Microsoft abandonne définitivement ses casques VR, mais une solution gratuite existe - GinjFo",
-        "title_original": "Windows 11 : Microsoft abandonne définitivement ses casques VR, mais une solution gratuite existe - GinjFo",
-        "summary_fr": "Windows 11 : Microsoft abandonne définitivement ses casques VR, mais une solution gratuite existe GinjFo",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdTBjQng0bFNFc25uMlRmeV9nZkFjNGZGR1R3ZnRZc1FFVU1RNW54djlENnZjWHNtY0FUNFhhYXJHWmY2d3ljbXhSc3RHLVdSaEUzcUVrblJtUFdQbmlWY3IzRmx0RHUxbExlbTYtWlQ0ZHlvUGZMX0d6UjlsRm52ZGs3d2xEb3ZNd2pMaHF6M2ItaF9PUTZ6M1NzQ2R1QWpZVmVKOUQyVWpaTWZ5MUE2OUVNRUN3cE5CdVZ1MWxBWE56LWtHbFpyQVRnSzA1STNRR2dBMldSQ3NTeTV5TmM4a1ZYcjlBajRaam9kbm1oN24yQQ?oc=5",
-        "source": "Google News · fin de support Windows",
-        "published_at": "2026-12-02T07:18:36+00:00",
-        "alert": false
-      },
-      {
-        "id": "1840e0fb8514d8ee",
-        "topic": "hardware",
-        "title_fr": "NVIDIA : Jensen Huang admet « de graves erreurs », mais il a du mal à convaincre",
-        "title_original": "NVIDIA : Jensen Huang admet « de graves erreurs », mais il a du mal à convaincre",
-        "summary_fr": "L’événement se déroulait à huis clos, mais le grand public aura l’occasion d’entendre les explications de l’ancien puis nouveau CEO de NVIDIA ce jeudi, à l’occasion d’une seconde audition devant la commission des finances du Sénat. Après avoir lourdement martelé l’amour de son pays (« Je suis fier d’être américain et j’ai vécu un rêve que je n’aurais pu vivre nulle part ailleurs dans le monde ») et le fait que son entreprise était fièrement américaine, il a aussi rappelé les annonces de lundi visant à serrer les boulons sur le contrôle des exportations et pour « protéger la sécurité nationale des États-Unis ».",
-        "url": "https://next.ink/271488/nvidia-jensen-huang-admet-de-graves-erreurs-mais-il-a-du-mal-a-convaincre/",
+        "title_fr": "Linux Mint 27 bêta : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+        "title_original": "Linux Mint 27 bêta : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+        "summary_fr": "Entre autres prises en charge, on retrouve l’accélération 3D, le HiDPI, la mise à l’échelle fractionnaire, les dispositions de clavier, les méthodes de saisie et les gestes sur écran tactile et pavé tactile. Les captures d’écran sont gérées elles aussi par un nouvel outil, qui permet de capturer une fenêtre avec son ombre ou non, de choisir l’écran ou encore de recadrer l’image avant de la copier ou de l’enregistrer.",
+        "url": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/",
         "source": "Next",
-        "published_at": "2026-12-02T06:45:45+00:00",
+        "published_at": "2026-11-30T09:26:00+00:00",
         "alert": false
       },
       {
-        "id": "210cc22fbacee424",
+        "id": "71725c2856012e3b",
         "topic": "hardware",
-        "title_fr": "Jensen Huang : « Je ne pense pas avoir jamais fourni d'informations secrètes à Alice Huang »",
-        "title_original": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-        "summary_fr": "Jensen Huang, PDG de Nvidia, a déclaré aujourd’hui aux législateurs américains qu’il ne pensait pas avoir transmis d’informations secrètes à Alice Huang et qu’il ne croyait pas qu’elle était une espionne lorsqu’il entretenait une relation avec elle. « Au cours de mes interactions avec Alice Huang, je ne pensais pas qu’elle était un agent des services de renseignement chinois ou une espionne, et je n’ai jamais reçu ce que l’on appelle un briefing de renseignement défensif à son sujet de la part du gouvernement américain. »",
-        "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-        "source": "Ars Technica",
-        "published_at": "2026-12-01T18:40:54+00:00",
-        "alert": false
-      },
-      {
-        "id": "677d64119f730353",
-        "topic": "hardware",
-        "title_fr": "☕️ « Slopaganda », mot de l’année pour Oxford University Press",
-        "title_original": "☕️ « Slopaganda », mot de l’année pour Oxford University Press",
-        "summary_fr": "Vous avez vu le premier apparaitre de plus en plus dans les articles de Next la plupart du temps accompagné d’ « intelligence artificielle » ou de « AI » pour qualifier tous les contenus de mauvaise qualité générés à l’emporte-pièce avec n’importe quel modèle d’IA et qui polluent notre monde numérique. L’Arcom répond à Trump sur le DSA et les soi-disant atteintes à la liberté d’expression S’il est peu présent dans nos colonnes, le terme a connu un succès important cette année dans le vocabulaire anglophone, sa fréquence augmentant de 1 300 % par rapport à l’année dernière, avec un pic d’utilisation au printemps : Si on peut facilement imaginer que ce terme est un néologisme, il a en fait été utilisé pour la première fois dès les années 1920, selon Oxford University Press.",
-        "url": "https://next.ink/brief-article/slopaganda-mot-de-lannee-pour-oxford-university-press/",
-        "source": "Next",
-        "published_at": "2026-12-01T15:28:00+00:00",
-        "alert": false
-      },
-      {
-        "id": "8449aac62a05f79d",
-        "topic": "hardware",
-        "title_fr": "En janvier 2027, les tarifs des services cloud vont s'envoler - ZDNET",
-        "title_original": "En janvier 2027, les tarifs des services cloud vont s'envoler - ZDNET",
-        "summary_fr": "En janvier 2027, les tarifs des services cloud vont s'envoler ZDNET",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlJrSUN4N3hSbTRBYmZfS1JKVEVVdXVvTlRacjNHdHlPWGxuY1c2UU9qdW5WQjR5YWkxOXdsYlUtRVlwaVJ3VnpCOHRrdWhvMGVnbmJDZG4wZ19UcnBLUGlWZkFIdWFfbHhkeHgwclU1WDFacnVfclVuTVJhaEVwb3ZxSTA2VmpESlFRT1NiRGhpQzJsNkkwZlpZanVqX25UZDdqYg?oc=5",
-        "source": "Google News · prix SSD RAM",
-        "published_at": "2026-12-01T14:51:33+00:00",
-        "alert": false
-      },
-      {
-        "id": "f1c9c60411ef814c",
-        "topic": "hardware",
-        "title_fr": "RAM pour PC portables : une baisse des prix début 2028 ? - LaptopSpirit",
-        "title_original": "RAM pour PC portables : une baisse des prix début 2028 ? - LaptopSpirit",
-        "summary_fr": "RAM pour PC portables : une baisse des prix début 2028 ? LaptopSpirit",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWlprSWkzVGh4RW5pZTV4cWhYTDJ6aHZLSWF2eWcyejdzZ2NlNWlYU2RZZWJpM0NhZEgwZHVLcEtpQTlxbkpWSnBsVWVWMENjZEdVMHE3V09JSHlIUnpHaFZsbGRSeWtkVWI2UmRQZVRFbG9NZUJ2UVZFdVE1OFotRERLckZPY2tySTNxdkZOSDEzRlA1RzJv?oc=5",
-        "source": "Google News · prix SSD RAM",
-        "published_at": "2026-12-01T11:58:34+00:00",
-        "alert": false
-      },
-      {
-        "id": "16078d743d39bb80",
-        "topic": "hardware",
-        "title_fr": "Le calendrier de l’Avent de Microsoft s’ouvre sur les funérailles de Windows Mixed Reality - Mezha.net",
-        "title_original": "Le calendrier de l’Avent de Microsoft s’ouvre sur les funérailles de Windows Mixed Reality - Mezha.net",
-        "summary_fr": "Le calendrier de l’Avent de Microsoft s’ouvre sur les funérailles de Windows Mixed Reality Mezha.net",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNkl1QTlYQy02Y0h2Z0NCUThzMm5QUHNlaUtCeVVWZE1YN1l2MkRNa0V0RU5sczd5LTgxZTR1LUNpNk1qd0oxVEgtX1ZuaVp3TnRuX284QVJVZFUxcTlaMERJTUVTZ0dnS3E3RGt0X2dqaTFybzhDR1czTUZCQ3RKNkJoNDlNcTFkQWNWemNB?oc=5",
+        "title_fr": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows - next.ink",
+        "title_original": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows - next.ink",
+        "summary_fr": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows next.ink",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZEVDNS1abHNPbFQzX1h4Tm1FRTZIZmQ4UlcxVzQtTFFxNHBDVjRXRmZ0NjU2TDREZnFNYklvX190ajAtbnQ3LWxQWEdMRXF6cEQ2dlhKX0FENUF6MVpmX19xY2Z1UXNtSEJ2RmF3V2MxRU9YRnl3RERpSFV6UGdhRTBOZk1JWnhnMHRJVGlGQXBuclJ3a3c1Q0laRmV1N2FDY0VwWENCZ2xybXR0UWY2R0dzVGQyTG1nLXZj?oc=5",
         "source": "Google News · fin de support Windows",
-        "published_at": "2026-12-01T11:53:58+00:00",
+        "published_at": "2026-11-30T09:03:07+00:00",
         "alert": false
       },
       {
-        "id": "28710d3f4f1e82d5",
+        "id": "9522f8bd3d18f74a",
         "topic": "hardware",
-        "title_fr": "Prix des smartphones : la mémoire pèse sur 2027 - BlogNT",
-        "title_original": "Prix des smartphones : la mémoire pèse sur 2027 - BlogNT",
-        "summary_fr": "Prix des smartphones : la mémoire pèse sur 2027 BlogNT",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaU9mdG9YRUNyU1ZEMVdJNzBlMUMzaEZWb3F2SlNfc3dGYWpQUFRlU09Mal9La0xzS1FkamdUWV9SQTl5OVdiVW96d3RoQ1o3X0M5OVhlQXlxMS1SLTc0WmlfdkRKSGI3YVdQVkplb3NKV1l3dGI1WThZQlV3TVU1aC1DMmJLc2pxeVNodFFaZ1kwZw?oc=5",
-        "source": "Google News · prix SSD RAM",
-        "published_at": "2026-11-30T09:45:00+00:00",
+        "title_fr": "Microsoft fait marche arrière : ces trois fonctions IA ne verront pas le jour dans Edge - PC Astuces",
+        "title_original": "Microsoft fait marche arrière : ces trois fonctions IA ne verront pas le jour dans Edge - PC Astuces",
+        "summary_fr": "Microsoft fait marche arrière : ces trois fonctions IA ne verront pas le jour dans Edge PC Astuces",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTkM1WkF5SHhsV09EdDdHUjBocVhsa1RqcVV6T1E4c213NjItTUd2VXNqNVRtNjZieWNtOTBBVVhZcVRraUl2bXg5VHNYbjdrWVdNZ0J4eWhpOVlXdlVwbGhmczJEOVVjU1BwWWo5Z0RLcVlDa1MtNGNjS1dHZEhfVk5xb1ItS3pjRFNrdjNPRU1YTmhtcU1NTHl3UW5MWmdGMXI4cGJ4ZVVRRkFmTHlSX3FkVWd3TjdjbHRSSURBTDZKaEhiTkE?oc=5",
+        "source": "Google News · fin de support Windows",
+        "published_at": "2026-11-30T08:04:30+00:00",
         "alert": false
       }
     ],
     "ia": [
       {
-        "id": "fd654ce9a8be5382",
+        "id": "2b9bec48546b046b",
         "topic": "ia",
-        "title_fr": "L’IA de Tesla et SpaceX a passé trois heures à jouer à Diablo 4 avec des humains, et c’est moins anecdotique qu’il n’y paraît",
-        "title_original": "L’IA de Tesla et SpaceX a passé trois heures à jouer à Diablo 4 avec des humains, et c’est moins anecdotique qu’il n’y paraît",
-        "summary_fr": "Le 1er décembre 2026, Tesla et SpaceX ont diffusé en direct une IA baptisée Groktimus en train de jouer à Diablo 4, au clavier et à la souris. Derrière la démonstration un peu folklorique, il y a l'un des problèmes les plus durs pour les agents IA : réagir en temps réel à ce qui se passe à l'écran.",
-        "url": "https://www.numerama.com/pop-culture/2389631-lia-de-tesla-et-spacex-a-passe-trois-heures-a-jouer-a-diablo-4-avec-des-humains-et-cest-moins-anecdotique-quil-ny-parait.html",
+        "title_fr": "Tesla profite à fond du boom de l’électrique en Europe",
+        "title_original": "Tesla profite à fond du boom de l’électrique en Europe",
+        "summary_fr": "Alors qu’en 2025, certains prédisaient la fin de Tesla, la marque américaine signe un spectaculaire retour en force en Europe fin 2026. Mais derrière les chiffres, une dépendance au Model Y qui pourrait finir par poser problème.",
+        "url": "https://www.numerama.com/vroom/2389831-tesla-profite-a-fond-du-boom-de-lelectrique-en-europe.html",
         "source": "Numerama",
-        "published_at": "2026-12-02T10:01:14+00:00",
+        "published_at": "2026-12-02T10:21:22+00:00",
         "alert": false
       },
       {
-        "id": "72e79a9693bb3dfc",
+        "id": "5990e61e52293b5d",
         "topic": "ia",
-        "title_fr": "CellGemma : l’IA de DeepMind qui a rendu des cellules cancéreuses résistantes vulnérables à l’immunothérapie",
-        "title_original": "CellGemma : l’IA de DeepMind qui a rendu des cellules cancéreuses résistantes vulnérables à l’immunothérapie",
-        "summary_fr": "Google DeepMind a publié ce mardi 1er décembre CellGemma, un modèle d'IA ouvert qui prédit comment une cellule humaine réagit à un médicament ou à une modification génétique. En laboratoire, ses prédictions ont déjà rendu des cellules cancéreuses résistantes vulnérables à une immunothérapie.",
-        "url": "https://www.numerama.com/tech/2389591-cellgemma-lia-de-deepmind-qui-a-rendu-des-cellules-cancereuses-resistantes-vulnerables-a-limmunotherapie.html",
-        "source": "Numerama",
-        "published_at": "2026-12-02T08:58:24+00:00",
+        "title_fr": "Présentation de DR Tulu 2 : un agent de recherche approfondie ouvert, formé dans divers environnements simulés",
+        "title_original": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "summary_fr": "",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-01T15:56:55+00:00",
         "alert": false
       },
       {
-        "id": "9c2d582b7b48737b",
+        "id": "2888346cff138ca3",
         "topic": "ia",
-        "title_fr": "Un million de satellites pour l’IA de Musk : l’ESO a calculé le désastre pour l’astronomie",
-        "title_original": "Un million de satellites pour l’IA de Musk : l’ESO a calculé le désastre pour l’astronomie",
-        "summary_fr": "L'Observatoire européen austral (ESO) a dénoncé le 26 novembre 2026 l'autorisation donnée par le régulateur américain à SpaceX de lancer jusqu'à un million de satellites de calcul. Selon ses simulations, des centaines de ces engins seraient visibles pendant une grande partie de chaque nuit.",
-        "url": "https://www.numerama.com/sciences/2389229-un-million-de-satellites-pour-lia-de-musk-leso-a-calcule-le-desastre-pour-lastronomie.html",
-        "source": "Numerama",
-        "published_at": "2026-12-02T06:31:00+00:00",
+        "title_fr": "L’ingénierie des faisceaux par la configuration : ce que VAKRA a enseigné à CUGA",
+        "title_original": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+        "summary_fr": "",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-12-01T15:50:26+00:00",
         "alert": false
       },
       {
-        "id": "3263219c7c75ff19",
+        "id": "02b55af279b7c5dc",
         "topic": "ia",
-        "title_fr": "Volkswagen ID. Cross à l’essai : j’ai été surprise par son confort pour ce gabarit",
-        "title_original": "Volkswagen ID. Cross à l’essai : j’ai été surprise par son confort pour ce gabarit",
-        "summary_fr": "Polo, Volkswagen nous a fait essayer son SUV urbain électrique, l’ID. Spacieux pour ce gabarit et bluffant de confort sur la route, notre modèle d’essai doit toutefois beaucoup à une option indisponible au lancement.",
-        "url": "https://www.numerama.com/vroom/2388287-au-volant-du-volkswagen-id-cross-jai-ete-surprise-par-son-confort-pour-ce-gabarit.html",
-        "source": "Numerama",
-        "published_at": "2026-12-02T06:07:00+00:00",
-        "alert": false
-      },
-      {
-        "id": "cf965c4a3c9bcdab",
-        "topic": "ia",
-        "title_fr": "Google vous permettra de vous désinscrire de l'entraînement de l'IA sans perdre votre historique de recherche",
-        "title_original": "Google will allow you to opt out of AI training without losing your search history",
-        "summary_fr": "Google déploie un nouveau paramètre qui vous permet d'empêcher ses modèles d'IA de s'entraîner sur votre activité sans désactiver votre historique de recherche, comme l'a précédemment rapporté TechCrunch. Il s'agit d'un revirement par rapport à une modification de politique intervenue plus tôt cette année, qui vous obligeait à désactiver l'option « Historique des services de recherche » pour empêcher l'entraînement de l'IA dans l'ensemble des services de Google, notamment la Recherche, Maps, Shopping, Vols, Actualités, Hôtels et Traduction.",
-        "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+        "title_fr": "Lisez les remarques liminaires de Jensen Huang au Congrès : « J'ai commis de graves erreurs »",
+        "title_original": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+        "summary_fr": "Huang a prononcé aujourd’hui son allocution d’ouverture dans le cadre de son témoignage au Capitole, où les législateurs l’interrogeront sur les problèmes de sécurité nationale posés par sa relation avec l’ancienne dirigeante de Megaspeed. Le mois dernier, Huang a démissionné de son poste de PDG de Nvidia après que des informations ont laissé entendre qu'il avait eu une liaison extraconjugale avec Alice Huang – une prétendue espionne chinoise – et deux employés de Nvidia, dont… Lire l'article complet sur The Verge.",
+        "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
         "source": "The Verge · IA",
-        "published_at": "2026-12-01T22:15:33+00:00",
+        "published_at": "2026-12-01T15:21:28+00:00",
         "alert": false
       },
       {
-        "id": "be15d9ba040e7809",
+        "id": "e2ea87cb4bd00fc2",
         "topic": "ia",
-        "title_fr": "Anthropic semblait prête à mettre fin à la confidentialité, puis ses recherches ont été abandonnées",
-        "title_original": "Anthropic seemed poised to end privacy — then its research dropped",
-        "summary_fr": "Depuis plusieurs jours, les rumeurs vont bon train dans le monde de l'IA, non pas au sujet de prétendus espions chinois ou d'introductions en bourse massives, mais de la fin du chiffrement Internet tel que nous le connaissons. Cependant, avec la publication de nouvelles recherches, Anthropic affirme que la norme qui sous-tend Internet tel que nous le connaissons est sûre pour le moment.",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "title_fr": "Nvidia dévoile des serveurs d’IA conçus pour les satellites SpaceX qui seront lancés l’année prochaine",
+        "title_original": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+        "summary_fr": "Selon eux, il offre la même densité de calcul que les serveurs conçus pour fonctionner au sol dans un boîtier occupant un tiers de l’espace, conçu pour des centres de données satellitaires sans câbles et résistants aux radiations, où « des boucles de refroidissement par liquide et des radiateurs déployables libèrent la chaleur dans le vide de l’espace ». Le système d’IA Kyber Galaxy fera partie de l’initiative Starmind de SpaceX, un projet visant à lancer une constellation pouvant compter jusqu’à 1 million de satellites de centres de données d’IA.",
+        "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
         "source": "The Verge · IA",
-        "published_at": "2026-12-01T21:07:43+00:00",
+        "published_at": "2026-12-01T14:55:32+00:00",
         "alert": false
       },
       {
-        "id": "028665203f3fe982",
+        "id": "74eec5437135ebf7",
         "topic": "ia",
-        "title_fr": "Google prévoirait de « transformer en profondeur » la recherche à l'aide de l'IA",
-        "title_original": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-        "summary_fr": "Dans une feuille de route interne décrivant les projets pour 2027 et au-delà, Liz Reid, responsable de Google Search, aurait déclaré qu'elle souhaitait « changer fondamentalement la perception de Google Search, qui peut désormais vous aider à répondre à vos questions plus personnelles sur la vie ». Comme l’a rapporté Business Insider, le document indique que Google vise à améliorer la Recherche en matière « d’apprentissage, de conseils et d’action » en combinant son moteur de recherche aux capacités d’un chatbot et d’un agent d’IA.",
-        "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-        "source": "The Verge · IA",
-        "published_at": "2026-12-01T20:45:10+00:00",
-        "alert": false
-      },
-      {
-        "id": "ce4e4f784eca5657",
-        "topic": "ia",
-        "title_fr": "Muse Charm est lancé cette semaine et il est mis en vente aujourd’hui",
-        "title_original": "Muse Charm launches this week, and it’s going on sale today",
-        "summary_fr": "L'idée est que vous utilisiez le gadget pour chatter avec votre agent d'IA Muse au lieu de devoir sortir votre téléphone, taper des messages dans une application ou un navigateur, ou utiliser des lunettes intelligentes. Cependant, le Muse Charm est fourni avec 12 mois de service 5G de Verizon sans frais supplémentaires, afin que vous puissiez l’utiliser lorsque vous n’êtes pas près de votre… Lire l’article complet sur The Verge.",
-        "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-        "source": "The Verge · IA",
-        "published_at": "2026-12-01T17:34:13+00:00",
+        "title_fr": "Granite Docling V2 : modèles vision-langage compacts pour la conversion de documents de bout en bout",
+        "title_original": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "summary_fr": "",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "source": "Hugging Face Blog",
+        "published_at": "2026-11-30T15:10:01+00:00",
         "alert": false
       }
     ]
@@ -471,7 +212,7 @@
         "symbol": "^FCHI",
         "name": "CAC 40",
         "asset_type": "indice",
-        "last": 8279.59,
+        "last": 8279.48,
         "var_1d": 0.75,
         "var_5d": 3.75,
         "var_1m": 3.23,
@@ -509,17 +250,17 @@
         "symbol": "CW8.PA",
         "name": "Amundi MSCI World (PEA)",
         "asset_type": "etf",
-        "last": 705.22,
-        "var_1d": -0.15,
-        "var_5d": 6.05,
-        "var_1m": 0.58,
-        "var_ytd": 16.23,
-        "ma50": 703.14,
+        "last": 705.41,
+        "var_1d": -0.13,
+        "var_5d": 6.08,
+        "var_1m": 0.61,
+        "var_ytd": 16.26,
+        "ma50": 703.15,
         "ma200": 670.23,
-        "rsi14": 54.3,
+        "rsi14": 54.4,
         "as_of": "2026-12-02",
         "explanations": [
-          "📅 Sur la séance : -0,15 % (en baisse, quasi stable).",
+          "📅 Sur la séance : -0,13 % (en baisse, quasi stable).",
           "📈 Tendance haussière : le prix est au-dessus de sa moyenne à 50 jours ET à 200 jours (MM50 > MM200). Les acheteurs dominent depuis des mois.",
           "🌡️ RSI 54 : élan neutre, ni euphorie ni panique."
         ]
@@ -528,36 +269,36 @@
         "symbol": "MC.PA",
         "name": "LVMH",
         "asset_type": "action",
-        "last": 398.45,
-        "var_1d": 0.11,
-        "var_5d": 3.34,
-        "var_1m": 0.64,
-        "var_ytd": -36.02,
-        "ma50": 387.79,
+        "last": 398.0,
+        "var_1d": 0.0,
+        "var_5d": 3.22,
+        "var_1m": 0.53,
+        "var_ytd": -36.09,
+        "ma50": 387.78,
         "ma200": 444.85,
-        "rsi14": 55.3,
+        "rsi14": 55.0,
         "as_of": "2026-12-02",
         "explanations": [
-          "📅 Sur la séance : +0,11 % (en hausse, quasi stable).",
+          "📅 Sur la séance : +0,00 % (stable, quasi stable).",
           "📈 Rebond fragile : le prix remonte au-dessus de sa MM50 mais reste sous sa MM200 (tendance de fond pas encore redressée).",
-          "🌡️ RSI 55 : zone normale, pas d'excès particulier."
+          "🌡️ RSI 55 : élan neutre, ni euphorie ni panique."
         ]
       },
       {
         "symbol": "TTE.PA",
         "name": "TotalEnergies",
         "asset_type": "action",
-        "last": 81.94,
-        "var_1d": 1.83,
-        "var_5d": 6.03,
-        "var_1m": -0.93,
-        "var_ytd": 51.19,
-        "ma50": 79.76,
+        "last": 81.79,
+        "var_1d": 1.64,
+        "var_5d": 5.84,
+        "var_1m": -1.11,
+        "var_ytd": 50.92,
+        "ma50": 79.75,
         "ma200": 74.97,
-        "rsi14": 59.3,
+        "rsi14": 58.8,
         "as_of": "2026-12-02",
         "explanations": [
-          "📅 Sur la séance : +1,83 % (en hausse, mouvement marqué).",
+          "📅 Sur la séance : +1,64 % (en hausse, mouvement marqué).",
           "📈 Tendance haussière : le prix est au-dessus de sa moyenne à 50 jours ET à 200 jours (MM50 > MM200). Les acheteurs dominent depuis des mois.",
           "🌡️ RSI 59 : zone normale, pas d'excès particulier."
         ]
@@ -566,19 +307,19 @@
         "symbol": "AIR.PA",
         "name": "Airbus",
         "asset_type": "action",
-        "last": 196.92,
-        "var_1d": 3.41,
-        "var_5d": 3.64,
-        "var_1m": 1.86,
-        "var_ytd": -1.54,
-        "ma50": 194.8,
+        "last": 197.86,
+        "var_1d": 3.91,
+        "var_5d": 4.14,
+        "var_1m": 2.35,
+        "var_ytd": -1.07,
+        "ma50": 194.82,
         "ma200": 187.88,
-        "rsi14": 50.7,
+        "rsi14": 51.6,
         "as_of": "2026-12-02",
         "explanations": [
-          "📅 Sur la séance : +3,41 % (en hausse, forte secousse).",
+          "📅 Sur la séance : +3,91 % (en hausse, forte secousse).",
           "📈 Tendance haussière : le prix est au-dessus de sa moyenne à 50 jours ET à 200 jours (MM50 > MM200). Les acheteurs dominent depuis des mois.",
-          "🌡️ RSI 51 : élan neutre, ni euphorie ni panique."
+          "🌡️ RSI 52 : élan neutre, ni euphorie ni panique."
         ]
       }
     ],
@@ -598,12 +339,12 @@
       "worker_composants_occasion": {
         "status": "ok",
         "raw_items": 1,
-        "new_items": 1
+        "new_items": 0
       },
       "worker_encheres_it": {
         "status": "ok",
         "raw_items": 10,
-        "new_items": 7
+        "new_items": 0
       },
       "worker_pc_grand_est": {
         "status": "ok",
@@ -613,9 +354,9 @@
       "worker_tech_cyber": {
         "status": "ok",
         "raw_items": 52,
-        "new_items": 45
+        "new_items": 22
       }
     },
-    "duplicates_skipped": 14
+    "duplicates_skipped": 45
   }
 }
