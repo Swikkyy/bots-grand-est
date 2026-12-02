@@ -2,10 +2,9 @@ name: Daily Pipeline
 
 on:
   schedule:
-    # 8h00 à Paris = 06:00 UTC (été) ou 07:00 UTC (hiver) : on déclenche aux deux
-    # horaires et le job "guard" ne laisse passer que celui qui tombe à 08h Paris.
-    - cron: "0 6 * * 1-5"
-    - cron: "0 7 * * 1-5"
+    - cron: "23 6 * * 1-5"
+    - cron: "23 7 * * 1-5"
+    - cron: "23 8 * * 1-5"
   workflow_dispatch:
 
 permissions:
