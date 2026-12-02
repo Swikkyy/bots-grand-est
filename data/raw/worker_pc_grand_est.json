@@ -3,8 +3,8 @@
   "worker": "worker_pc_grand_est",
   "category": "business_pc",
   "description": "Opportunités de reprise/rachat de PC dans le Grand Est",
-  "generated_at": "2026-12-01T10:37:18+01:00",
-  "duration_s": 12.2,
+  "generated_at": "2026-12-02T11:17:19+01:00",
+  "duration_s": 13.4,
   "status": "ok",
   "errors": [],
   "items": [
@@ -32,32 +32,6 @@
           "conseil"
         ],
         "tribunal": "Greffe du Tribunal de Commerce de Troyes"
-      }
-    },
-    {
-      "id": "8429cd007d20dbce",
-      "title": "213th — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602283966",
-      "source": "BODACC",
-      "summary": "Liquidation judiciaire · Longwy (54) · activité détectée: conseil",
-      "published_at": "2026-11-27",
-      "region": "Meurthe-et-Moselle (54)",
-      "tags": [
-        "bodacc",
-        "liquidation judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "213th",
-        "ville": "Longwy",
-        "departement": "54",
-        "procedure": "Liquidation judiciaire",
-        "activite": [
-          "conseil"
-        ],
-        "tribunal": "Greffe du Tribunal de Commerce de Briey"
       }
     },
     {
@@ -106,85 +80,6 @@
         "ville": "ILLKIRCH-GRAFFENSTADEN",
         "departement": "67",
         "procedure": "Redressement judiciaire",
-        "activite": [
-          "conseil"
-        ],
-        "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
-      }
-    },
-    {
-      "id": "bf2e991399339d76",
-      "title": "KBRESILIENCE — Redressement judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602284109",
-      "source": "BODACC",
-      "summary": "Redressement judiciaire · OBERNAI (67) · activité détectée: conseil, formation",
-      "published_at": "2026-11-27",
-      "region": "Bas-Rhin (67)",
-      "tags": [
-        "bodacc",
-        "redressement judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "KBRESILIENCE",
-        "ville": "OBERNAI",
-        "departement": "67",
-        "procedure": "Redressement judiciaire",
-        "activite": [
-          "conseil",
-          "formation"
-        ],
-        "tribunal": "Greffe du Tribunal Judiciaire de Saverne"
-      }
-    },
-    {
-      "id": "2a5d2cf16f8d6796",
-      "title": "C-ASAP — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602284112",
-      "source": "BODACC",
-      "summary": "Liquidation judiciaire · STRASBOURG (67) · activité détectée: conseil",
-      "published_at": "2026-11-27",
-      "region": "Bas-Rhin (67)",
-      "tags": [
-        "bodacc",
-        "liquidation judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "C-ASAP",
-        "ville": "STRASBOURG",
-        "departement": "67",
-        "procedure": "Liquidation judiciaire",
-        "activite": [
-          "conseil"
-        ],
-        "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
-      }
-    },
-    {
-      "id": "00b7819761a6d9a2",
-      "title": "M.T.C. — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602284116",
-      "source": "BODACC",
-      "summary": "Liquidation judiciaire · MITTELHAUSBERGEN (67) · activité détectée: conseil",
-      "published_at": "2026-11-27",
-      "region": "Bas-Rhin (67)",
-      "tags": [
-        "bodacc",
-        "liquidation judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "M.T.C.",
-        "ville": "MITTELHAUSBERGEN",
-        "departement": "67",
-        "procedure": "Liquidation judiciaire",
         "activite": [
           "conseil"
         ],

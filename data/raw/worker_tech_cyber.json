@@ -3,8 +3,8 @@
   "worker": "worker_tech_cyber",
   "category": "tech_cyber",
   "description": "Veille cyber, hardware/OS et IA (RSS)",
-  "generated_at": "2026-12-01T10:37:11+01:00",
-  "duration_s": 3.5,
+  "generated_at": "2026-12-02T11:17:12+01:00",
+  "duration_s": 4.6,
   "status": "ok",
   "errors": [],
   "items": [
@@ -104,12 +104,12 @@
       }
     },
     {
-      "id": "b54a7ac5548b058e",
-      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "id": "ef1451dd452cae74",
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
       "source": "BleepingComputer",
-      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
-      "published_at": "2026-12-01T07:00:00+00:00",
+      "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+      "published_at": "2026-12-02T10:16:28+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -118,17 +118,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+        "content": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
         "alert": false
       }
     },
     {
-      "id": "9af1dab34b7b9efe",
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "id": "1653c3f80e0f36a4",
+      "title": "Google upgrades Android security and scam protection features",
+      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
       "source": "BleepingComputer",
-      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-      "published_at": "2026-11-30T23:16:29+00:00",
+      "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+      "published_at": "2026-12-02T08:54:02+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -137,17 +137,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+        "content": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
         "alert": false
       }
     },
     {
-      "id": "2dcb26678f7f328f",
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "id": "35b39193e3dc6c9e",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
       "source": "BleepingComputer",
-      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-      "published_at": "2026-11-30T21:26:26+00:00",
+      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "published_at": "2026-12-01T21:59:05+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -156,17 +156,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+        "content": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
         "alert": false
       }
     },
     {
-      "id": "999cde8931123242",
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "id": "a603c4b69b241f9b",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
       "source": "BleepingComputer",
-      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-      "published_at": "2026-11-30T20:18:59+00:00",
+      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+      "published_at": "2026-12-01T20:35:25+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -175,17 +175,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+        "content": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
         "alert": false
       }
     },
     {
-      "id": "2d9a7893fb600e16",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "id": "1a5276229f80058a",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
       "source": "BleepingComputer",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "published_at": "2026-11-30T16:20:14+00:00",
+      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "published_at": "2026-12-01T19:59:41+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -194,17 +194,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+        "content": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
         "alert": false
       }
     },
     {
-      "id": "f232f345f2e33b26",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "id": "d42389b7dd0e427e",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
       "source": "BleepingComputer",
-      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
-      "published_at": "2026-11-30T15:01:11+00:00",
+      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "published_at": "2026-12-01T18:07:57+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -213,17 +213,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+        "content": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
         "alert": false
       }
     },
     {
-      "id": "8a0a467fa8f7a846",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "id": "5254fcf71553867a",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
       "source": "BleepingComputer",
-      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "published_at": "2026-11-30T13:08:08+00:00",
+      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "published_at": "2026-12-01T17:50:15+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -232,17 +232,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+        "content": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
         "alert": false
       }
     },
     {
-      "id": "3b4f9d7071f1539d",
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "id": "8b96bb6dc6553aef",
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
       "source": "BleepingComputer",
-      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "published_at": "2026-11-30T12:39:54+00:00",
+      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+      "published_at": "2026-12-01T16:10:33+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -251,17 +251,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+        "content": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
         "alert": false
       }
     },
     {
-      "id": "2aea3507c181fb60",
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "id": "22681f46e42948cf",
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
       "source": "BleepingComputer",
-      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
-      "published_at": "2026-11-30T11:24:10+00:00",
+      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
+      "published_at": "2026-12-01T15:01:11+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -270,17 +270,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+        "content": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
         "alert": false
       }
     },
     {
-      "id": "5dd0ebae396a83c3",
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "id": "5b0a8462d3450b0d",
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
       "source": "BleepingComputer",
-      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "published_at": "2026-11-30T10:10:14+00:00",
+      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+      "published_at": "2026-12-01T14:18:36+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -289,17 +289,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+        "content": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
         "alert": false
       }
     },
     {
-      "id": "0d126f220352e4b4",
-      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "id": "9bc0688df64a0bc7",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
       "source": "The Hacker News",
-      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
-      "published_at": "2026-12-01T07:38:25+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+      "published_at": "2026-12-02T09:26:17+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -308,17 +308,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
+        "content": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
         "alert": false
       }
     },
     {
-      "id": "6f6a9b1bec4c0d8d",
-      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "id": "46b7b897dd282c52",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
       "source": "The Hacker News",
-      "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
-      "published_at": "2026-12-01T06:26:48+00:00",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+      "published_at": "2026-12-02T06:22:12+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -327,17 +327,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+        "content": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
         "alert": false
       }
     },
     {
-      "id": "c70cd6e7c3a6b696",
-      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "id": "36c2066eae7b8cff",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
       "source": "The Hacker News",
-      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
-      "published_at": "2026-12-01T06:20:22+00:00",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+      "published_at": "2026-12-01T16:50:26+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -346,17 +346,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+        "content": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
         "alert": false
       }
     },
     {
-      "id": "ce6c63dbc4fb99ec",
-      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "id": "7343e67e25338b41",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
       "source": "The Hacker News",
-      "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
-      "published_at": "2026-12-01T05:27:31+00:00",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
+      "published_at": "2026-12-01T16:31:45+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -365,17 +365,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
+        "content": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
         "alert": false
       }
     },
     {
-      "id": "224429cbb8286a14",
-      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "id": "3c4279d263c6f9d9",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
       "source": "The Hacker News",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
-      "published_at": "2026-12-01T05:10:24+00:00",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
+      "published_at": "2026-12-01T15:40:23+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -384,17 +384,17 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+        "content": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
         "alert": false
       }
     },
     {
-      "id": "835c0555449fd21e",
-      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "id": "3c4f943793a10d26",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
       "source": "The Hacker News",
-      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
-      "published_at": "2026-12-01T02:29:47+00:00",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+      "published_at": "2026-12-01T12:36:27+00:00",
       "region": "",
       "tags": [
         "cyber"
@@ -403,7 +403,45 @@
       "dedupe": true,
       "data": {
         "topic": "cyber",
-        "content": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+        "content": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+        "alert": false
+      }
+    },
+    {
+      "id": "1840e0fb8514d8ee",
+      "title": "NVIDIA : Jensen Huang admet « de graves erreurs », mais il a du mal à convaincre",
+      "url": "https://next.ink/271488/nvidia-jensen-huang-admet-de-graves-erreurs-mais-il-a-du-mal-a-convaincre/",
+      "source": "Next",
+      "summary": "Faute avouée à moitié pardonnée ? Jensen Huang était auditionné ce mardi 1 er décembre par les commissions des affaires étrangères et de la Chine de la Chambre des représentants. L’événement se déroulait à huis clos, mais le grand public aura l’occasion d’entendre les explications de l’ancien puis nouveau CEO de NVIDIA ce jeudi, à l’occasion d’une seconde audition devant la commission des finances",
+      "published_at": "2026-12-02T06:45:45+00:00",
+      "region": "",
+      "tags": [
+        "hardware"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "topic": "hardware",
+        "content": "Faute avouée à moitié pardonnée ? Jensen Huang était auditionné ce mardi 1 er décembre par les commissions des affaires étrangères et de la Chine de la Chambre des représentants. L’événement se déroulait à huis clos, mais le grand public aura l’occasion d’entendre les explications de l’ancien puis nouveau CEO de NVIDIA ce jeudi, à l’occasion d’une seconde audition devant la commission des finances du Sénat. L’enjeu est de taille. Le grand patron doit répondre à des questions embarrassantes sur sa liaison avec Alice Huang, ancienne dirigeante de Megaspeed, un fournisseur cloud basé à Singapour par lequel auraient transité des GPU NVIDIA pour la Chine, malgré les restrictions d’exportations américaines. Un risque potentiel pour la sécurité nationale des États-Unis, dans la mesure où Alice Huang est aussi soupçonnée d’avoir des accointances avec le régime de Pékin. Jensen Huang reconnaît ses torts NVIDIA a fait fuiter à la presse US le discours d’ouverture de Jensen Huang pour l’audition de mardi. Après avoir lourdement martelé l’amour de son pays (« Je suis fier d’être américain et j’ai vécu un rêve que je n’aurais pu vivre nulle part ailleurs dans le monde ») et le fait que son entreprise était fièrement américaine, il a aussi rappelé les annonces de lundi visant à serrer les boulons sur le contrôle des exportations et pour « protéger la sécurité nationale des États-Unis ». Après son retour aux commandes de NVIDIA, Jensen Huang sur le gril au Congrès Au-delà des poncifs, Jensen Huang a surtout voulu donner sa version des faits. Pour lui, NVIDIA a respecté toutes les lois en matière de contrôle des exportations et de sécurité nationale (mais alors, pourquoi ces promesses de renforcer la conformité à la législation ?). L’entreprise n’a pas vendu de puces soumises à restriction à des clients soupçonnés de les détourner vers la Chine. Megaspeed n’a, à sa connaissance, pas détourné de GPU. Concernant le volet plus sulfureux du dossier : « Je ne pense pas avoir jamais communiqué à Alice Huang d’informations sensibles ou confidentielles sur NVIDIA ou sur quelque autre sujet. » Le dirigeant n’a jamais pensé qu’Alice Huang travaillait pour les services de renseignement chinois ou qu’elle était une espionne. « Le gouvernement américain ne m’a jamais donné à son sujet ce qu’on appelle un briefing de contre-ingérence », assure-t-il. Il bat aussi sa coulpe : « J’ai commis de graves erreurs dans ma vie privée. J’ai été infidèle à ma femme. Mes actes l’ont blessée, ainsi que nos enfants et nos familles […] Mes liaisons ont semé le trouble dans l’entreprise que mes collègues et moi avons travaillé si dur à bâtir. Je n’ai pas été à la hauteur des exigences qui s’imposent à chacun chez NVIDIA. J’assume l’entière responsabilité de ces erreurs et je les regrette profondément. » Une audition sans transparence en parallèle de nouvelles révélations À la fin de l’audition qui s’est déroulée sans caméras, des membres des deux comités ont parlé à la presse. Les regrets de ",
+        "alert": false
+      }
+    },
+    {
+      "id": "677d64119f730353",
+      "title": "☕️ « Slopaganda », mot de l’année pour Oxford University Press",
+      "url": "https://next.ink/brief-article/slopaganda-mot-de-lannee-pour-oxford-university-press/",
+      "source": "Next",
+      "summary": "La maison d’édition universitaire britannique Oxford University Press vient de désigner le terme « slopaganda », mot de l’année 2026. Ce mot-valise est formé par la fusion des termes « slop » et « propaganda ». Vous avez vu le premier apparaitre de plus en plus dans les articles de Next la plupart du temps accompagné d’ « intelligence artificielle » ou de « AI » pour qualifier tous les contenus de",
+      "published_at": "2026-12-01T15:28:00+00:00",
+      "region": "",
+      "tags": [
+        "hardware"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "topic": "hardware",
+        "content": "La maison d’édition universitaire britannique Oxford University Press vient de désigner le terme « slopaganda », mot de l’année 2026. Ce mot-valise est formé par la fusion des termes « slop » et « propaganda ». Vous avez vu le premier apparaitre de plus en plus dans les articles de Next la plupart du temps accompagné d’ « intelligence artificielle » ou de « AI » pour qualifier tous les contenus de mauvaise qualité générés à l’emporte-pièce avec n’importe quel modèle d’IA et qui polluent notre monde numérique. Illustration : Flock Le deuxième terme, propagande, est évidemment plus connu. Cette fusion, donnant « slopaganda », est définie par l’Oxford University Press comme désignant la « propagande de mauvaise qualité produite à l’aide d’une intelligence artificielle générative et largement diffusée sur Internet, notamment via les réseaux sociaux ». Même si Next évoque régulièrement ce genre de propagande, nous n’avons utilisé ce mot qu’une seule fois , en mars dernier. L’Arcom répond à Trump sur le DSA et les soi-disant atteintes à la liberté d’expression S’il est peu présent dans nos colonnes, le terme a connu un succès important cette année dans le vocabulaire anglophone, sa fréquence augmentant de 1 300 % par rapport à l’année dernière, avec un pic d’utilisation au printemps : Si on peut facilement imaginer que ce terme est un néologisme, il a en fait été utilisé pour la première fois dès les années 1920, selon Oxford University Press. Mais, à l’époque, « slop » désignait plutôt une bouillie peu appétissante, au sens propre comme au sens figuré, et « slopaganda », quelque chose de mal fait ou manquant de réflexion et d’analyse. L’éditeur universitaire attribue le changement de sens aux trois chercheurs Michal Klincewicz, Mark Alfano et Amir Ebrahimi Fard qui l’ont utilisé dans un article scientifique mis en ligne sur arXiv en mars 2025 et publié [ PDF ] ensuite dans la revue philosophique suédoise Filosofika Notiser. En novembre, le dictionnaire de Cambridge avait choisi le terme « human » (humain). Il expliquait que « De plus en plus courante dans des expressions telles que « human-written » [écrit par un humain], « human-generated » et « human-made » [fait par un humain] , cette expression désigne désormais également quelque chose qui est créé par des personnes ou qui leur est propre, par opposition à l’IA ».",
         "alert": false
       }
     },
@@ -484,40 +522,21 @@
       }
     },
     {
-      "id": "8c55c84fb1da679b",
-      "title": "☕️ Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows",
-      "url": "https://next.ink/brief-article/microsoft-se-prepare-a-supprimer-le-client-telnet-dans-une-prochaine-version-de-windows/",
-      "source": "Next",
-      "summary": "Microsoft vient d’ajouter le client Telnet à la liste des fonctions obsolètes de Windows. L’éditeur se prépare donc à évincer le vénérable telnet.exe de son système d’exploitation. Il ne fournit toutefois aucune date, se contentant d’indiquer que Telnet sera « supprimé de Windows dans une version ultérieure », probablement courant 2027. Telnet a été désactivé par défaut dans Windows depuis Vista, ",
-      "published_at": "2026-11-30T09:03:07+00:00",
+      "id": "210cc22fbacee424",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "source": "Ars Technica",
+      "summary": "Nvidia CEO Jensen Huang told US lawmakers today that he doesn't believe he gave any secret information to Alice Huang and that he did not believe she was a spy when he had a relationship with her. \"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" the Nvidia CEO said in his opening statement , which was provided to news organ",
+      "published_at": "2026-12-01T18:40:54+00:00",
       "region": "",
       "tags": [
         "hardware"
       ],
-      "lang": "fr",
+      "lang": "en",
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Microsoft vient d’ajouter le client Telnet à la liste des fonctions obsolètes de Windows. L’éditeur se prépare donc à évincer le vénérable telnet.exe de son système d’exploitation. Il ne fournit toutefois aucune date, se contentant d’indiquer que Telnet sera « supprimé de Windows dans une version ultérieure », probablement courant 2027. Telnet a été désactivé par défaut dans Windows depuis Vista, mais le composant dédié reste accessible, même dans Windows 11, au travers des fonctionnalités optionnelles du système. Telnet reste activable sous Windows 11 – capture d’écran Next Créé en 1969 et formalisé grâce au travail de codification de John Postel dans les années 70, Telnet est pour mémoire un protocole de communication client serveur, utile pour paramétrer ou tester certains matériels ne disposant pas d’une interface de gestion web. Son usage est déconseillé depuis longtemps, dans la mesure où il n’apporte ni authentification du serveur, ni création d’un canal chiffré et authentifié, contrairement à SSH, apparu dans les années 90. Il reste cependant employé dans certains réseaux, comme l’a mis en lumière la découverte, début 2026, d’une faille de sécurité exposant les services Telnet accessibles sur Internet . Telnet permet aussi (et surtout !) de regarder Star Wars en ASCII – capture d’écran Next Outre Telnet, Microsoft a également programmé la fin prochaine du support de Media Transfer Protocol (MTP) via Bluetooth, le protocole restant disponible via USB.",
-        "alert": false
-      }
-    },
-    {
-      "id": "c87bb93c65fec8ed",
-      "title": "La RAM hors de prix pourrait durer jusqu’en 2028",
-      "url": "https://next.ink/270739/la-ram-hors-de-prix-pourrait-durer-jusquen-2028/",
-      "source": "Next",
-      "summary": "J'ai le portefeuille qui RAMe C’est la question à 1 000 milliards de dollars : quand va-t-on pouvoir acheter des appareils électroniques à des prix décents ? La crise de la mémoire fait flamber les prix des smartphones, ordinateurs, consoles, de tout ce qui a besoin d’un peu de RAM et de stockage flash pour fonctionner. Il se pourrait qu’une éclaircie apparaisse dans la tempête, mais pas avant 202",
-      "published_at": "2026-11-30T08:04:16+00:00",
-      "region": "",
-      "tags": [
-        "hardware"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "topic": "hardware",
-        "content": "J'ai le portefeuille qui RAMe C’est la question à 1 000 milliards de dollars : quand va-t-on pouvoir acheter des appareils électroniques à des prix décents ? La crise de la mémoire fait flamber les prix des smartphones, ordinateurs, consoles, de tout ce qui a besoin d’un peu de RAM et de stockage flash pour fonctionner. Il se pourrait qu’une éclaircie apparaisse dans la tempête, mais pas avant 2028. Il faudra faire le dos rond au moins jusqu’en 2028, prévoit S&P Global. Le cabinet projette en effet que les expansions des capacités de production de DRAM chez les fabricants ne feront sentir leurs effets que dans deux ans. D’ici la fin de cette année, ces capacités devrait représenter l’équivalent de 184 000 plaquettes de silicium de 300 mm supplémentaires chaque mois. Elles atteindront 434 000 fin 2027, puis quasiment doubler en 2028 (819 000), selon l’analyse partagée par GamesIndustry.biz . Image : S&P Global Ces disques servent à fabriquer les puces mémoire. À partir de 2028, l’offre pourrait alors rattraper la demande et les prix commenceraient à baisser… mais il faudra que la demande reste stable et que les nouveaux sites de production démarrent comme prévu. Globalement, S&P Global prévoit une capacité mondiale de production de DRAM en hausse de 82 % d’ici la fin 2030, pour atteindre 3,64 millions de plaquettes de silicium par mois. Samsung, SK hynix et Micron représenteront alors environ 80 % de la hausse. 2028 est une estimation optimiste si l’on en croit SK hynix, qui prévoit une pénurie jusqu’en 2030. Mémoire : pénurie jusqu’à fin 2030, des puces SK hynix en partie « Made in USA » Les datacenters auront la priorité Gardons la tête froide. « Si la demande des centres de données augmente, elle pourrait rapidement absorber une partie de l’offre supplémentaire », prévient l’analyste Neil Barbour. « Les fabricants de mémoire augmentent leurs capacités de production sans viser spécifiquement le marché grand public. La construction de centres de données leur permet d’enregistrer des revenus et des marges records. Ces capacités supplémentaires sont donc avant tout destinées à répondre à cette demande. » Les serveurs IA des centres de données utilisent de la HBM, une mémoire à haut débit utilisée par les GPU, et de la DDR5 comme mémoire vive pour leurs processeurs. La production de mémoires DDR4 et DDR5 pour les PC et autres appareils grand public peut donc rester sous pression de la demande énorme des datacenters. « Si la construction de centres de données plafonne pour des raisons réglementaires ou simplement parce que la demande est moins forte que prévu, une plus grande partie de ces capacités pourrait être consacrée à la DRAM classique », ajoute Neil Barbour. D’après ces données du cabinet, « on ne pourra guère commencer à en parler avant 2028. » La DDR4 commence à lâcher du lest Depuis le « jeudi noir » du 5 novembre , les actions des grands acteurs de l’IA ont essuyé une déculottée plus ou moins sévère : quasiment - 20 % pour NVIDIA entre le",
+        "content": "Nvidia CEO Jensen Huang told US lawmakers today that he doesn't believe he gave any secret information to Alice Huang and that he did not believe she was a spy when he had a relationship with her. \"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" the Nvidia CEO said in his opening statement , which was provided to news organizations. \"During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the US government.\" Jensen Huang is speaking today to leaders of the House Foreign Affairs Committee and the Select Committee on China. Instead of giving public testimony, Huang is speaking to lawmakers in a closed-door transcribed interview, a press release said. The interview with Huang involves only the Republican chair and top Democrat of each committee, rather than all the committees' members. Read full article Comments",
         "alert": false
       }
     },
@@ -541,12 +560,12 @@
       }
     },
     {
-      "id": "b5270187d2cb40e4",
-      "title": "AWS défie Microsoft 365 et Google Workspace avec sa bureautique pilotée par des agents IA - Solutions-Numeriques",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3FUTkpCMzVSdkdrVEIxeTFXV3AxblBqZXkyZDNseWduQ2prejVoMG9TbElJMk5WdVU5aDNjcWcwcmZzWUZwRkZGZWdmZmJYYUR5MFpFMGNiLW1NelFSLVl2Slp0UzVqNnBRNFI5OW5OTmFkZWlCTlRZRml2bktWM1lwazRiN0tJa1dGTDVOZktUWklMSWJFRDlycTdBWHhuYTcyaEtHQVo5ZmNyQk9oYjFMaw?oc=5",
+      "id": "2b198f86e8031f19",
+      "title": "Windows 11 : Microsoft abandonne définitivement ses casques VR, mais une solution gratuite existe - GinjFo",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdTBjQng0bFNFc25uMlRmeV9nZkFjNGZGR1R3ZnRZc1FFVU1RNW54djlENnZjWHNtY0FUNFhhYXJHWmY2d3ljbXhSc3RHLVdSaEUzcUVrblJtUFdQbmlWY3IzRmx0RHUxbExlbTYtWlQ0ZHlvUGZMX0d6UjlsRm52ZGs3d2xEb3ZNd2pMaHF6M2ItaF9PUTZ6M1NzQ2R1QWpZVmVKOUQyVWpaTWZ5MUE2OUVNRUN3cE5CdVZ1MWxBWE56LWtHbFpyQVRnSzA1STNRR2dBMldSQ3NTeTV5TmM4a1ZYcjlBajRaam9kbm1oN24yQQ?oc=5",
       "source": "Google News · fin de support Windows",
-      "summary": "AWS défie Microsoft 365 et Google Workspace avec sa bureautique pilotée par des agents IA Solutions-Numeriques",
-      "published_at": "2026-12-01T09:17:52+00:00",
+      "summary": "Windows 11 : Microsoft abandonne définitivement ses casques VR, mais une solution gratuite existe GinjFo",
+      "published_at": "2026-12-02T07:18:36+00:00",
       "region": "",
       "tags": [
         "hardware"
@@ -555,16 +574,16 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "AWS défie Microsoft 365 et Google Workspace avec sa bureautique pilotée par des agents IA Solutions-Numeriques",
+        "content": "Windows 11 : Microsoft abandonne définitivement ses casques VR, mais une solution gratuite existe GinjFo",
         "alert": false
       }
     },
     {
       "id": "71725c2856012e3b",
-      "title": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows - Next.ink",
+      "title": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows - next.ink",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZEVDNS1abHNPbFQzX1h4Tm1FRTZIZmQ4UlcxVzQtTFFxNHBDVjRXRmZ0NjU2TDREZnFNYklvX190ajAtbnQ3LWxQWEdMRXF6cEQ2dlhKX0FENUF6MVpmX19xY2Z1UXNtSEJ2RmF3V2MxRU9YRnl3RERpSFV6UGdhRTBOZk1JWnhnMHRJVGlGQXBuclJ3a3c1Q0laRmV1N2FDY0VwWENCZ2xybXR0UWY2R0dzVGQyTG1nLXZj?oc=5",
       "source": "Google News · fin de support Windows",
-      "summary": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows Next.ink",
+      "summary": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows next.ink",
       "published_at": "2026-11-30T09:03:07+00:00",
       "region": "",
       "tags": [
@@ -574,26 +593,7 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows Next.ink",
-        "alert": false
-      }
-    },
-    {
-      "id": "68c8b0f3b63f4e3b",
-      "title": "Rétablissement de la possibilité d'exécuter des applications Android sur Windows 11 26H2 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR1VKQkQyODJqdUVNODJvbnBWV1JScjJuSkRncG5jVjMwWm92THVreTJtQnRoOWNLLUZWZ1IxZFNOZWpCMjh1YnAwLWhLNU1ENGVhZTR0anpLWG5QY3hhVDZ0TmxoUFltMDVDX1pxZkoweWxXdGs1Sk81YXFUbjZabVhkN3piMXRUVXNySTFXbHM?oc=5",
-      "source": "Google News · fin de support Windows",
-      "summary": "Rétablissement de la possibilité d'exécuter des applications Android sur Windows 11 26H2 Vietnam.vn",
-      "published_at": "2026-12-01T04:10:46+00:00",
-      "region": "",
-      "tags": [
-        "hardware"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "topic": "hardware",
-        "content": "Rétablissement de la possibilité d'exécuter des applications Android sur Windows 11 26H2 Vietnam.vn",
+        "content": "Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows next.ink",
         "alert": false
       }
     },
@@ -617,11 +617,49 @@
       }
     },
     {
+      "id": "16078d743d39bb80",
+      "title": "Le calendrier de l’Avent de Microsoft s’ouvre sur les funérailles de Windows Mixed Reality - Mezha.net",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNkl1QTlYQy02Y0h2Z0NCUThzMm5QUHNlaUtCeVVWZE1YN1l2MkRNa0V0RU5sczd5LTgxZTR1LUNpNk1qd0oxVEgtX1ZuaVp3TnRuX284QVJVZFUxcTlaMERJTUVTZ0dnS3E3RGt0X2dqaTFybzhDR1czTUZCQ3RKNkJoNDlNcTFkQWNWemNB?oc=5",
+      "source": "Google News · fin de support Windows",
+      "summary": "Le calendrier de l’Avent de Microsoft s’ouvre sur les funérailles de Windows Mixed Reality Mezha.net",
+      "published_at": "2026-12-01T11:53:58+00:00",
+      "region": "",
+      "tags": [
+        "hardware"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "topic": "hardware",
+        "content": "Le calendrier de l’Avent de Microsoft s’ouvre sur les funérailles de Windows Mixed Reality Mezha.net",
+        "alert": false
+      }
+    },
+    {
+      "id": "f1c9c60411ef814c",
+      "title": "RAM pour PC portables : une baisse des prix début 2028 ? - LaptopSpirit",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWlprSWkzVGh4RW5pZTV4cWhYTDJ6aHZLSWF2eWcyejdzZ2NlNWlYU2RZZWJpM0NhZEgwZHVLcEtpQTlxbkpWSnBsVWVWMENjZEdVMHE3V09JSHlIUnpHaFZsbGRSeWtkVWI2UmRQZVRFbG9NZUJ2UVZFdVE1OFotRERLckZPY2tySTNxdkZOSDEzRlA1RzJv?oc=5",
+      "source": "Google News · prix SSD RAM",
+      "summary": "RAM pour PC portables : une baisse des prix début 2028 ? LaptopSpirit",
+      "published_at": "2026-12-01T11:58:34+00:00",
+      "region": "",
+      "tags": [
+        "hardware"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "topic": "hardware",
+        "content": "RAM pour PC portables : une baisse des prix début 2028 ? LaptopSpirit",
+        "alert": false
+      }
+    },
+    {
       "id": "e96ae9d1a2bb0f36",
-      "title": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public - Next.ink",
+      "title": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public - next.ink",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFBoWWtnbmxpSHUwUlVOcmVQZC1GVmR6VWdNTUJmYlIxUnJfLURfSnlCMWpzak03WlFaTGR2RUhwbGdDUVhOc2RKb1BiNU96dXJJZkcyMkk3UjFlMVROY2EyV19uU3JhRzA1RkQ2QWd3OGVocmh3WnJFd194X0IwU29XOEljaWtMQ25nRl9HX0lZX0V0WGlqdmdsWWYyRnBzWk1WQw?oc=5",
       "source": "Google News · prix SSD RAM",
-      "summary": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public Next.ink",
+      "summary": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public next.ink",
       "published_at": "2026-11-30T15:31:00+00:00",
       "region": "",
       "tags": [
@@ -631,7 +669,26 @@
       "dedupe": true,
       "data": {
         "topic": "hardware",
-        "content": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public Next.ink",
+        "content": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public next.ink",
+        "alert": false
+      }
+    },
+    {
+      "id": "8449aac62a05f79d",
+      "title": "En janvier 2027, les tarifs des services cloud vont s'envoler - ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlJrSUN4N3hSbTRBYmZfS1JKVEVVdXVvTlRacjNHdHlPWGxuY1c2UU9qdW5WQjR5YWkxOXdsYlUtRVlwaVJ3VnpCOHRrdWhvMGVnbmJDZG4wZ19UcnBLUGlWZkFIdWFfbHhkeHgwclU1WDFacnVfclVuTVJhaEVwb3ZxSTA2VmpESlFRT1NiRGhpQzJsNkkwZlpZanVqX25UZDdqYg?oc=5",
+      "source": "Google News · prix SSD RAM",
+      "summary": "En janvier 2027, les tarifs des services cloud vont s'envoler ZDNET",
+      "published_at": "2026-12-01T14:51:33+00:00",
+      "region": "",
+      "tags": [
+        "hardware"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "topic": "hardware",
+        "content": "En janvier 2027, les tarifs des services cloud vont s'envoler ZDNET",
         "alert": false
       }
     },
@@ -655,44 +712,6 @@
       }
     },
     {
-      "id": "f3efeb94e610dcba",
-      "title": "GPU à +16,80 % sur un mois, GTA 6 enflamme le hardware et RDNA 5 avance : la semaine GinjFo - GinjFo",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON0x1VGtwTERrTHNwYkF3LXFCTUtCVG9TZlVSSjRZYm51NDg2c3NFZndRbmJXSXotTEVoc0pTWVVvUzUwd1JLNU5XNkZBRFl5cWRpSTluMndXWk9JNUU5NHBOWU1tdWRpc2cwRnJXWWNPWk5BdFdFNXdQZDZITmJuNWlyWk42S0N2b09ISThXU1BnU2w2UVFpWE5OZGhrZENmTFlUWm9FVjRtVS04MGYyYWk5VUJGTTlpQlhlYUhhUmdmUXR4Rnc?oc=5",
-      "source": "Google News · prix SSD RAM",
-      "summary": "GPU à +16,80 % sur un mois, GTA 6 enflamme le hardware et RDNA 5 avance : la semaine GinjFo GinjFo",
-      "published_at": "2026-11-28T13:21:46+00:00",
-      "region": "",
-      "tags": [
-        "hardware"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "topic": "hardware",
-        "content": "GPU à +16,80 % sur un mois, GTA 6 enflamme le hardware et RDNA 5 avance : la semaine GinjFo GinjFo",
-        "alert": false
-      }
-    },
-    {
-      "id": "64ff708d63892198",
-      "title": "Les prix de la mémoire vive DDR4 chutent de manière inattendue après une année de hausse vertigineuse. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUh3cUUtbjJfTEJLNGIxX0hsSS1sYUc2RUNXeFBWY1FfYlBsTnZqa3FhLU8yRmRiMlFaVEtqQV9sMjZfclg2UVl5ZXdpenlrX211eU5WTDNTS1p6Y2hvRXRVbmJtNlZjdVdYcUZwNDFBNHB5NjlwSE1oMFI4cFNUSA?oc=5",
-      "source": "Google News · prix SSD RAM",
-      "summary": "Les prix de la mémoire vive DDR4 chutent de manière inattendue après une année de hausse vertigineuse. Vietnam.vn",
-      "published_at": "2026-11-28T09:40:56+00:00",
-      "region": "",
-      "tags": [
-        "hardware"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "topic": "hardware",
-        "content": "Les prix de la mémoire vive DDR4 chutent de manière inattendue après une année de hausse vertigineuse. Vietnam.vn",
-        "alert": false
-      }
-    },
-    {
       "id": "58e0e69f3759e0e7",
       "title": "Cyber Monday 2026 : le Lenovo IdeaPad Slim 5 OLED avec Wi-Fi 7 profite de 360 € de réduction chez Boulanger - Planet Sans Fil",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSTJhY3RmbGI0azdER3QyYzYteDNVeFBkeG40TnVTeHRwelBvZzRjMkhacnpOdnVKRVpaYVRhWE5jRHRhVnVPX2xCQ2VYSGVTcXVwU3Z1VXBOU2tKVkNMRElYZjlEd0lINWYzZTIwb2tWMV9uWmZKbk1JbnlHVjRIS2wzSWtBNlNzMlc5VHNrclg3ZmxnbGVpSk5Hemt6WUZJbFo5dUhEbU1RNXlR?oc=5",
@@ -712,12 +731,12 @@
       }
     },
     {
-      "id": "cbb0295c11ac845d",
-      "title": "Après l’attaque quantique de Claude, des cryptographes appellent à ne pas retarder la transition vers le chiffrement du futur",
-      "url": "https://www.numerama.com/tech/2388389-apres-lattaque-quantique-de-claude-des-cryptographes-appellent-a-ne-pas-retarder-la-transition-vers-le-chiffrement-du-futur.html",
+      "id": "fd654ce9a8be5382",
+      "title": "L’IA de Tesla et SpaceX a passé trois heures à jouer à Diablo 4 avec des humains, et c’est moins anecdotique qu’il n’y paraît",
+      "url": "https://www.numerama.com/pop-culture/2389631-lia-de-tesla-et-spacex-a-passe-trois-heures-a-jouer-a-diablo-4-avec-des-humains-et-cest-moins-anecdotique-quil-ny-parait.html",
       "source": "Numerama",
-      "summary": "Anthropic a publié le 30 novembre 2026 une attaque quantique, trouvée par Claude, contre les maths des nouveaux standards de chiffrement. Le même jour, un groupe de cryptographes indépendants, qui avait les résultats depuis deux semaines, a publié son évaluation. Son message : aucune menace aujourd'hui, mais surtout pas question de ralentir la migration.",
-      "published_at": "2026-12-01T09:16:42+00:00",
+      "summary": "Le 1er décembre 2026, Tesla et SpaceX ont diffusé en direct une IA baptisée Groktimus en train de jouer à Diablo 4, au clavier et à la souris. Derrière la démonstration un peu folklorique, il y a l'un des problèmes les plus durs pour les agents IA : réagir en temps réel à ce qui se passe à l'écran.",
+      "published_at": "2026-12-02T10:01:14+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -726,17 +745,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Anthropic a publié le 30 novembre 2026 une attaque quantique, trouvée par Claude, contre les maths des nouveaux standards de chiffrement. Le même jour, un groupe de cryptographes indépendants, qui avait les résultats depuis deux semaines, a publié son évaluation. Son message : aucune menace aujourd'hui, mais surtout pas question de ralentir la migration.",
+        "content": "Le 1er décembre 2026, Tesla et SpaceX ont diffusé en direct une IA baptisée Groktimus en train de jouer à Diablo 4, au clavier et à la souris. Derrière la démonstration un peu folklorique, il y a l'un des problèmes les plus durs pour les agents IA : réagir en temps réel à ce qui se passe à l'écran.",
         "alert": false
       }
     },
     {
-      "id": "44e3d2373defc7de",
-      "title": "Après les rumeurs de craquage de RSA, l’IA Claude a découvert une attaque sur les standards post-quantiques",
-      "url": "https://www.numerama.com/tech/2388373-apres-les-rumeurs-de-craquage-de-rsa-lia-claude-a-decouvert-une-attaque-sur-les-standards-post-quantiques.html",
+      "id": "72e79a9693bb3dfc",
+      "title": "CellGemma : l’IA de DeepMind qui a rendu des cellules cancéreuses résistantes vulnérables à l’immunothérapie",
+      "url": "https://www.numerama.com/tech/2389591-cellgemma-lia-de-deepmind-qui-a-rendu-des-cellules-cancereuses-resistantes-vulnerables-a-limmunotherapie.html",
       "source": "Numerama",
-      "summary": "Anthropic a publié quatre articles théoriques sur la cryptographie par réseaux euclidiens, dont un algorithme quantique trouvé par une version interne de Claude. Contrairement à la rumeur d'un craquage de RSA-2048, l'attaque ne vise pas RSA et ne fonctionne pas avec les tailles de clés utilisées aujourd'hui.",
-      "published_at": "2026-12-01T08:46:55+00:00",
+      "summary": "Google DeepMind a publié ce mardi 1er décembre CellGemma, un modèle d'IA ouvert qui prédit comment une cellule humaine réagit à un médicament ou à une modification génétique. En laboratoire, ses prédictions ont déjà rendu des cellules cancéreuses résistantes vulnérables à une immunothérapie.",
+      "published_at": "2026-12-02T08:58:24+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -745,17 +764,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Anthropic a publié quatre articles théoriques sur la cryptographie par réseaux euclidiens, dont un algorithme quantique trouvé par une version interne de Claude. Contrairement à la rumeur d'un craquage de RSA-2048, l'attaque ne vise pas RSA et ne fonctionne pas avec les tailles de clés utilisées aujourd'hui.",
+        "content": "Google DeepMind a publié ce mardi 1er décembre CellGemma, un modèle d'IA ouvert qui prédit comment une cellule humaine réagit à un médicament ou à une modification génétique. En laboratoire, ses prédictions ont déjà rendu des cellules cancéreuses résistantes vulnérables à une immunothérapie.",
         "alert": false
       }
     },
     {
-      "id": "6d410cd0d57abd9f",
-      "title": "Essai BMW i3 : la nouvelle Série 3 électrique vaut-elle ses 10 000 € de plus qu’une Tesla Model 3 ?",
-      "url": "https://www.numerama.com/vroom/2385537-essai-bmw-i3-la-nouvelle-serie-3-electrique-vaut-elle-ses-10-000-e-de-plus-quune-tesla-model-3.html",
+      "id": "9c2d582b7b48737b",
+      "title": "Un million de satellites pour l’IA de Musk : l’ESO a calculé le désastre pour l’astronomie",
+      "url": "https://www.numerama.com/sciences/2389229-un-million-de-satellites-pour-lia-de-musk-leso-a-calcule-le-desastre-pour-lastronomie.html",
       "source": "Numerama",
-      "summary": "La BMW i3 est la première Série 3 100 % électrique. Elle annonce jusqu'à 912 km d'autonomie WLTP et démarre à 59 900 €. Sur le papier, elle se classerait bien à la tête des meilleures berlines. J'ai roulé 425 km avec la version 50 xDrive et je peux assurer qu'on se rapproche de la perfection.",
-      "published_at": "2026-11-30T17:00:00+00:00",
+      "summary": "L'Observatoire européen austral (ESO) a dénoncé le 26 novembre 2026 l'autorisation donnée par le régulateur américain à SpaceX de lancer jusqu'à un million de satellites de calcul. Selon ses simulations, des centaines de ces engins seraient visibles pendant une grande partie de chaque nuit.",
+      "published_at": "2026-12-02T06:31:00+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -764,17 +783,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "La BMW i3 est la première Série 3 100 % électrique. Elle annonce jusqu'à 912 km d'autonomie WLTP et démarre à 59 900 €. Sur le papier, elle se classerait bien à la tête des meilleures berlines. J'ai roulé 425 km avec la version 50 xDrive et je peux assurer qu'on se rapproche de la perfection.",
+        "content": "L'Observatoire européen austral (ESO) a dénoncé le 26 novembre 2026 l'autorisation donnée par le régulateur américain à SpaceX de lancer jusqu'à un million de satellites de calcul. Selon ses simulations, des centaines de ces engins seraient visibles pendant une grande partie de chaque nuit.",
         "alert": false
       }
     },
     {
-      "id": "ce83629dc803762f",
-      "title": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
-      "url": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
+      "id": "3263219c7c75ff19",
+      "title": "Volkswagen ID. Cross à l’essai : j’ai été surprise par son confort pour ce gabarit",
+      "url": "https://www.numerama.com/vroom/2388287-au-volant-du-volkswagen-id-cross-jai-ete-surprise-par-son-confort-pour-ce-gabarit.html",
       "source": "Numerama",
-      "summary": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
-      "published_at": "2026-11-30T16:35:28+00:00",
+      "summary": "Après l’ID. Polo, Volkswagen nous a fait essayer son SUV urbain électrique, l’ID. Cross. Spacieux pour ce gabarit et bluffant de confort sur la route, notre modèle d’essai doit toutefois beaucoup à une option indisponible au lancement. On vous dit tout.",
+      "published_at": "2026-12-02T06:07:00+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -783,55 +802,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
+        "content": "Après l’ID. Polo, Volkswagen nous a fait essayer son SUV urbain électrique, l’ID. Cross. Spacieux pour ce gabarit et bluffant de confort sur la route, notre modèle d’essai doit toutefois beaucoup à une option indisponible au lancement. On vous dit tout.",
         "alert": false
       }
     },
     {
-      "id": "d460a9683bbcfe19",
-      "title": "Si vous visiez un TV OLED de 2026 pour les fêtes, le LG G6 55″ vient de baisser son prix pour le Cyber Monday",
-      "url": "https://www.numerama.com/tech/2388157-si-vous-visiez-un-tv-oled-de-2026-pour-les-fetes-le-lg-g6-55-vient-de-baisser-son-prix-pour-le-cyber-monday.html",
-      "source": "Numerama",
-      "summary": "[Deal du jour] À moins d'un mois de Noël, Darty baisse le prix du TV LG OLED55G6, le modèle 55 pouces de la gamme OLED evo 2026, qui passe à 1 299 € au lieu de 1 788 € pour le Cyber Monday.",
-      "published_at": "2026-11-30T16:16:01+00:00",
-      "region": "",
-      "tags": [
-        "ia"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "topic": "ia",
-        "content": "[Deal du jour] À moins d'un mois de Noël, Darty baisse le prix du TV LG OLED55G6, le modèle 55 pouces de la gamme OLED evo 2026, qui passe à 1 299 € au lieu de 1 788 € pour le Cyber Monday.",
-        "alert": false
-      }
-    },
-    {
-      "id": "7be6fb46f017695e",
-      "title": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ? 21 cryptographes créent un collectif pour gérer la crise si elle arrive",
-      "url": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html",
-      "source": "Numerama",
-      "summary": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'évaluer les percées dans le cassage du chiffrement, dévoilé le 29 novembre. Il apparaît quatre jours après qu'un informaticien réputé s'est dit « quasi certain » que des laboratoires d'IA cachent des résultats en cryptographie.",
-      "published_at": "2026-11-30T16:08:40+00:00",
-      "region": "",
-      "tags": [
-        "ia"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "topic": "ia",
-        "content": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'évaluer les percées dans le cassage du chiffrement, dévoilé le 29 novembre. Il apparaît quatre jours après qu'un informaticien réputé s'est dit « quasi certain » que des laboratoires d'IA cachent des résultats en cryptographie.",
-        "alert": false
-      }
-    },
-    {
-      "id": "7d06298aa04fc258",
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "id": "cf965c4a3c9bcdab",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
       "source": "The Verge · IA",
-      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website . The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" ",
-      "published_at": "2026-11-30T23:06:28+00:00",
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch . It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI training across Google's services, including Search, Maps, Shopping, Flights, New",
+      "published_at": "2026-12-01T22:15:33+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -840,17 +821,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website . The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that hadn't yet been published (and has since appeared on the website). Despite how little information it delivered, the post's initial impact was explos … Read the full story at The Verge.",
+        "content": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch . It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI training across Google's services, including Search, Maps, Shopping, Flights, News, Hotels, and Translate. Here's how Google explained the change: We're introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "2c68484666b4e083",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "id": "be15d9ba040e7809",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
       "source": "The Verge · IA",
-      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR . In a blog post , the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid. \"We have no evidence of i",
-      "published_at": "2026-11-30T20:32:52+00:00",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms , financial infrastructure, and cryptocurrency. With the release of new research, however, Anthro",
+      "published_at": "2026-12-01T21:07:43+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -859,17 +840,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR . In a blog post , the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid. \"We have no evidence of improper access to our repository of test scores and content,\" the College Board says, adding that the attacker may have submitted password reset requests \"in some cases.\" The College Board tells NPR that the incident \"has the markings of being facil … Read the full story at The Verge.",
+        "content": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms , financial infrastructure, and cryptocurrency. With the release of new research, however, Anthropic says the standard underpinning the internet as we know it is safe for now. Instead, internal AI models have flagged a gap in the armor of post-quantum computing, a system scientists had thought was ultra-durable. That's not exactly a good result … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "501ef811f3ac2fc6",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "id": "028665203f3fe982",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
       "source": "The Verge · IA",
-      "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining s",
-      "published_at": "2026-11-30T19:14:07+00:00",
+      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider . In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search as something that now can help you with your more personal q",
+      "published_at": "2026-12-01T20:45:10+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -878,17 +859,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair staffing policies to prevent employees from jumping ship. In July Apple alleged that former engineers who joined OpenAI stole Apple's trade secrets to advance plans for OpenAI's first AI hardware device. The two companies have traded blows over the accusations ever … Read the full story at The Verge.",
+        "content": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider . In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search as something that now can help you with your more personal questions about life.\" As reported by Business Insider , the document says Google aims to make Search better at \"learning, advice, and action\" by combining its search engine with the capabilities of a chatbot and AI agent. The company also plans to ta … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "1b84f5668c0cc19e",
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "id": "ce4e4f784eca5657",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
       "source": "The Verge · IA",
-      "summary": "Following companies like Meta , Anthropic , and OpenAI , today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that includ",
-      "published_at": "2026-11-30T15:15:41+00:00",
+      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg . The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the gadget to chat with your Muse AI agent instead of having to pull out your",
+      "published_at": "2026-12-01T17:34:13+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -897,17 +878,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Following companies like Meta , Anthropic , and OpenAI , today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that include the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Condé Nast, The Globe and Mail, the LA Times, The Washington Post, and the Telegraph. The partnerships also include local publications such as The Arizona Rep … Read the full story at The Verge.",
+        "content": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg . The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the gadget to chat with your Muse AI agent instead of having to pull out your phone, type chats into an app or browser, or use smart glasses. The Muse Charm is compatible with iPhone and Android. However, the Muse Charm comes with 12 months of Verizon 5G service at no extra charge so that you can use it while away from your … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "efd14d4c969d600e",
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "id": "02b55af279b7c5dc",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
       "source": "The Verge · IA",
-      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace . In a lengthy post on Monday , Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. Amodei says the speed limit would help prevent something called recursi",
-      "published_at": "2026-11-30T15:10:04+00:00",
+      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed executive. His statement says that he \"never received\" a \"defensive in",
+      "published_at": "2026-12-01T15:21:28+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -916,17 +897,17 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace . In a lengthy post on Monday , Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. Amodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models \"all without any human intervention and understanding.\" Though Amodei says AI isn't capable of this yet, he proposes forcing AI companies to wait 60 to 90 days … Read the full story at The Verge.",
+        "content": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed executive. His statement says that he \"never received\" a \"defensive intelligence briefing\" about Alice Huang from the US government. Last month, Huang stepped down as CEO of Nvidia after reports suggested he had an extramarital affair with Alice Huang - an alleged Chinese spy - and two Nvidia employees, including hea … Read the full story at The Verge.",
         "alert": false
       }
     },
     {
-      "id": "b1dd120b3be872b9",
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "id": "e2ea87cb4bd00fc2",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
       "source": "The Verge · IA",
-      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will rep",
-      "published_at": "2026-11-30T15:03:11+00:00",
+      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, radiation-tolerant satellite data centers where \"liquid-cooling loops and deployable radiators release ",
+      "published_at": "2026-12-01T14:55:32+00:00",
       "region": "",
       "tags": [
         "ia"
@@ -935,7 +916,45 @@
       "dedupe": true,
       "data": {
         "topic": "ia",
-        "content": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still has questions to answer about everything that's happened so far with his own behavior and the distribution of Nvidia's AI hardware. In the press relea … Read the full story at The Verge.",
+        "content": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, radiation-tolerant satellite data centers where \"liquid-cooling loops and deployable radiators release heat into the vacuum of space.\" The Kyber Galaxy AI system will be part of SpaceX's Starmind initiative - a plan to launch a constellation of up to 1 million AI data center satellites. After receiving approval from the Federal Communications Commis … Read the full story at The Verge.",
+        "alert": false
+      }
+    },
+    {
+      "id": "5990e61e52293b5d",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "published_at": "2026-12-01T15:56:55+00:00",
+      "region": "",
+      "tags": [
+        "ia"
+      ],
+      "lang": "en",
+      "dedupe": true,
+      "data": {
+        "topic": "ia",
+        "content": "",
+        "alert": false
+      }
+    },
+    {
+      "id": "2888346cff138ca3",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "published_at": "2026-12-01T15:50:26+00:00",
+      "region": "",
+      "tags": [
+        "ia"
+      ],
+      "lang": "en",
+      "dedupe": true,
+      "data": {
+        "topic": "ia",
+        "content": "",
         "alert": false
       }
     },
@@ -959,50 +978,12 @@
       }
     },
     {
-      "id": "c4b5218d06ffba0f",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "published_at": "2026-11-30T16:17:39+00:00",
-      "region": "",
-      "tags": [
-        "ia"
-      ],
-      "lang": "en",
-      "dedupe": true,
-      "data": {
-        "topic": "ia",
-        "content": "",
-        "alert": false
-      }
-    },
-    {
       "id": "74eec5437135ebf7",
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "source": "Hugging Face Blog",
       "summary": "",
       "published_at": "2026-11-30T15:10:01+00:00",
-      "region": "",
-      "tags": [
-        "ia"
-      ],
-      "lang": "en",
-      "dedupe": true,
-      "data": {
-        "topic": "ia",
-        "content": "",
-        "alert": false
-      }
-    },
-    {
-      "id": "bb9a73104bd677c3",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "published_at": "2026-11-30T13:56:10+00:00",
       "region": "",
       "tags": [
         "ia"

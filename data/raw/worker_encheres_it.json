@@ -3,11 +3,33 @@
   "worker": "worker_encheres_it",
   "category": "encheres",
   "description": "Enchères publiques de matériel informatique (Grand Est)",
-  "generated_at": "2026-12-01T10:37:07+01:00",
-  "duration_s": 1.8,
+  "generated_at": "2026-12-02T11:17:07+01:00",
+  "duration_s": 2.1,
   "status": "ok",
   "errors": [],
   "items": [
+    {
+      "id": "a45e7a7b663857ae",
+      "title": "Scanner 3Shape avec son système informatique Vente en l'... - 90237096-41 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFU2VmpyTExqSFJqcGJ5Q1hrRVVGamVxWDdzTWZVVW9RYXdPUHhiNE9CMHdqTnRETzVZU1JyMWxiMGtwY19waWM3Y3hpaE05Y0p6QnBWYTEtN3M5Y1F6R01ad1ZNaHNhZFQwcUoxMXdZT3NpaEwzNW8zbWhaNjk0aDdnelByNjJ3UTdnOU1USFlDNDl2elp2U3ppdlRVaFFGYjFfUWg1aXBqYjJBd09TVg?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "Scanner 3Shape avec son système informatique Vente en l'... - 90237096-41 Interencheres",
+      "published_at": "2026-12-01T05:58:00+00:00",
+      "region": "",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": null,
+        "organisme": "Interencheres",
+        "region_confirmee": false
+      }
+    },
     {
       "id": "be4b5dd825c7857e",
       "title": "STOCK PARAPHARMACIE - ELECTROPORTATIFS, vente aux enchères, le 1 décembre 2026 à Reims - Interencheres",
@@ -31,56 +53,12 @@
       }
     },
     {
-      "id": "c68830b52e9d41ad",
-      "title": "François FLECKINGER (Eguisheim, 1907 – Colmar, 1993) « V... - 90141669-162 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNclFDWUtwd1pPblZwZWJadXJYcV9PQUFkMnJfZG9uVkQyY1hKSUdPZFdNYlA0SDZyODdJdVZzX2p1aTRPTGY1ZGg2XzhxbUdfS2Rfc2pHS0JNWjQ3UEU4TXFNeS1VZ0JTTkszQzBSWGNVVEpMVFlRbnJXNnYyUDR2ZjNzOVhhamxiR0cwQThkLXJ5MUc4SDJRSGFzQmVhNEtjS1RLOG1hX3hYVFZ0eER1X0VIa3RpLVM1RE8yREk1YmRpMkVvM3dxaEp2Zkh4T0dsUTI4M0I0TkhJNEhOMm9ycl9JcmxnVlB3aTNWWmsyZ1g2OGptdnl4NjNSUkZsbnBOb1lncm9CU3dnWHNmNDA3a1JVWQ?oc=5",
+      "id": "75d41aa126ac0ab3",
+      "title": "Atelier JANIN à Nancy, Lorraine (attribué à). Paire de vi... - 89922913-235 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTJYLU45WlVQUk9rXzNkVG91b1FMblI2RmhXVTJBSENNSkpXV2tuVTFZdVUtQTNTbm0tbHZyM0FraVhlakVpT0VZbFJScE13SlBrVnFudG9hMFRYcGNBUTZ4ZFkxVHVaM0VhLXBJc3Vsb1EyNlJpd2FSWlVBamdTOFd2WUk3dDVuRDVvM3Q0QnhpMTlmQndTNEFwX3hJcFRReXpWcnZweS1OOG5IX1E?oc=5",
       "source": "Interencheres (RSS)",
-      "summary": "François FLECKINGER (Eguisheim, 1907 – Colmar, 1993) « V... - 90141669-162 Interencheres",
-      "published_at": "2026-11-26T22:57:29+00:00",
-      "region": "Haut-Rhin (68)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "68",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
-      "id": "13c5e1872bbdb328",
-      "title": "COFFINET L'abbé - Les peintres-verriers de Troyes pendant... - 89939235-42 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUnRtSEJuS2RTYVNmcUxZSW9INzRXR3RSYVM2eDVJN1dhY1AxUkphc01GN0ttVkFuMk1XRlRtSjJOUjI3bWZYTzIxS1FVTHFHZVA4cG96OG9tU2ZTakdrS0c2MjVCQ3QzMmNaSzZCNjkxTlRrTW5oUWVBWnM5ZS1QVk5lSGV4U3FPM3c2cXNvNld6cFdEUGZIS1R2ZEdtYTZWQVpacnVXLTQ3NzdXcEZSMUZKTVVKYmM1NXVQQm5Mbw?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "COFFINET L'abbé - Les peintres-verriers de Troyes pendant... - 89939235-42 Interencheres",
-      "published_at": "2026-11-19T17:12:45+00:00",
-      "region": "Aube (10)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "10",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
-      "id": "54d26a229170c12e",
-      "title": "DAUM NANCY et ÉTABLISSEMENTS GALLÉ Réunion de 2 petites ... - 89710216-377 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPR2lQblNBSGNWTTJDRFd1dEpvNXFRZERJRGR3WXRSemt5V2hlOFlkeDJaYWdSN2NvdGtWWENlbGR6Q3F5cHpORGMwWXhUTk9pbmRVRjkwLTRTc1d2YktWY3E1UVoyVzRpVGg2dlFHb2U4cDdsNmxkeEtOOFd2NkpMZU05bXNJNzlPNEt2Y1dpM21XM1NWYWpNcUVVZVZiTnlwNERVUkdRT3Q1dUFoRUZsbVdaVVBjQ0czQ2pGWVF3OGpwQ184SGJGa0ROTjdIOU1xWVQtVkl5Q3ltWEVDTlRGeVVtMkRHb1J4VXBsX3FuUFBlUF82Z1drNlZGWFhBU2x1MjJBeDJndktEN3NrYXNWRHRNdXUyT09IRjdvdy1CTDg0WlpDNXVoWkVsWlJUV1RQNVZVbXBPSXU5d0tRMXVqYzlBSk1WS0xoaTVVTktFNHNYT2hLblFxYWxjMA?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "DAUM NANCY et ÉTABLISSEMENTS GALLÉ Réunion de 2 petites ... - 89710216-377 Interencheres",
-      "published_at": "2026-11-20T07:24:00+00:00",
+      "summary": "Atelier JANIN à Nancy, Lorraine (attribué à). Paire de vi... - 89922913-235 Interencheres",
+      "published_at": "2026-12-01T13:20:41+00:00",
       "region": "Meurthe-et-Moselle (54)",
       "tags": [
         "enchères",
@@ -97,34 +75,12 @@
       }
     },
     {
-      "id": "dc16df7780b8e22c",
-      "title": "VAUDEY Jean-Baptiste, architecte à Troyes, ép. XVIII's : ... - 89939463-11 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUxTS2t0bklaeWhULVJVWHhFNjAyTGpfWmRJMk1DaDF0VlRJODJZZEVpQjdKamFWcWJtUXR3NnlRMHVIcUlpRVNEazJmTWQyQVVYbXZldGR0SUUwNElxa005cmxvYUpYY1N0cTg1ZFdtaWtyZVc3Vmg2R3Z0MFVKR2lnMXliVTdtcEZ1dUo2YllzNUJOdzBaWXNXWi0wbXRtbFQyZkNfZHQyTXEwMHZtNl9mZzBfSEE0TEFHVnlySQ?oc=5",
+      "id": "04dc03a2943d084d",
+      "title": "DAUM, Nancy - Lorraine. Grand vase ovoïde à col ourlé Art... - 89922898-221 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRXNmUktUTTJqX0lzRjRaZ1Etd2hYWEhaUExGbmVFZWJFSUltaDJlWURwWHVqTWRkRXcwZ2xOQ1FIV0psT182UjFmR1l5aFBuT2VZNHZaMlJtTE9YUDM4UDVXNW45UVN5TUhQaUp0RFZhbzBvZGNkWHU4OW5MVjFqZmlBeU50OUl3Nks4MGdFZUl4U2I0M0pGcmNseDMxMjVKMnBuUUQ4blo5TThtUWc?oc=5",
       "source": "Interencheres (RSS)",
-      "summary": "VAUDEY Jean-Baptiste, architecte à Troyes, ép. XVIII's : ... - 89939463-11 Interencheres",
-      "published_at": "2026-11-18T01:50:23+00:00",
-      "region": "Aube (10)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "10",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
-      "id": "1aaffab98ae25be9",
-      "title": "Amalric WALTER (1870-1959), Nancy. Beau support de pendul... - 89922897-220 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnNsc2VXbWQ4andSdmltbUlYcUNzVXRUbV9oTW9Ga3loWlVoaW5UaDExMVZWVVhLZGlyRUxqRk9ZNC1XR0pCOG1tSldzWGQwMHFORWlrRjJOYWtWdEY3QlFmbFI3OXpPU0Q0eEY5UEsxWEFVaE1xWllxdjBmWHhnSm5wdDY3M3BIdURtUDFYV2hFNVBmdmo0c3NPQklMZWRKZGxkbm1rYkhxbkEzR3c?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "Amalric WALTER (1870-1959), Nancy. Beau support de pendul... - 89922897-220 Interencheres",
-      "published_at": "2026-11-30T21:21:29+00:00",
+      "summary": "DAUM, Nancy - Lorraine. Grand vase ovoïde à col ourlé Art... - 89922898-221 Interencheres",
+      "published_at": "2026-12-01T13:20:42+00:00",
       "region": "Meurthe-et-Moselle (54)",
       "tags": [
         "enchères",
@@ -141,13 +97,13 @@
       }
     },
     {
-      "id": "b1bf77ff37177b70",
-      "title": "LOT DE 6 UNITÉS CENTRALES HP Z420 - SANS DISQUE DUR - BON ÉTAT d'occasion aux enchères - Agorastore",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcjhNU0FFUmRvX1VtbXJodWdDY2xVZUR5c284Y1B4SF8zSzc0d1RVeFJwbC1VTlFIRFJhb0pFUVY0QmF2bkpDY3EySUJuamt5VmxjbXpiV2VvYTA0Y01iZ1NKRGs1dUkxMWJvZlVtNDZBSU5UaWxPS2pNOF8yaEFBSFp1Wkgzc2YyNDlTTmJKck52WTFfZWl3UHN2bVlfODBEaUNRVXo3X29UNFRmRmhVWkZOa2ZYS2dyZHc?oc=5",
-      "source": "Agorastore (RSS)",
-      "summary": "LOT DE 6 UNITÉS CENTRALES HP Z420 - SANS DISQUE DUR - BON ÉTAT d'occasion aux enchères Agorastore",
-      "published_at": "2026-11-30T08:09:41+00:00",
-      "region": "",
+      "id": "b8fb64a159f7a621",
+      "title": "Ateliers Emile GALLE, Nancy - Lorraine (d'après). Clef de... - 89922876-199 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaTZ6clpwUmlvYWNDTnJoTUlmVkthTjBOZjdrSHFwZTFCVklySVdpdjlmRFloc3h5ZW5rdDNVQVl2em9CNGZ4VmlrSlhMVFJ6Q3J3LWNNa1pvTTEzWjlfLVlDY1FkUEk1TFhZVW00NlBtQ0huUFlBTTAycTRZUUdrNjVMXzFlb1NnQmY4TmVjN21jdVVvQlpkUzZEbnBicUJMRnRjRlBHeUx0Zm1IeFE?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "Ateliers Emile GALLE, Nancy - Lorraine (d'après). Clef de... - 89922876-199 Interencheres",
+      "published_at": "2026-12-01T13:20:41+00:00",
+      "region": "Meurthe-et-Moselle (54)",
       "tags": [
         "enchères",
         "rss"
@@ -156,10 +112,54 @@
       "dedupe": true,
       "data": {
         "kind": "enchere",
-        "plateforme": "Agorastore",
-        "departement": null,
-        "organisme": "Agorastore",
-        "region_confirmee": false
+        "plateforme": "Interencheres",
+        "departement": "54",
+        "organisme": "Interencheres",
+        "region_confirmee": true
+      }
+    },
+    {
+      "id": "87db8245b3d4b5cc",
+      "title": "DAUM, Nancy - Lorraine. Très belle paire de tulipes Art N... - 89922878-201 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQjdSbkthMGFoanVwT01Gb2lvRkxJWEhIb0FndGRpNmFXbnNIOVNWb0hVMXpmS2tGemYwdUdGRWVVdEwyNk9acTkwdy1UWFlPWDQyUGQzUWwxNV9Ya05NOHYwdENYODFlQW5hU2c3WEt4a3FwSm93cllmbUhpNVFFaXQyaTlrczJFbC1UeDg3QmJNS2RyMjlGaUxBUjVidkxVU2ZfMVZoQjNSd1o1WFE?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "DAUM, Nancy - Lorraine. Très belle paire de tulipes Art N... - 89922878-201 Interencheres",
+      "published_at": "2026-12-01T13:20:41+00:00",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": "54",
+        "organisme": "Interencheres",
+        "region_confirmee": true
+      }
+    },
+    {
+      "id": "507a4349d2106f74",
+      "title": "DAUM NANCY vase quadrangulaire en pâte de verre givré, dé... - 90221816-59 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObThIcnJKQzFndUVsM3ZqakxBZElSZ043UjJPbXAwNlJXNHdGV0ZqX09EVVFWdS0wU3JRYkx2Z0tKajNxbzlyRVd4UUd4aWRFeGxKNjhNUTdlR0l6Y0dLNVlmYzU5VmhpMk1EdF9HX0lnX2x1MU9qX1FYalp2NVFqWmR3MFQwQ1ZvZldPdmlLRU50M2RQNGM3R2ZJNXIwM3J3dnc?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "DAUM NANCY vase quadrangulaire en pâte de verre givré, dé... - 90221816-59 Interencheres",
+      "published_at": "2026-11-30T18:11:58+00:00",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": "54",
+        "organisme": "Interencheres",
+        "region_confirmee": true
       }
     },
     {
@@ -181,50 +181,6 @@
         "plateforme": "Ventes Domaniales",
         "departement": null,
         "organisme": "Ventes Domaniales",
-        "region_confirmee": false
-      }
-    },
-    {
-      "id": "75b129a16caee819",
-      "title": "Air Antilles : après la liquidation, l'heure est venue de vendre les avions et les équipements - Outre-mer La 1ère",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcUgzd2VZQUJzeVRNSERpQW9ucVlCMG9vM0t3aTc5SVZIVmNtSzJnUXNZeUJSNmxtTkl0ZFl5a0sxSmtKd2ZpQk5WMEVGMllGOXJsLTl3bU9VM05MTk1XUzhLMDZWTG5TbGhlMzNCdEFHX3BzYTBIb2J5bElnc2pnWE9peUx3Rkg1MUY4VUlKZEVoQUdfVVIxZkhWbkVjVzVLRXhCOG9iSTZaUllpclFLbkxNbzA2S1UwNEMzaXc4amRaSWJiTVh4N2NlTHBZdXFvN1NKaU5UT2JzS3No?oc=5",
-      "source": "Presse (RSS)",
-      "summary": "Air Antilles : après la liquidation, l'heure est venue de vendre les avions et les équipements Outre-mer La 1ère",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "region": "",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Presse",
-        "departement": null,
-        "organisme": "Presse",
-        "region_confirmee": false
-      }
-    },
-    {
-      "id": "518d3ebefe9172cb",
-      "title": "Electroménager, Airfryer et iPhone 18 Pro Max à prix cassés : le stock de l’ancien magasin Darty liquidé aux enchères ce samedi - Midi Libre",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNV0RXLWpXUXA3dnlhVmcxWGxaYVRFby0wVFc2eU93UHc4WktiNlhNTzBfMHVwcGUxYjJHRzNlMmZPWUdtNHNPRzBSdjN6TDB6TnhfTVNkYU5pbGwwdmlITngzMzZ3c0NTTWtQYmhWRUl6ZnlROTdwRnZHWTMwdlA3MGtVOC1kM2ZDY2hXX2xCN3cwWHBXaEExRjZHdEFBMW40dG9zVklEd2pLY2xuQVh1MDhCRkcwNXNaVDFucDVVMXFkQm1vQngzdnNxS24xMzJvSmNGV2ZmUnB0ZXhSdi0wQkVoVG1KdEtPVkg1aWFwN1ZmQzFFZjlMQlJ3T1lXaUZBVXc?oc=5",
-      "source": "Presse (RSS)",
-      "summary": "Electroménager, Airfryer et iPhone 18 Pro Max à prix cassés : le stock de l’ancien magasin Darty liquidé aux enchères ce samedi Midi Libre",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "region": "",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Presse",
-        "departement": null,
-        "organisme": "Presse",
         "region_confirmee": false
       }
     },
@@ -251,12 +207,12 @@
       }
     },
     {
-      "id": "91c724d9d2a51811",
-      "title": "iPhone 18 Pro Max, Magimix, ordinateurs, aspirateurs... Une vente aux enchères très particulière organisée à Millau - Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMVB3UWZGRFVuSDQxM0VKUmF1V3ZFVVNUQk1HZVYtM2JSTHhTSXJGekYzLXV6T09ucXhoZEZuaWs0dWpiNVhKaHdyby12WmNoeWRZY0xpUTk0TGxzZE1OWGR6eGQ0eTAxbWJQNDFiN3pJNl81R3pUVVZZeHlwbXdNcmRzNWpiS3lNanM4d0ktT2ZSaU9YMXZlOGctekhuQzBBTG1xcTFhTmJJQnVORmd6OWxkRDZ0MjM4UXk5NlZId2wtLXBPbll5OUhvYk5xZV9oaU5Cd09yM2NrZ2xnR1ROaUNmU0F0WjBTX1E4cExwdnlTaWFF?oc=5",
+      "id": "24ee7734ce1d22c7",
+      "title": "Millau : le stock du Darty liquidé aux enchères au centre commercial La Capelle - Millavois.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUlJRjFneUdJb0lmWF8zYy0yaGdIaGloQURYMjREcnptcERibExyV1VDOUVfWFIxQktaR3FWWEtmNFBnOF81X3kxYW93eE1Rem1qVWlnUTVlTS1PeEVYVk1qdGtKQnJaWkF4RWxkNVF0RmVYc0FpdGZ2OE5UenNiRTFjZ1RUUHk5WUozNTdwbjZLWS1JaXhqWmNvVGc3VGJTOExNX3V3WnVfSWlncnJjMHctb213Y0dT?oc=5",
       "source": "Presse (RSS)",
-      "summary": "iPhone 18 Pro Max, Magimix, ordinateurs, aspirateurs... Une vente aux enchères très particulière organisée à Millau Actu.fr",
-      "published_at": "2026-11-18T08:00:00+00:00",
+      "summary": "Millau : le stock du Darty liquidé aux enchères au centre commercial La Capelle Millavois.com",
+      "published_at": "2026-11-19T08:00:00+00:00",
       "region": "",
       "tags": [
         "enchères",

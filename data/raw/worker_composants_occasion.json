@@ -3,42 +3,47 @@
   "worker": "worker_composants_occasion",
   "category": "composants_occasion",
   "description": "Composants informatiques d'occasion / reconditionnés : offres, lots, baisses de prix",
-  "generated_at": "2026-12-01T10:37:08+01:00",
-  "duration_s": 2.5,
+  "generated_at": "2026-12-02T11:17:09+01:00",
+  "duration_s": 3.5,
   "status": "ok",
   "errors": [],
   "items": [
     {
-      "id": "ef5ac705dbec109d",
-      "title": "La demande en mémoire pour l'IA a fait grimper les prix des RTX 3080 d'occasion en Europe jusqu'à 470 €. - GameGPU",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdm1OTkxFN3JHUW1CbU9TRDUzMy0yN0JXQXRIU0NhQk44WmJsZzBOSmxhNjBvRXhqWXY3OFZLRTF6eTJGLVRoR3RyLWtNUDh6blhZUUhjNWVvcHRoT0VPemdpZ3hxa2wxZTN5RS14Mk9lSEl2LUtSLUdRWjB0Q0tzRkNGbEl6Ym1mYWs4TmRkOXYzbG5wenZZTWRnQkNYVTJPcnk3c2g5MXFUNk05MHZiU2NmbkRkZ2QwSm41NlRhejZtOThV?oc=5",
-      "source": "GameGPU",
-      "summary": "GPU · occasion · 470 €",
-      "published_at": "2026-11-28T14:53:08+00:00",
+      "id": "e4590ac8834b0509",
+      "title": "Un joueur achète un Gigabyte Aero X16 avec une RTX 5070 et 32 Go de RAM pour 535 € au lieu de 1 600 € grâce à une offre surprenante - La Crème Du Gaming",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdVFzU1VoeWFvMzhPUzRmM2RuZlJZVk1FOGtBY1NaUkppc1BLRTZvSk94LTBMbjkxaGYzNjZnSnFLQjRsR0JEa09OMXVnMXl5U2VtT2ZNN3RxakdzdmZfWmI2a0otOU1ZeVJRVDN2dUZrUmNsODZTOWVtZTF6LXFsd3ZrbmJ5U1hMMmltM2JwT2QxMnd0TWJYdENVVDB2bWJDVm81M2pZNWlZTnNkUEl6MmZPS1U3MHJEWktpNWtwMWJrT3BCODB3ZlRiM0p1bGpRVFJUNC1fMnJhVWUwLWk4X1NXOU11TFJSZ0QyVDJZenVESk40N1hiekNzMmZhWVdUMkxDVVFOalJfQUpmbGdtUWVB?oc=5",
+      "source": "La Crème Du Gaming",
+      "summary": "RAM · neuf · 535 € (-67 %) · 16.719 €/Go",
+      "published_at": "2026-12-01T14:00:48+00:00",
       "region": "",
       "tags": [
         "composants",
-        "gpu",
-        "occasion"
+        "ram",
+        "neuf"
       ],
       "lang": "fr",
       "dedupe": true,
       "data": {
         "kind": "composant",
-        "component": "GPU",
-        "condition": "occasion",
+        "component": "RAM",
+        "condition": "neuf",
         "quantity": null,
-        "discount_pct": null,
+        "discount_pct": 66.6,
         "fleet_models": [],
         "rare": false,
-        "price_eur": 470.0,
-        "old_price_eur": null,
-        "capacity_gb": null,
-        "price_per_gb": null,
-        "specs": {},
-        "interest_score": 4,
+        "price_eur": 535.0,
+        "old_price_eur": 1600.0,
+        "capacity_gb": 32.0,
+        "price_per_gb": 16.719,
+        "specs": {
+          "ddr": null,
+          "format": null,
+          "ecc": false
+        },
+        "interest_score": 7,
         "interest_reasons": [
-          "+1 état occasion"
+          "+3 baisse de prix 67 %",
+          "+1 forte rotation en reconditionnement"
         ]
       }
     }
