@@ -3,8 +3,8 @@
   "worker": "worker_pc_grand_est",
   "category": "business_pc",
   "description": "Opportunités de reprise/rachat de PC dans le Grand Est",
-  "generated_at": "2026-12-02T11:36:29+01:00",
-  "duration_s": 13.5,
+  "generated_at": "2026-12-03T10:23:07+01:00",
+  "duration_s": 14.6,
   "status": "ok",
   "errors": [],
   "items": [
@@ -32,6 +32,217 @@
           "conseil"
         ],
         "tribunal": "Greffe du Tribunal de Commerce de Troyes"
+      }
+    },
+    {
+      "id": "03e05d2461ad953b",
+      "title": "LORRIMO — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323528",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Champigneulles (54) · activité détectée: agence, conseil, immobilier",
+      "published_at": "2026-12-03",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "LORRIMO",
+        "ville": "Champigneulles",
+        "departement": "54",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "agence",
+          "conseil",
+          "immobilier"
+        ],
+        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+      }
+    },
+    {
+      "id": "7bd75dbb300be3b9",
+      "title": "TIZZY — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323558",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Nancy (54) · activité détectée: numérique",
+      "published_at": "2026-12-03",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "TIZZY",
+        "ville": "Nancy",
+        "departement": "54",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "numérique"
+        ],
+        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+      }
+    },
+    {
+      "id": "fd9d8d02b371e0f5",
+      "title": "DEVELEC54 — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323540",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Nancy (54) · activité détectée: informatique",
+      "published_at": "2026-12-03",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "DEVELEC54",
+        "ville": "Nancy",
+        "departement": "54",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "informatique"
+        ],
+        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+      }
+    },
+    {
+      "id": "7a05b482f64e7954",
+      "title": "TINE IMMO — Redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323526",
+      "source": "BODACC",
+      "summary": "Redressement judiciaire · Nancy (54) · activité détectée: immobilier",
+      "published_at": "2026-12-03",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "redressement judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "TINE IMMO",
+        "ville": "Nancy",
+        "departement": "54",
+        "procedure": "Redressement judiciaire",
+        "activite": [
+          "immobilier"
+        ],
+        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+      }
+    },
+    {
+      "id": "191b33a481a53e5d",
+      "title": "ZENIUM — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323559",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Houdemont (54) · activité détectée: ingénierie",
+      "published_at": "2026-12-03",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "ZENIUM",
+        "ville": "Houdemont",
+        "departement": "54",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "ingénierie"
+        ],
+        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+      }
+    },
+    {
+      "id": "3c4e6f457be508a9",
+      "title": "RED-E-GROUP — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323554",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Nancy (54) · activité détectée: conseil",
+      "published_at": "2026-12-03",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "RED-E-GROUP",
+        "ville": "Nancy",
+        "departement": "54",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "conseil"
+        ],
+        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+      }
+    },
+    {
+      "id": "1937edc63da5a7ca",
+      "title": "AVISIOTIS — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323538",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Heillecourt (54) · activité détectée: informatique",
+      "published_at": "2026-12-03",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "AVISIOTIS",
+        "ville": "Heillecourt",
+        "departement": "54",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "informatique"
+        ],
+        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+      }
+    },
+    {
+      "id": "090396641443532a",
+      "title": "FUTURE IS DATA FRANCE — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323546",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Nancy (54) · activité détectée: bureau, formation",
+      "published_at": "2026-12-03",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "FUTURE IS DATA FRANCE",
+        "ville": "Nancy",
+        "departement": "54",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "bureau",
+          "formation"
+        ],
+        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
       }
     },
     {
@@ -84,6 +295,26 @@
           "conseil"
         ],
         "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
+      }
+    },
+    {
+      "id": "507ed951d47c9cca",
+      "title": "L’étrange seconde vie de Surcouf après sa faillite - Le Quotidien des Entreprises",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazR1SkdwWmMtalFDZkxRa25sTG9nbUhkVnlDX1hDdGM3MEFLZTQ0LVBYSU1WYndadjlYQ1k2a0N0XzR6WUtERVI0bVhIbzFveEt4WDRqaFRITkUta3g2SmtWNUlRTEtyQnlOX3lrNDZlNHl5NTFidnl6Ni1EcXhKeXpJQXBPUlpBajBoX3JGTzFwejVPVTlabGh0Z2FtVFRhcmFyTE1R?oc=5",
+      "source": "RSS · Le Quotidien des Entreprises",
+      "summary": "L’étrange seconde vie de Surcouf après sa faillite Le Quotidien des Entreprises",
+      "published_at": "2026-12-03T07:31:00+00:00",
+      "region": "",
+      "tags": [
+        "rss",
+        "presse"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "news",
+        "organisme": "Le Quotidien des Entreprises",
+        "departement": null
       }
     },
     {

@@ -3,8 +3,8 @@
   "worker": "worker_encheres_it",
   "category": "encheres",
   "description": "Enchères publiques de matériel informatique (Grand Est)",
-  "generated_at": "2026-12-02T11:36:17+01:00",
-  "duration_s": 1.8,
+  "generated_at": "2026-12-03T10:22:54+01:00",
+  "duration_s": 1.5,
   "status": "ok",
   "errors": [],
   "items": [
@@ -28,28 +28,6 @@
         "departement": null,
         "organisme": "Interencheres",
         "region_confirmee": false
-      }
-    },
-    {
-      "id": "be4b5dd825c7857e",
-      "title": "STOCK PARAPHARMACIE - ELECTROPORTATIFS, vente aux enchères, le 1 décembre 2026 à Reims - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0Z5VTdOaEtMemV3OEoxOF9HaDY2ek9NVjIzdFRSczhMcjFGbU1yRzE4LThCclQ2THJFa00tUmJuNGs1OW43aFc4WURXQVk2QkZpYlVhSUJFd1BfM1JnNl9xdDRFcGRtTFZCNlpEQ3owRnk3TWRETko5VFhWYkdIWWdTVklhMjk0Tl9TQm9XdjFTSmwwZndDOVdMc1dqZXRjYWtWRVl2clpvLVMzZEpqZlM3bWc?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "STOCK PARAPHARMACIE - ELECTROPORTATIFS, vente aux enchères, le 1 décembre 2026 à Reims Interencheres",
-      "published_at": "2026-11-18T17:26:50+00:00",
-      "region": "Marne (51)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "51",
-        "organisme": "Interencheres",
-        "region_confirmee": true
       }
     },
     {
@@ -97,50 +75,6 @@
       }
     },
     {
-      "id": "b8fb64a159f7a621",
-      "title": "Ateliers Emile GALLE, Nancy - Lorraine (d'après). Clef de... - 89922876-199 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaTZ6clpwUmlvYWNDTnJoTUlmVkthTjBOZjdrSHFwZTFCVklySVdpdjlmRFloc3h5ZW5rdDNVQVl2em9CNGZ4VmlrSlhMVFJ6Q3J3LWNNa1pvTTEzWjlfLVlDY1FkUEk1TFhZVW00NlBtQ0huUFlBTTAycTRZUUdrNjVMXzFlb1NnQmY4TmVjN21jdVVvQlpkUzZEbnBicUJMRnRjRlBHeUx0Zm1IeFE?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "Ateliers Emile GALLE, Nancy - Lorraine (d'après). Clef de... - 89922876-199 Interencheres",
-      "published_at": "2026-12-01T13:20:41+00:00",
-      "region": "Meurthe-et-Moselle (54)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "54",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
-      "id": "54d26a229170c12e",
-      "title": "DAUM NANCY et ÉTABLISSEMENTS GALLÉ Réunion de 2 petites ... - 89710216-377 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPR2lQblNBSGNWTTJDRFd1dEpvNXFRZERJRGR3WXRSemt5V2hlOFlkeDJaYWdSN2NvdGtWWENlbGR6Q3F5cHpORGMwWXhUTk9pbmRVRjkwLTRTc1d2YktWY3E1UVoyVzRpVGg2dlFHb2U4cDdsNmxkeEtOOFd2NkpMZU05bXNJNzlPNEt2Y1dpM21XM1NWYWpNcUVVZVZiTnlwNERVUkdRT3Q1dUFoRUZsbVdaVVBjQ0czQ2pGWVF3OGpwQ184SGJGa0ROTjdIOU1xWVQtVkl5Q3ltWEVDTlRGeVVtMkRHb1J4VXBsX3FuUFBlUF82Z1drNlZGWFhBU2x1MjJBeDJndktEN3NrYXNWRHRNdXUyT09IRjdvdy1CTDg0WlpDNXVoWkVsWlJUV1RQNVZVbXBPSXU5d0tRMXVqYzlBSk1WS0xoaTVVTktFNHNYT2hLblFxYWxjMA?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "DAUM NANCY et ÉTABLISSEMENTS GALLÉ Réunion de 2 petites ... - 89710216-377 Interencheres",
-      "published_at": "2026-11-20T07:24:00+00:00",
-      "region": "Meurthe-et-Moselle (54)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "54",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
       "id": "87db8245b3d4b5cc",
       "title": "DAUM, Nancy - Lorraine. Très belle paire de tulipes Art N... - 89922878-201 - Interencheres",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQjdSbkthMGFoanVwT01Gb2lvRkxJWEhIb0FndGRpNmFXbnNIOVNWb0hVMXpmS2tGemYwdUdGRWVVdEwyNk9acTkwdy1UWFlPWDQyUGQzUWwxNV9Ya05NOHYwdENYODFlQW5hU2c3WEt4a3FwSm93cllmbUhpNVFFaXQyaTlrczJFbC1UeDg3QmJNS2RyMjlGaUxBUjVidkxVU2ZfMVZoQjNSd1o1WFE?oc=5",
@@ -163,11 +97,99 @@
       }
     },
     {
-      "id": "5bc06e6fe0416f90",
-      "title": "Site chinois fiable et pas cher : top 23 des sites 2026 - LEPTIDIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84cFJaa2Z2YVZ1TTZNYlR0YnYxdFNyMnNsMV9OWm5FdWl6Um9DZXptNDlNMXhub2M5NGFnUEJIZUdpWlRGT3QwblpLWWZRQzNHODdLVFhSc2V5bklrdjhBZjMwY1dobG1FZXQ2clVxTQ?oc=5",
+      "id": "507a4349d2106f74",
+      "title": "DAUM NANCY vase quadrangulaire en pâte de verre givré, dé... - 90221816-59 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObThIcnJKQzFndUVsM3ZqakxBZElSZ043UjJPbXAwNlJXNHdGV0ZqX09EVVFWdS0wU3JRYkx2Z0tKajNxbzlyRVd4UUd4aWRFeGxKNjhNUTdlR0l6Y0dLNVlmYzU5VmhpMk1EdF9HX0lnX2x1MU9qX1FYalp2NVFqWmR3MFQwQ1ZvZldPdmlLRU50M2RQNGM3R2ZJNXIwM3J3dnc?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "DAUM NANCY vase quadrangulaire en pâte de verre givré, dé... - 90221816-59 Interencheres",
+      "published_at": "2026-11-30T18:11:58+00:00",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": "54",
+        "organisme": "Interencheres",
+        "region_confirmee": true
+      }
+    },
+    {
+      "id": "ff82e53faa2a97a0",
+      "title": "DAUM, Nancy - Lorraine. Belle tulipe Art Nouveau à décor ... - 89922879-202 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUjRQaTJTenRjdFZnZGNYQzNKNHB0cGJzdm1Fb0o2V21SN2dJMWM4RDVvREtzTUJHTEdPU0ZyNkV5bm9wMjZRZE5ZRDZWNjFtNjNraWNQRndiaGx3dnRkb3BUOUJSeFRqb2JUX2NILXRjZnBJZEVRR0dzTXBiNnRQbWVWcG02dWNYaVlsODVtR0pqdmFNeWQ2SEtZZERqem1jSHI2azhmamZfZVZKWUE?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "DAUM, Nancy - Lorraine. Belle tulipe Art Nouveau à décor ... - 89922879-202 Interencheres",
+      "published_at": "2026-12-01T13:20:41+00:00",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": "54",
+        "organisme": "Interencheres",
+        "region_confirmee": true
+      }
+    },
+    {
+      "id": "1aaffab98ae25be9",
+      "title": "Amalric WALTER (1870-1959), Nancy. Beau support de pendul... - 89922897-220 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnNsc2VXbWQ4andSdmltbUlYcUNzVXRUbV9oTW9Ga3loWlVoaW5UaDExMVZWVVhLZGlyRUxqRk9ZNC1XR0pCOG1tSldzWGQwMHFORWlrRjJOYWtWdEY3QlFmbFI3OXpPU0Q0eEY5UEsxWEFVaE1xWllxdjBmWHhnSm5wdDY3M3BIdURtUDFYV2hFNVBmdmo0c3NPQklMZWRKZGxkbm1rYkhxbkEzR3c?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "Amalric WALTER (1870-1959), Nancy. Beau support de pendul... - 89922897-220 Interencheres",
+      "published_at": "2026-11-30T21:21:29+00:00",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": "54",
+        "organisme": "Interencheres",
+        "region_confirmee": true
+      }
+    },
+    {
+      "id": "2098c06e037940ec",
+      "title": "Apple souhaite vendre des chatbots intégrés à l'IA, un domaine où elle ne peut pas imposer ses règles - Business Model Analyst",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0xiblJSWU5pUF9ka2xVYzktdHVHMk04dWVVZkRlT29JWTBqak1OQ2E2cGFYMVhQYk40aGkyMDJSdVo3X3lsaHN4a0JGTWliemFNNVRFdWlGQnVKcXdsOUE1VDluYlBNOUxVSE1yc3paaWJ1b09wNkRtLXJYMVdZdjhCNTF2dFFPU2FLOERiU3A?oc=5",
       "source": "Ventes Domaniales (RSS)",
-      "summary": "Site chinois fiable et pas cher : top 23 des sites 2026 LEPTIDIGITAL",
+      "summary": "Apple souhaite vendre des chatbots intégrés à l'IA, un domaine où elle ne peut pas imposer ses règles Business Model Analyst",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "region": "",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Ventes Domaniales",
+        "departement": null,
+        "organisme": "Ventes Domaniales",
+        "region_confirmee": false
+      }
+    },
+    {
+      "id": "ff566429c7102f5f",
+      "title": "Marché de l’intelligence artificielle | Rapport mondial 2034 - Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVB6Umc1VDQ1anpONk9xbjdKd0NJd2NDUWM1cm5RYTBKSVpuYlpIU3kybnBIcFZER1Zkclk5cjNiczZPcHJibXBROE1hNG1KeG1NcWxVdHFiXzlabjA4TXpsUE5QWm5rdkNzYTVvZGJQS1QzUGQ4OXZYTU56aVRxenZ3WkxZaWUxalhVMzFPbVVra3dqLUNoTWhZU2N4UQ?oc=5",
+      "source": "Ventes Domaniales (RSS)",
+      "summary": "Marché de l’intelligence artificielle | Rapport mondial 2034 Fortune Business Insights",
       "published_at": "2026-11-16T08:00:00+00:00",
       "region": "",
       "tags": [
@@ -191,28 +213,6 @@
       "source": "Presse (RSS)",
       "summary": "VIDÉO - Les souvenirs du club de basket l'ESSM Le Portel vendus aux enchères ici.fr",
       "published_at": "2026-11-25T05:30:03+00:00",
-      "region": "",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Presse",
-        "departement": null,
-        "organisme": "Presse",
-        "region_confirmee": false
-      }
-    },
-    {
-      "id": "24ee7734ce1d22c7",
-      "title": "Millau : le stock du Darty liquidé aux enchères au centre commercial La Capelle - Millavois.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUlJRjFneUdJb0lmWF8zYy0yaGdIaGloQURYMjREcnptcERibExyV1VDOUVfWFIxQktaR3FWWEtmNFBnOF81X3kxYW93eE1Rem1qVWlnUTVlTS1PeEVYVk1qdGtKQnJaWkF4RWxkNVF0RmVYc0FpdGZ2OE5UenNiRTFjZ1RUUHk5WUozNTdwbjZLWS1JaXhqWmNvVGc3VGJTOExNX3V3WnVfSWlncnJjMHctb213Y0dT?oc=5",
-      "source": "Presse (RSS)",
-      "summary": "Millau : le stock du Darty liquidé aux enchères au centre commercial La Capelle Millavois.com",
-      "published_at": "2026-11-19T08:00:00+00:00",
       "region": "",
       "tags": [
         "enchères",
