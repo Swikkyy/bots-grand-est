@@ -3,8 +3,8 @@
   "worker": "worker_pc_grand_est",
   "category": "business_pc",
   "description": "Opportunités de reprise/rachat de PC dans le Grand Est",
-  "generated_at": "2026-12-03T10:23:07+01:00",
-  "duration_s": 14.6,
+  "generated_at": "2026-12-04T08:02:19+01:00",
+  "duration_s": 70.8,
   "status": "ok",
   "errors": [],
   "items": [
@@ -272,32 +272,6 @@
       }
     },
     {
-      "id": "9d8025c1b9967211",
-      "title": "SUR LE CHEMIN — Redressement judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602293109",
-      "source": "BODACC",
-      "summary": "Redressement judiciaire · ILLKIRCH-GRAFFENSTADEN (67) · activité détectée: conseil",
-      "published_at": "2026-11-29",
-      "region": "Bas-Rhin (67)",
-      "tags": [
-        "bodacc",
-        "redressement judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "SUR LE CHEMIN",
-        "ville": "ILLKIRCH-GRAFFENSTADEN",
-        "departement": "67",
-        "procedure": "Redressement judiciaire",
-        "activite": [
-          "conseil"
-        ],
-        "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
-      }
-    },
-    {
       "id": "507ed951d47c9cca",
       "title": "L’étrange seconde vie de Surcouf après sa faillite - Le Quotidien des Entreprises",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazR1SkdwWmMtalFDZkxRa25sTG9nbUhkVnlDX1hDdGM3MEFLZTQ0LVBYSU1WYndadjlYQ1k2a0N0XzR6WUtERVI0bVhIbzFveEt4WDRqaFRITkUta3g2SmtWNUlRTEtyQnlOX3lrNDZlNHl5NTFidnl6Ni1EcXhKeXpJQXBPUlpBajBoX3JGTzFwejVPVTlabGh0Z2FtVFRhcmFyTE1R?oc=5",
@@ -318,12 +292,12 @@
       }
     },
     {
-      "id": "85b4814b1e2e8646",
-      "title": "Des orages potentiellement violents vont circuler en soirée. - Tarbes Infos",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80U01LRnNZenJtZ3Rib3pTMmp3U193aXRjWVhYNlZjaThsYWJ4dlZLdFRHWThqQmMxblZ3XzNjZlhzQU1WX1pOU3dNZUxyWHBOQWV4WVR1MzlhTlRmaURJ?oc=5",
-      "source": "RSS · Tarbes Infos",
-      "summary": "Des orages potentiellement violents vont circuler en soirée. Tarbes Infos",
-      "published_at": "2026-11-29T16:31:01+00:00",
+      "id": "d7041a9371d77ba0",
+      "title": "Liquidation de NovAsco : les salariés licenciés entrent en procédure contre l'investisseur Greybull au printemps 2027 - ici.fr",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdEtXUmkxcVdZVUFqVmxXYkZSRXhneEgyY290aVpZUjBMU2xHZzJESVh2Xzlya2JLSTZkSklLaUZxT2NNQUpaRFRPMTNzb29ucmlrYU9mdnNCalhQUmtaNE5KS29Lb0h0ZTUtblY4OHFfNmdHX3FMVWpYNmlVclc2ZlIzSklBb0xyc2ZXSnhKcDk1dHhLYkc3SkkxZTdLbzVFQzZPSEx4R0FlWS1jRDR4M21RTGpBOEhaQm5UbmFTd080QkJGYlJiejJzMmVKQmE5ZEdNNWxPRHB2TWE1XzFvdXhqbUdqNEZBVmJFOUhLeXlEdUloZ21jQ1JUdjdxcGM4N0V1NDBNV1N0UGZpcFJuNDBBY2xRTV9vX2VscEtmcVAtZmFCX1E?oc=5",
+      "source": "RSS · ici.fr",
+      "summary": "Liquidation de NovAsco : les salariés licenciés entrent en procédure contre l'investisseur Greybull au printemps 2027 ici.fr",
+      "published_at": "2026-12-04T06:32:30+00:00",
       "region": "",
       "tags": [
         "rss",
@@ -333,7 +307,7 @@
       "dedupe": true,
       "data": {
         "kind": "news",
-        "organisme": "Tarbes Infos",
+        "organisme": "ici.fr",
         "departement": null
       }
     }

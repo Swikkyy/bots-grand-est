@@ -1,260 +1,115 @@
 {
-  "generated_at": "2026-12-03T10:23:53+01:00",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T08:03:45+01:00",
+  "date": "2026-12-04",
   "business": {
     "opportunities": [
       {
-        "id": "03e05d2461ad953b",
-        "kind": "bodacc",
-        "title": "LORRIMO — Liquidation judiciaire",
-        "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323528",
-        "source": "BODACC",
-        "organisme": "LORRIMO",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-03",
-        "deadline": null,
-        "score": 8,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)",
-          "+2 liquidation judiciaire (actifs à vendre)",
-          "+1 activité tertiaire probable (parc PC)"
-        ],
-        "pitch": {
-          "subject": "Proposition de rachat de matériel informatique – LORRIMO",
-          "body": "Madame, Monsieur,\n\nJe fais suite à l'annonce BODACC concernant LORRIMO (Champigneulles, liquidation judiciaire).\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je souhaite me porter acquéreur de tout ou partie du matériel informatique figurant à l'actif (PC portables et fixes, écrans, serveurs, périphériques).\n\nJe peux : examiner rapidement l'inventaire, remettre une offre ferme, procéder à l'enlèvement à mes frais et assurer l'effacement sécurisé des données.\n\nPourriez-vous m'indiquer les modalités (offre, visite de l'inventaire, délais) et le mandataire ou commissaire-priseur en charge ?\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Mandataire / liquidateur judiciaire indiqué dans l'avis, ou greffe du tribunal de commerce",
-          "notes": "Identifiez le mandataire/liquidateur dans l'avis BODACC (ou via le greffe du tribunal de commerce). Les actifs sont souvent vendus par commissaire-priseur : demandez la date de la vente."
-        }
-      },
-      {
-        "id": "090396641443532a",
-        "kind": "bodacc",
-        "title": "FUTURE IS DATA FRANCE — Liquidation judiciaire",
-        "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323546",
-        "source": "BODACC",
-        "organisme": "FUTURE IS DATA FRANCE",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-03",
-        "deadline": null,
-        "score": 8,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)",
-          "+2 liquidation judiciaire (actifs à vendre)",
-          "+1 activité tertiaire probable (parc PC)"
-        ],
-        "pitch": {
-          "subject": "Proposition de rachat de matériel informatique – FUTURE IS DATA FRANCE",
-          "body": "Madame, Monsieur,\n\nJe fais suite à l'annonce BODACC concernant FUTURE IS DATA FRANCE (Nancy, liquidation judiciaire).\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je souhaite me porter acquéreur de tout ou partie du matériel informatique figurant à l'actif (PC portables et fixes, écrans, serveurs, périphériques).\n\nJe peux : examiner rapidement l'inventaire, remettre une offre ferme, procéder à l'enlèvement à mes frais et assurer l'effacement sécurisé des données.\n\nPourriez-vous m'indiquer les modalités (offre, visite de l'inventaire, délais) et le mandataire ou commissaire-priseur en charge ?\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Mandataire / liquidateur judiciaire indiqué dans l'avis, ou greffe du tribunal de commerce",
-          "notes": "Identifiez le mandataire/liquidateur dans l'avis BODACC (ou via le greffe du tribunal de commerce). Les actifs sont souvent vendus par commissaire-priseur : demandez la date de la vente."
-        }
-      },
-      {
-        "id": "7bd75dbb300be3b9",
-        "kind": "bodacc",
-        "title": "TIZZY — Liquidation judiciaire",
-        "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323558",
-        "source": "BODACC",
-        "organisme": "TIZZY",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-03",
-        "deadline": null,
-        "score": 7,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)",
-          "+2 liquidation judiciaire (actifs à vendre)"
-        ],
-        "pitch": {
-          "subject": "Proposition de rachat de matériel informatique – TIZZY",
-          "body": "Madame, Monsieur,\n\nJe fais suite à l'annonce BODACC concernant TIZZY (Nancy, liquidation judiciaire).\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je souhaite me porter acquéreur de tout ou partie du matériel informatique figurant à l'actif (PC portables et fixes, écrans, serveurs, périphériques).\n\nJe peux : examiner rapidement l'inventaire, remettre une offre ferme, procéder à l'enlèvement à mes frais et assurer l'effacement sécurisé des données.\n\nPourriez-vous m'indiquer les modalités (offre, visite de l'inventaire, délais) et le mandataire ou commissaire-priseur en charge ?\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Mandataire / liquidateur judiciaire indiqué dans l'avis, ou greffe du tribunal de commerce",
-          "notes": "Identifiez le mandataire/liquidateur dans l'avis BODACC (ou via le greffe du tribunal de commerce). Les actifs sont souvent vendus par commissaire-priseur : demandez la date de la vente."
-        }
-      },
-      {
-        "id": "fd9d8d02b371e0f5",
-        "kind": "bodacc",
-        "title": "DEVELEC54 — Liquidation judiciaire",
-        "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323540",
-        "source": "BODACC",
-        "organisme": "DEVELEC54",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-03",
-        "deadline": null,
-        "score": 7,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)",
-          "+2 liquidation judiciaire (actifs à vendre)"
-        ],
-        "pitch": {
-          "subject": "Proposition de rachat de matériel informatique – DEVELEC54",
-          "body": "Madame, Monsieur,\n\nJe fais suite à l'annonce BODACC concernant DEVELEC54 (Nancy, liquidation judiciaire).\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je souhaite me porter acquéreur de tout ou partie du matériel informatique figurant à l'actif (PC portables et fixes, écrans, serveurs, périphériques).\n\nJe peux : examiner rapidement l'inventaire, remettre une offre ferme, procéder à l'enlèvement à mes frais et assurer l'effacement sécurisé des données.\n\nPourriez-vous m'indiquer les modalités (offre, visite de l'inventaire, délais) et le mandataire ou commissaire-priseur en charge ?\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Mandataire / liquidateur judiciaire indiqué dans l'avis, ou greffe du tribunal de commerce",
-          "notes": "Identifiez le mandataire/liquidateur dans l'avis BODACC (ou via le greffe du tribunal de commerce). Les actifs sont souvent vendus par commissaire-priseur : demandez la date de la vente."
-        }
-      },
-      {
-        "id": "191b33a481a53e5d",
-        "kind": "bodacc",
-        "title": "ZENIUM — Liquidation judiciaire",
-        "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323559",
-        "source": "BODACC",
-        "organisme": "ZENIUM",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-03",
-        "deadline": null,
-        "score": 7,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)",
-          "+2 liquidation judiciaire (actifs à vendre)"
-        ],
-        "pitch": {
-          "subject": "Proposition de rachat de matériel informatique – ZENIUM",
-          "body": "Madame, Monsieur,\n\nJe fais suite à l'annonce BODACC concernant ZENIUM (Houdemont, liquidation judiciaire).\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je souhaite me porter acquéreur de tout ou partie du matériel informatique figurant à l'actif (PC portables et fixes, écrans, serveurs, périphériques).\n\nJe peux : examiner rapidement l'inventaire, remettre une offre ferme, procéder à l'enlèvement à mes frais et assurer l'effacement sécurisé des données.\n\nPourriez-vous m'indiquer les modalités (offre, visite de l'inventaire, délais) et le mandataire ou commissaire-priseur en charge ?\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Mandataire / liquidateur judiciaire indiqué dans l'avis, ou greffe du tribunal de commerce",
-          "notes": "Identifiez le mandataire/liquidateur dans l'avis BODACC (ou via le greffe du tribunal de commerce). Les actifs sont souvent vendus par commissaire-priseur : demandez la date de la vente."
-        }
-      },
-      {
-        "id": "3c4e6f457be508a9",
-        "kind": "bodacc",
-        "title": "RED-E-GROUP — Liquidation judiciaire",
-        "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323554",
-        "source": "BODACC",
-        "organisme": "RED-E-GROUP",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-03",
-        "deadline": null,
-        "score": 7,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)",
-          "+2 liquidation judiciaire (actifs à vendre)"
-        ],
-        "pitch": {
-          "subject": "Proposition de rachat de matériel informatique – RED-E-GROUP",
-          "body": "Madame, Monsieur,\n\nJe fais suite à l'annonce BODACC concernant RED-E-GROUP (Nancy, liquidation judiciaire).\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je souhaite me porter acquéreur de tout ou partie du matériel informatique figurant à l'actif (PC portables et fixes, écrans, serveurs, périphériques).\n\nJe peux : examiner rapidement l'inventaire, remettre une offre ferme, procéder à l'enlèvement à mes frais et assurer l'effacement sécurisé des données.\n\nPourriez-vous m'indiquer les modalités (offre, visite de l'inventaire, délais) et le mandataire ou commissaire-priseur en charge ?\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Mandataire / liquidateur judiciaire indiqué dans l'avis, ou greffe du tribunal de commerce",
-          "notes": "Identifiez le mandataire/liquidateur dans l'avis BODACC (ou via le greffe du tribunal de commerce). Les actifs sont souvent vendus par commissaire-priseur : demandez la date de la vente."
-        }
-      },
-      {
-        "id": "1937edc63da5a7ca",
-        "kind": "bodacc",
-        "title": "AVISIOTIS — Liquidation judiciaire",
-        "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323538",
-        "source": "BODACC",
-        "organisme": "AVISIOTIS",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-03",
-        "deadline": null,
-        "score": 7,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)",
-          "+2 liquidation judiciaire (actifs à vendre)"
-        ],
-        "pitch": {
-          "subject": "Proposition de rachat de matériel informatique – AVISIOTIS",
-          "body": "Madame, Monsieur,\n\nJe fais suite à l'annonce BODACC concernant AVISIOTIS (Heillecourt, liquidation judiciaire).\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je souhaite me porter acquéreur de tout ou partie du matériel informatique figurant à l'actif (PC portables et fixes, écrans, serveurs, périphériques).\n\nJe peux : examiner rapidement l'inventaire, remettre une offre ferme, procéder à l'enlèvement à mes frais et assurer l'effacement sécurisé des données.\n\nPourriez-vous m'indiquer les modalités (offre, visite de l'inventaire, délais) et le mandataire ou commissaire-priseur en charge ?\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Mandataire / liquidateur judiciaire indiqué dans l'avis, ou greffe du tribunal de commerce",
-          "notes": "Identifiez le mandataire/liquidateur dans l'avis BODACC (ou via le greffe du tribunal de commerce). Les actifs sont souvent vendus par commissaire-priseur : demandez la date de la vente."
-        }
-      },
-      {
-        "id": "507ed951d47c9cca",
+        "id": "d7041a9371d77ba0",
         "kind": "news",
-        "title": "L’étrange seconde vie de Surcouf après sa faillite - Le Quotidien des Entreprises",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazR1SkdwWmMtalFDZkxRa25sTG9nbUhkVnlDX1hDdGM3MEFLZTQ0LVBYSU1WYndadjlYQ1k2a0N0XzR6WUtERVI0bVhIbzFveEt4WDRqaFRITkUta3g2SmtWNUlRTEtyQnlOX3lrNDZlNHl5NTFidnl6Ni1EcXhKeXpJQXBPUlpBajBoX3JGTzFwejVPVTlabGh0Z2FtVFRhcmFyTE1R?oc=5",
-        "source": "RSS · Le Quotidien des Entreprises",
-        "organisme": "Le Quotidien des Entreprises",
+        "title": "Liquidation de NovAsco : les salariés licenciés entrent en procédure contre l'investisseur Greybull au printemps 2027 - ici.fr",
+        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdEtXUmkxcVdZVUFqVmxXYkZSRXhneEgyY290aVpZUjBMU2xHZzJESVh2Xzlya2JLSTZkSklLaUZxT2NNQUpaRFRPMTNzb29ucmlrYU9mdnNCalhQUmtaNE5KS29Lb0h0ZTUtblY4OHFfNmdHX3FMVWpYNmlVclc2ZlIzSklBb0xyc2ZXSnhKcDk1dHhLYkc3SkkxZTdLbzVFQzZPSEx4R0FlWS1jRDR4M21RTGpBOEhaQm5UbmFTd080QkJGYlJiejJzMmVKQmE5ZEdNNWxPRHB2TWE1XzFvdXhqbUdqNEZBVmJFOUhLeXlEdUloZ21jQ1JUdjdxcGM4N0V1NDBNV1N0UGZpcFJuNDBBY2xRTV9vX2VscEtmcVAtZmFCX1E?oc=5",
+        "source": "RSS · ici.fr",
+        "organisme": "ici.fr",
         "region": "",
         "departement": null,
-        "published_at": "2026-12-03T07:31:00+00:00",
+        "published_at": "2026-12-04T06:32:30+00:00",
         "deadline": null,
-        "score": 7,
-        "score_reasons": [
-          "+2 mot-clé de renouvellement/reprise",
-          "+2 reconditionnement/réemploi explicitement visé"
-        ],
+        "score": 3,
+        "score_reasons": [],
         "pitch": {
-          "subject": "Reprise de votre matériel informatique – Le Quotidien des Entreprises",
-          "body": "Madame, Monsieur,\n\nJ'ai relevé l'information suivante vous concernant : « L’étrange seconde vie de Surcouf après sa faillite - Le Quotidien des Entreprises ».\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Si vous renouvelez ou réduisez votre parc, nous proposons la reprise de vos anciens PC (enlèvement, effacement sécurisé des données) et la fourniture d'équipements reconditionnés garantis.\n\nPuis-je vous appeler 10 minutes pour en discuter ?\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Direction / DSI de Le Quotidien des Entreprises",
+          "subject": "Reprise de votre matériel informatique – ici.fr",
+          "body": "Madame, Monsieur,\n\nJ'ai relevé l'information suivante vous concernant : « Liquidation de NovAsco : les salariés licenciés entrent en procédure contre l'investisseur Greybull au printemps 2027 - ici.fr ».\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Si vous renouvelez ou réduisez votre parc, nous proposons la reprise de vos anciens PC (enlèvement, effacement sécurisé des données) et la fourniture d'équipements reconditionnés garantis.\n\nPuis-je vous appeler 10 minutes pour en discuter ?\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
+          "contact_hint": "Direction / DSI de ici.fr",
           "notes": "Lead issu de la presse : vérifiez l'article avant l'envoi et personnalisez le premier paragraphe."
-        }
-      },
-      {
-        "id": "7a05b482f64e7954",
-        "kind": "bodacc",
-        "title": "TINE IMMO — Redressement judiciaire",
-        "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323526",
-        "source": "BODACC",
-        "organisme": "TINE IMMO",
-        "region": "Meurthe-et-Moselle (54)",
-        "departement": "54",
-        "published_at": "2026-12-03",
-        "deadline": null,
-        "score": 6,
-        "score_reasons": [
-          "+1 zone cible confirmée (Meurthe-et-Moselle)",
-          "+1 redressement judiciaire"
-        ],
-        "pitch": {
-          "subject": "Proposition de rachat de matériel informatique – TINE IMMO",
-          "body": "Madame, Monsieur,\n\nJe fais suite à l'annonce BODACC concernant TINE IMMO (Nancy, redressement judiciaire).\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je souhaite me porter acquéreur de tout ou partie du matériel informatique figurant à l'actif (PC portables et fixes, écrans, serveurs, périphériques).\n\nJe peux : examiner rapidement l'inventaire, remettre une offre ferme, procéder à l'enlèvement à mes frais et assurer l'effacement sécurisé des données.\n\nPourriez-vous m'indiquer les modalités (offre, visite de l'inventaire, délais) et le mandataire ou commissaire-priseur en charge ?\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Mandataire / liquidateur judiciaire indiqué dans l'avis, ou greffe du tribunal de commerce",
-          "notes": "Identifiez le mandataire/liquidateur dans l'avis BODACC (ou via le greffe du tribunal de commerce). Les actifs sont souvent vendus par commissaire-priseur : demandez la date de la vente."
         }
       }
     ],
     "encheres": [
       {
-        "id": "ff82e53faa2a97a0",
+        "id": "e4c17a89e1b3fb07",
         "kind": "enchere",
-        "title": "DAUM, Nancy - Lorraine. Belle tulipe Art Nouveau à décor ... - 89922879-202 - Interencheres",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUjRQaTJTenRjdFZnZGNYQzNKNHB0cGJzdm1Fb0o2V21SN2dJMWM4RDVvREtzTUJHTEdPU0ZyNkV5bm9wMjZRZE5ZRDZWNjFtNjNraWNQRndiaGx3dnRkb3BUOUJSeFRqb2JUX2NILXRjZnBJZEVRR0dzTXBiNnRQbWVWcG02dWNYaVlsODVtR0pqdmFNeWQ2SEtZZERqem1jSHI2azhmamZfZVZKWUE?oc=5",
+        "title": "DAUM Nancy Grand vase balustre à col évasé et base circu... - 89927303-6 - Interencheres",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEdmMkUzMWplNC1WNFhUR1BwY2tlTlFHR3d6aUdUY3gzM0FUN3BRdUhVWTI1eDZ0bFN3X3g3TThqQjlkUXZGeUozN1RTOTM4eUN4dHV2aVhodThfc3d5MGZBNEVZZmQwazBFS1BEOUNhQ2Z1YmNNOW54WEJoMzliNEhVTEdvWkItM0tDeHNuNm1fb1RvSWhKOE95MUcxRGc4LXM1YkwzN3lweHBCVTlMWVlTMmVvOEVGdi1v?oc=5",
         "source": "Interencheres (RSS)",
         "organisme": "Interencheres",
         "region": "Meurthe-et-Moselle (54)",
         "departement": "54",
-        "published_at": "2026-12-01T13:20:41+00:00",
+        "published_at": "2026-12-03T20:32:40+00:00",
         "deadline": null,
         "score": 5,
         "score_reasons": [
           "+1 zone cible confirmée (Meurthe-et-Moselle)"
         ],
         "pitch": {
-          "subject": "Demande d'informations – lot informatique « DAUM, Nancy - Lorraine. Belle tulipe Art Nouveau à décor ... - 89922879-202 - Interenchere »",
-          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « DAUM, Nancy - Lorraine. Belle tulipe Art Nouveau à décor ... - 89922879-202 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
+          "subject": "Demande d'informations – lot informatique « DAUM Nancy Grand vase balustre à col évasé et base circu... - 89927303-6 - Interencheres »",
+          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « DAUM Nancy Grand vase balustre à col évasé et base circu... - 89927303-6 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
           "contact_hint": "Commissaire-priseur / plateforme Interencheres (voir la fiche du lot)",
           "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
         }
       },
       {
-        "id": "2098c06e037940ec",
+        "id": "713877ba1e7a0728",
         "kind": "enchere",
-        "title": "Apple souhaite vendre des chatbots intégrés à l'IA, un domaine où elle ne peut pas imposer ses règles - Business Model Analyst",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0xiblJSWU5pUF9ka2xVYzktdHVHMk04dWVVZkRlT29JWTBqak1OQ2E2cGFYMVhQYk40aGkyMDJSdVo3X3lsaHN4a0JGTWliemFNNVRFdWlGQnVKcXdsOUE1VDluYlBNOUxVSE1yc3paaWJ1b09wNkRtLXJYMVdZdjhCNTF2dFFPU2FLOERiU3A?oc=5",
-        "source": "Ventes Domaniales (RSS)",
-        "organisme": "Ventes Domaniales",
+        "title": "GALLE - Nancy \"Anemone Coronaria\" Vase en verre multicouc... - 90256106-193 - Interencheres",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ1pvSHNfTTI4QVUyOWdpUzYyREtMOEdObS1hNEhVb0FPNmNfcjllU2dhVWtZaU1TaWFUVC1CQXlOUlpDR0NvZ0JYQ3RJUWVrZnVJUUFNSmRScXd5THNJNFVoQWgtdTEwdThZYThTMkkwNkpOWVMwQU9udFFsNUpTTFJKcFNhRVh6Q0FlTU1aZzNqT2N1N2J1NlQ3MldQaWtTcXM1VTFfb0NqMGtoR1ZEM001Sk83dlptTVE?oc=5",
+        "source": "Interencheres (RSS)",
+        "organisme": "Interencheres",
+        "region": "Meurthe-et-Moselle (54)",
+        "departement": "54",
+        "published_at": "2026-12-03T18:38:06+00:00",
+        "deadline": null,
+        "score": 5,
+        "score_reasons": [
+          "+1 zone cible confirmée (Meurthe-et-Moselle)"
+        ],
+        "pitch": {
+          "subject": "Demande d'informations – lot informatique « GALLE - Nancy \"Anemone Coronaria\" Vase en verre multicouc... - 90256106-193 - Interenchere »",
+          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « GALLE - Nancy \"Anemone Coronaria\" Vase en verre multicouc... - 90256106-193 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
+          "contact_hint": "Commissaire-priseur / plateforme Interencheres (voir la fiche du lot)",
+          "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
+        }
+      },
+      {
+        "id": "fa552d0bc808f12c",
+        "kind": "enchere",
+        "title": "André DELATTE à Nancy Coupe sur talon en pâte de verre m... - 89927306-8 - Interencheres",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORWZibFdYN1NkSkNLTmlCR0NLQTZTNEk0RWJVcjNMQW12YUptWlZjZmxRLUY2ZklsRC1LaFVoUmlIUzhoX3pYaTY2SlNveWlVUFBIbXFYUGQyWERxcFVfR0JxXzY2b0ltd1Ytel9KdVFNa3A4cnhzZGV3WXhrM0paVlViME1sbkdob3hPUHBCLXFhRVA4ajVjdE9iWFEyVHpFWWtnamd2c2hjRE1NMEpEaWpZcWNiaGFMS0Vn?oc=5",
+        "source": "Interencheres (RSS)",
+        "organisme": "Interencheres",
+        "region": "Meurthe-et-Moselle (54)",
+        "departement": "54",
+        "published_at": "2026-12-03T20:32:41+00:00",
+        "deadline": null,
+        "score": 5,
+        "score_reasons": [
+          "+1 zone cible confirmée (Meurthe-et-Moselle)"
+        ],
+        "pitch": {
+          "subject": "Demande d'informations – lot informatique « André DELATTE à Nancy Coupe sur talon en pâte de verre m... - 89927306-8 - Interencheres »",
+          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « André DELATTE à Nancy Coupe sur talon en pâte de verre m... - 89927306-8 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
+          "contact_hint": "Commissaire-priseur / plateforme Interencheres (voir la fiche du lot)",
+          "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
+        }
+      },
+      {
+        "id": "bd2212e47086a104",
+        "kind": "enchere",
+        "title": "Au 38 Rue Saubotte, 33540 Sauveterre-de-Guyenne : 1 vér... - 90162664-4 - Interencheres",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1oyMHFmZHNmOVN1U0tDV2RibW1aelc5d09nN2JrN2lkcnM2QklQc3VCS3BlZ1VzRVpDcHpMSThxWkVvRXpBU2xQb1FBM1pFaDZmb1ozZHJBQlpsaEN6MWJCZnluYnNpNXk4bkxzb0EtZmp1QS1LVGE3VWxMVEVaSXlNMDVPQS0xZldwajR3V29KS09DTVk0MmI1aEs1LVVELWhuUnFWb015eEd2R0o4eGdodTZmbC1aOHB5UWNYQ1YtOGw0cnMwaG53?oc=5",
+        "source": "Interencheres (RSS)",
+        "organisme": "Interencheres",
         "region": "",
         "departement": null,
-        "published_at": "2026-12-02T16:00:00+00:00",
+        "published_at": "2026-12-02T07:27:00+00:00",
         "deadline": null,
         "score": 2,
         "score_reasons": [
           "-2 localisation non confirmée"
         ],
         "pitch": {
-          "subject": "Demande d'informations – lot informatique « Apple souhaite vendre des chatbots intégrés à l'IA, un domaine où elle ne peut pas imposer »",
-          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « Apple souhaite vendre des chatbots intégrés à l'IA, un domaine où elle ne peut pas imposer ses règles - Business Model Analyst ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
-          "contact_hint": "Commissaire-priseur / plateforme Ventes Domaniales (voir la fiche du lot)",
+          "subject": "Demande d'informations – lot informatique « Au 38 Rue Saubotte, 33540 Sauveterre-de-Guyenne : 1 vér... - 90162664-4 - Interencheres »",
+          "body": "Madame, Monsieur,\n\nJe suis intéressé par le lot suivant : « Au 38 Rue Saubotte, 33540 Sauveterre-de-Guyenne : 1 vér... - 90162664-4 - Interencheres ».\n\nPourriez-vous me préciser : la quantité et les modèles exacts, l'état de fonctionnement, la présence de disques durs/alimentations, les dates et lieux de visite, les frais acheteur, ainsi que les modalités et délais d'enlèvement ?\n\nGreen Core Essential Grand Est est une entreprise de reconditionnement informatique (PC portables et fixes) implantée dans le Grand Est. Je peux me déplacer rapidement.\n\nCordialement,\nSCHUESTER Noa\r\nPASQUIER-DEBAUCHE Théo\nGreen Core Essential Grand Est\nChâlons-en-Champagne · greencore.essential@gmail.com",
+          "contact_hint": "Commissaire-priseur / plateforme Interencheres (voir la fiche du lot)",
           "notes": "Plafond d'enchère indicatif : prix de revente reconditionné estimé × ~50 %, moins les frais acheteur (souvent 15-25 %) et le coût de remise en état. Vérifiez l'état avant d'enchérir."
         }
       }
@@ -264,260 +119,271 @@
   "tech": {
     "cyber": [
       {
-        "id": "b2d2d78f79501bb6",
+        "id": "db46922dec730091",
         "topic": "cyber",
-        "title_fr": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
-        "title_original": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
-        "summary_fr": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'équipement.",
-        "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-        "source": "CERT-FR Alertes",
-        "published_at": "2026-12-02T00:00:00+00:00",
-        "alert": true
-      },
-      {
-        "id": "a698d2a0f174aac0",
-        "topic": "cyber",
-        "title_fr": "L’Autorité portuaire de Rotterdam révèle une violation de données à la suite d’une cyberattaque",
-        "title_original": "Port of Rotterdam Authority discloses data breach after cyberattack",
-        "summary_fr": "L’Autorité portuaire de Rotterdam indique que des acteurs malveillants ont eu accès aux informations personnelles des employés lors d’une récente cyberattaque. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-        "source": "BleepingComputer",
-        "published_at": "2026-12-03T09:08:34+00:00",
-        "alert": false
-      },
-      {
-        "id": "b0c962d31e639b76",
-        "topic": "cyber",
-        "title_fr": "Microsoft : les dernières mises à jour de Windows entraînent des problèmes de démarrage sur certains PC",
-        "title_original": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-        "summary_fr": "Microsoft a confirmé que les mises à jour de Windows 11 publiées depuis octobre 2026 entraînent des problèmes de démarrage sur les systèmes équipés de pilotes PxHlpa64.sys obsolètes. [...]",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-        "source": "BleepingComputer",
-        "published_at": "2026-12-03T07:25:58+00:00",
-        "alert": false
-      },
-      {
-        "id": "172a316af183831e",
-        "topic": "cyber",
-        "title_fr": "La NSA appelle à une migration post-quantique immédiate suite à des découvertes non divulguées en matière de cryptographie par IA",
-        "title_original": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-        "summary_fr": "Hier, l'Agence nationale de sécurité des États-Unis a demandé aux propriétaires, aux opérateurs et aux fournisseurs de systèmes de sécurité nationale (NSS) d'accélérer immédiatement leur transition vers la cryptographie post-quantique. Des entreprises d’IA de pointe ont révélé en privé des découvertes qui affectent la sécurité de certains systèmes cryptographiques actuellement utilisés, a déclaré l’agence, qualifiant cette évolution de « menace importante pour",
-        "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+        "title_fr": "Les pirates ciblent le plugin Acronis Backup pour cPanel et WHM dans une campagne d’exploitation active",
+        "title_original": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+        "summary_fr": "Jeudi, l’Agence américaine de cybersécurité et de sécurité des infrastructures (CISA) a ajouté une faille de sécurité de gravité élevée affectant le plugin Acronis Backup pour cPanel et WebHost Manager (WHM) et l’extension Acronis Backup pour Plesk for Linux à son catalogue des vulnérabilités exploitées connues (KEV), citant des preuves d’exploitation active. La vulnérabilité, CVE-2026-87887 (score CVSS : 7,5), a été",
+        "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
         "source": "The Hacker News",
-        "published_at": "2026-12-03T07:03:36+00:00",
+        "published_at": "2026-12-04T04:19:14+00:00",
         "alert": false
       },
       {
-        "id": "4c6e679bd0f6cb9f",
+        "id": "b7a93bcc800cd37e",
         "topic": "cyber",
-        "title_fr": "Une faille critique dans JetBrains TeamCity permet aux attaquants de détourner des agents de compilation sans authentification",
-        "title_original": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-        "summary_fr": "Mercredi, JetBrains a révélé une faille de sécurité critique affectant les versions sur site de TeamCity, qui pourrait être exploitée pour contourner l'authentification et prendre le contrôle des agents de compilation autorisés. La vulnérabilité, répertoriée sous la référence CVE-2026-136858, présente un score CVSS de 9,1 sur un maximum de 10,0.",
-        "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-        "source": "The Hacker News",
-        "published_at": "2026-12-03T06:44:42+00:00",
-        "alert": false
-      },
-      {
-        "id": "01851563d90e715b",
-        "topic": "cyber",
-        "title_fr": "Des pirates informatiques liés à l'Iran intensifient leur campagne visant les systèmes d'approvisionnement en eau et en énergie des États-Unis et du Royaume-Uni",
-        "title_original": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-        "summary_fr": "Un groupe pro-iranien a été lié à une « campagne soutenue » ciblant les systèmes de contrôle industriel (ICS) exposés sur Internet, couvrant les organisations des secteurs de l'eau, des eaux usées et de l'énergie aux États-Unis et au Royaume-Uni. Cette activité a été attribuée à un groupe de menaces temporaire soutenu par l'État, que Palo Alto Networks Unit 42 identifie sous le nom de TGR-STA-1128, également connu sous les noms de Bauxite, Cyber Av3ngers, GreenJuliett, Hydro.",
-        "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-        "source": "The Hacker News",
-        "published_at": "2026-12-03T05:44:47+00:00",
-        "alert": false
-      },
-      {
-        "id": "463333f518ca3cb2",
-        "topic": "cyber",
-        "title_fr": "La violation de données d'Osaic Wealth affecte les informations personnelles de 3,3 millions de personnes",
-        "title_original": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-        "summary_fr": "Osaic Wealth, courtier-négociant et conseiller en investissement indépendant, informe ses clients d’une violation de la sécurité ayant entraîné la divulgation d’informations personnelles sensibles. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+        "title_fr": "DoorDash révèle une violation de données causée par une cyberattaque alimentée par l'IA",
+        "title_original": "DoorDash discloses data breach caused by AI-powered cyberattack",
+        "summary_fr": "DoorDash informe ses utilisateurs d’une violation de données après que des acteurs malveillants ont utilisé des outils d’IA automatisés pour pénétrer dans les systèmes de l’entreprise et voler des informations sur les clients. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
         "source": "BleepingComputer",
-        "published_at": "2026-12-02T22:32:39+00:00",
+        "published_at": "2026-12-04T01:08:48+00:00",
         "alert": false
       },
       {
-        "id": "d0a628ba53f87283",
+        "id": "dc7169fd033a9b6e",
         "topic": "cyber",
-        "title_fr": "Une attaque par IA autonome a visé Perplexity pour voler des identifiants cloud",
-        "title_original": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-        "summary_fr": "Perplexity a été la cible d’un agent de piratage IA autonome dans le cadre d’une tentative infructueuse de vol d’identifiants cloud qui auraient permis d’accéder à des modèles d’IA avancés via Amazon Bedrock. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+        "title_fr": "De fausses applications Meta Ads Manager dans l'App Store ont volé des comptes Facebook",
+        "title_original": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+        "summary_fr": "Apple a supprimé 19 applications de gestion d'annonces frauduleuses de l'App Store qui se faisaient passer pour le gestionnaire d'annonces de Meta afin de voler l'accès aux comptes Facebook. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
         "source": "BleepingComputer",
-        "published_at": "2026-12-02T21:06:22+00:00",
+        "published_at": "2026-12-03T22:14:03+00:00",
+        "alert": false
+      },
+      {
+        "id": "a992a7d41b926bef",
+        "topic": "cyber",
+        "title_fr": "L’American Bar Association lutte contre les cyberattaques alimentées par l’IA",
+        "title_original": "American Bar Association battles AI-powered cyberattack",
+        "summary_fr": "L’American Bar Association (ABA) a mis son site Web hors ligne en réponse à ce qu’elle décrit comme une activité malveillante alimentée par l’IA, la perturbation durant désormais depuis plus d’une semaine. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+        "source": "BleepingComputer",
+        "published_at": "2026-12-03T21:39:06+00:00",
+        "alert": false
+      },
+      {
+        "id": "2e0c924d524dc809",
+        "topic": "cyber",
+        "title_fr": "Une faille critique de vBulletin permet aux attaquants d'exécuter des commandes sans se connecter",
+        "title_original": "Critical vBulletin flaw lets attackers run commands without logging in",
+        "summary_fr": "Une faille critique d'exécution de code à distance dans le logiciel de forum vBulletin permet à des attaquants non authentifiés d'exécuter des fonctions PHP ou des commandes du système d'exploitation à l'aide d'une seule requête adressée au serveur vulnérable. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+        "source": "BleepingComputer",
+        "published_at": "2026-12-03T21:04:26+00:00",
+        "alert": false
+      },
+      {
+        "id": "e9088dc24348e625",
+        "topic": "cyber",
+        "title_fr": "Une faille critique de 21 ans dans Linux permet aux pirates de contourner les règles de pare-feu IPv6",
+        "title_original": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+        "summary_fr": "Une vulnérabilité critique du noyau Linux, vieille de près de 21 ans, pourrait permettre à des attaquants distants de contourner les règles de pare-feu à l'aide de paquets IPv6 spécialement conçus. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+        "source": "BleepingComputer",
+        "published_at": "2026-12-03T19:21:39+00:00",
+        "alert": false
+      },
+      {
+        "id": "796258072e70d1aa",
+        "topic": "cyber",
+        "title_fr": "Une faille critique du noyau Linux, vieille de 21 ans, permet aux attaquants de contourner les pare-feu à l'aide de paquets IPv6 spécialement conçus",
+        "title_original": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+        "summary_fr": "Une faille critique dans le suivi des connexions Netfilter du noyau Linux peut permettre à un attaquant distant d'envoyer un trafic IPv6 spécialement conçu pour contourner les règles de pare-feu avec état vers des services que ces règles sont censées bloquer. Le bug, référencé sous le numéro CVE-2026-139281, est classé 9,1 sur 10 par Red Hat et ne nécessite ni identifiants ni interaction de l’utilisateur.",
+        "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+        "source": "The Hacker News",
+        "published_at": "2026-12-03T18:23:43+00:00",
+        "alert": false
+      },
+      {
+        "id": "4f7c3dfcf061b658",
+        "topic": "cyber",
+        "title_fr": "ThreatsDay : des attaques par IA touchent plus de 100 entreprises, exploit de root sur GPU, des pirates informatiques piratent d'autres pirates informatiques + 17 autres actualités",
+        "title_original": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+        "summary_fr": "Il faut quelques minutes à un bot pour trouver un serveur vulnérable. Les criminels gagnent de l'argent aux deux rythmes, et les articles de cette semaine montrent à quel point ils s'y prennent différemment.",
+        "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+        "source": "The Hacker News",
+        "published_at": "2026-12-03T17:45:35+00:00",
         "alert": false
       }
     ],
     "hardware": [
       {
-        "id": "3bd766bad2d010a0",
+        "id": "cec96c9a97b33c41",
         "topic": "hardware",
-        "title_fr": "Fortnite débarque officiellement sur Linux",
-        "title_original": "Fortnite débarque officiellement sur Linux",
-        "summary_fr": "Dans la foulée, Epic en profitait pour présenter la version 2 de son logiciel anti-triche EAC pour Linux et annoncer l’arrivée prochaine de Fortnite sur la plateforme. Pas de Steam Deck ou de Steam Machine pour l’instant Une bonne illustration de ces exigences est que l’on ne peut pas jouer à cette version de Fortnite sur les Steam Deck et Steam Machine de Valve.",
-        "url": "https://next.ink/271838/fortnite-debarque-officiellement-sur-linux/",
+        "title_fr": "NVIDIA : jeu de massacre au Sénat pour Jensen Huang",
+        "title_original": "NVIDIA : jeu de massacre au Sénat pour Jensen Huang",
+        "summary_fr": "Le patron de NVIDIA a été auditionné par deux fois à Washington, d’abord mardi 1 er décembre à huis clos par la commission des affaires étrangères et la commission de la Chine de la Chambre des représentants. NVIDIA : Jensen Huang admet « de graves erreurs », mais il a du mal à convaincre La défense à trous de Jensen Huang La sénatrice démocrate du Massachusetts, Elizabeth Warren, a accusé Jensen Huang d’avoir menti quand il déclarait dans les médias que les puces NVIDIA n’étaient pas distribuées clandestinement en Chine.",
+        "url": "https://next.ink/272131/nvidia-jeu-de-massacre-au-senat-pour-jensen-huang/",
         "source": "Next",
-        "published_at": "2026-12-03T08:33:50+00:00",
+        "published_at": "2026-12-04T06:08:00+00:00",
         "alert": false
       },
       {
-        "id": "866de284eb8472cf",
+        "id": "e13cc3c94a69a05d",
         "topic": "hardware",
-        "title_fr": "Google dévoile Gemini 4 Live et Gemini 4 Live Translate avec une accélération considérable de la vitesse",
-        "title_original": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-        "summary_fr": "L’entreprise a annoncé Gemini 4 Live et Gemini 4 Live Translate, qui remplaceront Gemini 3.8 Live et Gemini 3.5 Live Translate dans l’ensemble de l’écosystème d’IA de Google, y compris dans les lunettes intelligentes de Google qui seront bientôt lancées. Gemini 4 Live, qui est en cours de déploiement dans l’application Gemini et dans Antigravity, est plus de trois fois plus rapide que Gemini 3.8 Live, réduisant la latence de la première réponse à seulement 0,39 seconde.",
-        "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+        "title_fr": "Les six étapes de la NSA pour se préparer à la cryptographie post-quantique",
+        "title_original": "The NSA's six steps to prepare for post-quantum cryptography",
+        "summary_fr": "La NSA a publié la note d’information « Mesures immédiates à prendre pour passer à l’ère post-quantique » afin de fournir des recommandations « à diffuser largement pour atteindre toutes les parties prenantes concernées ». La note sert de liste de contrôle des bonnes pratiques pour garantir ce que la NSA appelle des « gains rapides avec la portée la plus large en premier lieu » et s’aligne sur les transitions prévues, telles que décrites dans le décret 14412.",
+        "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
         "source": "Ars Technica",
-        "published_at": "2026-12-02T19:21:36+00:00",
+        "published_at": "2026-12-03T22:46:16+00:00",
         "alert": false
       },
       {
-        "id": "ac317ca6c4e5312c",
+        "id": "a5b005f5be012129",
         "topic": "hardware",
-        "title_fr": "AWS re:Invent : un premier modèle ouvert, du contrôle d’agents et une suite bureautique",
-        "title_original": "AWS re:Invent : un premier modèle ouvert, du contrôle d’agents et une suite bureautique",
-        "summary_fr": "Ergo, le premier modèle poids ouverts d’Amazon Ergo est un modèle de 1 100 milliards de paramètres. Son mode de raisonnement est en outre fixe, ce qui augmente le nombre de jetons consommés, même dans le cas d’une requête simple.",
-        "url": "https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique/",
-        "source": "Next",
-        "published_at": "2026-12-02T10:36:31+00:00",
+        "title_fr": "Microsoft poursuivi par des familles excédées par le bruit 24 h/24 et 7 j/7 et les sifflements aigus du centre de données",
+        "title_original": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+        "summary_fr": "Depuis que Microsoft s'est associé à des entreprises pour construire un centre de données DataOne controversé à moins d'un kilomètre de leur domicile dans le New Jersey, le bruit incessant, 24 heures sur 24, fait trembler non seulement leurs murs, mais aussi son lit. Il s'est donc associé à ses voisins pour poursuivre Microsoft et ses partenaires en justice, dans l'espoir qu'un tribunal intervienne et oblige les entreprises soit à résoudre leur problème de pollution sonore, soit à cesser leurs activités.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+        "source": "Ars Technica",
+        "published_at": "2026-12-03T18:39:06+00:00",
         "alert": false
       },
       {
-        "id": "d6f1055cb3a1d6b6",
+        "id": "a61a5122c27c80af",
         "topic": "hardware",
-        "title_fr": "Microsoft 365 : comment les entreprises européennes peuvent réduire leur facture en se passant de Teams - PC Astuces",
-        "title_original": "Microsoft 365 : comment les entreprises européennes peuvent réduire leur facture en se passant de Teams - PC Astuces",
-        "summary_fr": "Microsoft 365 : comment les entreprises européennes peuvent réduire leur facture en se passant de Teams PC Astuces",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOanZ3ekVaX1pzbkNvUkVYVDQ1QXJ0Qm9YZDFUaklCRTJOTFpWbF9ZRS1CZWdCMWI1aDA2cHpJZ255UlFvOXVCUTJieHRMcjZ5dDR0V2RNUldyMG44ZEtqeDJOOXVkdlZSOHJTVjVObG51VDZUc3BqQVdzTWd6UmpsNVlteXdUTjB6Ylp4dFNWVlZ3ajVmR3lqNFI2RlFGWmRwd0d2dV90M2tGUUEzYVpWQVdVZXJnTFlFUWNRZ01NTnFzTVBGQ2VJeXhSYi1MSmVIY2dnalNPeHA0akE?oc=5",
+        "title_fr": "Test du HP OmniBook Ultra 16 : le PC Nvidia RTX Spark fait taire la concurrence, au prix de compromis - Les Numériques",
+        "title_original": "Test du HP OmniBook Ultra 16 : le PC Nvidia RTX Spark fait taire la concurrence, au prix de compromis - Les Numériques",
+        "summary_fr": "Test du HP OmniBook Ultra 16 : le PC Nvidia RTX Spark fait taire la concurrence, au prix de compromis Les Numériques",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGZybkJLWTRlRExoNFVXcExCZHZjVUpjazFxcld6QnRDUENMTWI5OWdMdnI1NXBna3dWOFE1b096TVYwQ2l0MldXVWlMaVd1anIyZlJRbDhOSmo5NDlqOTk2clQyRVhlLWxZVGJ2WmhzX0hPZFcxX2xHRTRORWdzWVRETzFhVVNuZFo0Ym1rX29wTFBOSFE1RzRRVUZGaG9HTFVj?oc=5",
+        "source": "Google News · réparabilité",
+        "published_at": "2026-12-03T16:00:00+00:00",
+        "alert": false
+      },
+      {
+        "id": "991bc4f45350cef0",
+        "topic": "hardware",
+        "title_fr": "Microsoft exige 2 Go de RAM pour Windows 10, un lycéen de 17 ans réussit à le faire tourner avec seulement 412 Mo - BuzzArena",
+        "title_original": "Microsoft exige 2 Go de RAM pour Windows 10, un lycéen de 17 ans réussit à le faire tourner avec seulement 412 Mo - BuzzArena",
+        "summary_fr": "Microsoft exige 2 Go de RAM pour Windows 10, un lycéen de 17 ans réussit à le faire tourner avec seulement 412 Mo BuzzArena",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVDBGdzdraGJoSnNDRC1FdFRIT3lpSFJ5ZUdXWHZrbHJJZDljdmRFQ1lzeTVCZ0dpS3RmV2NUcm1INmhYRjlUMmt2c2FiM3l1MERweFp1QlMtc19kM0JjTXRJQ2M3VXdfZm5Yd29zSHI2d0JYa2M1endHREdUS1d2VUZlMVFKa3d1QnNFS3p5STJ3MEp4Nnh0U2o0dEVKMEpabVhTZXZUZHFjZzd6aUhVcVlJdlRRRS13anp4RXJOcV9yVkdLUVRtRVpXNWJTUXV0bksxSHFOOS11VVdhRnRZ?oc=5",
         "source": "Google News · fin de support Windows",
-        "published_at": "2026-12-02T09:04:33+00:00",
+        "published_at": "2026-12-03T15:43:00+00:00",
         "alert": false
       },
       {
-        "id": "7356354a2574c991",
+        "id": "c512e8b301cdf998",
         "topic": "hardware",
-        "title_fr": "Le prix de la mémoire vive pourrait être divisé par deux en 2028, selon des analystes - Frandroid",
-        "title_original": "Le prix de la mémoire vive pourrait être divisé par deux en 2028, selon des analystes - Frandroid",
-        "summary_fr": "Le prix de la mémoire vive pourrait être divisé par deux en 2028, selon des analystes Frandroid",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVW9jSDc5U0pjOXBXSjB3c2gtel9KNmNiT2JYTUV0dE9SeXZrSHFyVnh3d0Q5bmFUNU5yZnh1VUhxb3BQT2VCTndWTnJNbmI0T08wa1RkRVRxMDVwQjB3WWlkRHNxRW1wa2IwUEpFMkM2NUI4bjJINFl0LXlNZHhPQkcxNXhIcTI1ekpJVTVxdU9USHhZVUxrbUYxTV9ReWtMNk5vNGRkSmNpcDVhdnlsYWRGZ3BxQU1EUTJveGR5dlZNNDVKRlhVeWNHU1lmbENheWc1RHhXdmFCTjEyYVo3Ykg2anJteGM?oc=5",
+        "title_fr": "Windows 11 : Microsoft continue de faire le ménage dans les composants logiciels obsolètes - 01net.com",
+        "title_original": "Windows 11 : Microsoft continue de faire le ménage dans les composants logiciels obsolètes - 01net.com",
+        "summary_fr": "Windows 11 : Microsoft continue de faire le ménage dans les composants logiciels obsolètes 01net.com",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSGZ3VDNCZElHcUFoN1ZodVRBZ09nWmJjT2hqb1hqSXlCWk1rb1dRTnhINGRyaGJRLW1yMU1nWkFKVmZFaE5EcElvTkxhVW0yRW9QOGJHdHl3TTg0OEdSUkx5NDIwYjlkcTFpb29ENEVQdzNscjVPYzNaMlNkRko1eE5GNzE4S1VNTnM2ZkpOQ0prVzctR2NueDhsMkZnbGRuQWVzR0pQN21WNmFOSXloSkZaVndSN1BYNGV5c290aXJpWTZV?oc=5",
+        "source": "Google News · fin de support Windows",
+        "published_at": "2026-12-03T12:58:02+00:00",
+        "alert": false
+      },
+      {
+        "id": "ab512339c263c18a",
+        "topic": "hardware",
+        "title_fr": "AMD donne une seconde chance à la gamme Ryzen 8000 avec 7 nouvelles variantes",
+        "title_original": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+        "summary_fr": "Lorsque l’on compare les spécifications à celles du Ryzen 7 8700G existant, elles sont presque identiques, à l’exception de réductions de 100 MHz des fréquences de base et d’accélération sur le nouveau modèle. Nouveaux processeurs pour PC de bureau Ryzen 8000 d’AMD Cœurs/threads du processeur Fréquence de base/boost (GHz) L3 (Mo) iGPU (cœurs) NPU (TOPS) TDP (W) Ryzen 7 8695G 8/16 4,1/5,0 16 780M (12) 16 65 Ryzen 7 8695F 8/16 4,0/4,9 16 Aucun 16 65 Ryzen 5 8595G 6/12 4,2/4,9 16 760M (8) 16 65 Ryzen 5 8495G 6/12 3,4/4,9 16 740M (4) N",
+        "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+        "source": "Ars Technica",
+        "published_at": "2026-12-03T12:15:38+00:00",
+        "alert": false
+      },
+      {
+        "id": "2aaeb6d98e49aa3e",
+        "topic": "hardware",
+        "title_fr": "Pic des prix de la DRAM en vue (mais encore lointain) - ITdaily.",
+        "title_original": "Pic des prix de la DRAM en vue (mais encore lointain) - ITdaily.",
+        "summary_fr": "Pic des prix de la DRAM en vue (mais encore lointain) ITdaily.",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcHQ3blJ2cG9NeHVFeWIzT3hual9qWnBWel9EX3BZWlRrX21qY05QQ0NRSG10QUNmUTczTUFOSzNtOGsyZGN4MVFnT3JnSzkwLWxxWkd2ZXNucm5GZVRTLUVmSlFkUUFUaFJwWGdqdWFSRXRNSlBRWm11dThfVGEtT3l3dmVYQQ?oc=5",
         "source": "Google News · prix SSD RAM",
-        "published_at": "2026-12-01T09:39:55+00:00",
-        "alert": false
-      },
-      {
-        "id": "67ccb05e249ae2bd",
-        "topic": "hardware",
-        "title_fr": "Guide : Quels sont les meilleurs ordinateurs portables gamer du moment ? Noël 2026 - Les Numériques",
-        "title_original": "Guide : Quels sont les meilleurs ordinateurs portables gamer du moment ? Noël 2026 - Les Numériques",
-        "summary_fr": "Guide : Quels sont les meilleurs ordinateurs portables gamer du moment ? Noël 2026 Les Numériques",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUDFzY3F3OFFhSEJNZ2R2RnZ0QmhrZ1JwbjVjSlVVTk12TDgwTnRSenZORi1kNDh6Z2hhUV9yUV8xczR5Q1ZSa3drSTZQWHRZbFhxX1RESldtMFJZdnFJN2p1X2FqemcwS1pTdFhzaXl2SEEwaHd6ekdEazFzaU5zdWFSYTAxblNiMUxXSXNFOFEyaDExRUxPbFVqekVZeE80MGphWm5RbmszaG1heTZIRlV4SmtrMmc4OXZYbUFMWHdra2JC?oc=5",
-        "source": "Google News · réparabilité",
-        "published_at": "2026-11-30T21:00:11+00:00",
-        "alert": false
-      },
-      {
-        "id": "de5a74d449249f08",
-        "topic": "hardware",
-        "title_fr": "Guide : Quels sont les meilleurs ordinateurs portables Dell ? Noël 2026 - Les Numériques",
-        "title_original": "Guide : Quels sont les meilleurs ordinateurs portables Dell ? Noël 2026 - Les Numériques",
-        "summary_fr": "Guide : Quels sont les meilleurs ordinateurs portables Dell ? Noël 2026 Les Numériques",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOE1MWGJ3TmdNVnVkeEhJenpLQ0s0UUdmdE1xWjg5MW14Y0JjQlBvaV9iZ3hVUHdIQzFtUHdoSEd2azZTNlZRT3ZqWjR4OWxma3Q3NmdKLTczT2RtY2ZGWlpxQzNlTUg5WkdtMnlySXJTYzA0Y1pyUUxtcmJxNHdLbWt2U2VSWWp1Um5VYkhIZndiSmZKdDBqMXZIRUZxb0hORnhOaHc4aVhjZmN2Zy1zMmxn?oc=5",
-        "source": "Google News · réparabilité",
-        "published_at": "2026-11-30T11:00:38+00:00",
+        "published_at": "2026-12-03T11:42:01+00:00",
         "alert": false
       }
     ],
     "ia": [
       {
-        "id": "50763b6770124b61",
+        "id": "7d8decc8bf0c2f5a",
         "topic": "ia",
-        "title_fr": "« On nous a briefés » : le gotha de la tech appelle à migrer d’urgence vers un chiffrement « post-IA »",
-        "title_original": "« On nous a briefés » : le gotha de la tech appelle à migrer d’urgence vers un chiffrement « post-IA »",
-        "summary_fr": "Dans la nuit du 2 au 3 décembre 2026, Amazon, Apple, Google, Microsoft, Anthropic ou encore OpenAI ont soutenu d'une même voix l'appel du gouvernement américain à migrer vers la cryptographie post-quantique. Une alerte déclenchée par les progrès des modèles d'IA les plus avancés, capables de fragiliser une partie du chiffrement actuel.",
-        "url": "https://www.numerama.com/cyberguerre/2390739-on-nous-a-briefes-le-gotha-de-la-tech-appelle-a-migrer-durgence-vers-un-chiffrement-post-ia.html",
-        "source": "Numerama",
-        "published_at": "2026-12-03T09:07:53+00:00",
-        "alert": false
-      },
-      {
-        "id": "b94c7bc4e4412c38",
-        "topic": "ia",
-        "title_fr": "VisionPsy2 : repousser les limites de l’inférieur à 1 milliard pour les VLM sur appareil",
-        "title_original": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "title_fr": "Bienvenue à Qwen 4 : une intelligence de pointe sur l’appareil",
+        "title_original": "Welcome Qwen 4: Cutting-edge intelligence on-device",
         "summary_fr": "",
-        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "url": "https://huggingface.co/blog/qwen4",
         "source": "Hugging Face Blog",
-        "published_at": "2026-12-03T05:01:31+00:00",
+        "published_at": "2026-12-04T00:00:00+00:00",
         "alert": false
       },
       {
-        "id": "a6b52ecea2868e7a",
+        "id": "c48820c4ec5eb1a7",
         "topic": "ia",
-        "title_fr": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
-        "title_original": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
-        "summary_fr": "Dans un extrait publié par LCP le 1er décembre 2026, la neuropsychologue Sylvie Chokron a affirmé qu'une réponse d'IA avait « de fortes chances » d'être fausse. Les hallucinations existent bel et bien, mais cette généralisation ne tient compte ni de la question posée, ni du modèle, ni des outils utilisés, et passe à côté du vrai réflexe à adopter : vérifier.",
-        "url": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
-        "source": "Numerama",
-        "published_at": "2026-12-02T20:20:38+00:00",
-        "alert": false
-      },
-      {
-        "id": "cd5875df66f47351",
-        "topic": "ia",
-        "title_fr": "Google affirme que son nouveau modèle vocal Gemini 4 est plus rapide et qu'il peut parler avant vous",
-        "title_original": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-        "summary_fr": "Google lance Gemini 4 Live, la dernière version de son modèle d’IA vocale qui, selon l’entreprise, peut répondre trois fois plus vite que la génération précédente. Google indique qu’Aira, un service qui met en relation les utilisateurs aveugles ou malvoyants avec des personnes capables d’interpréter à distance des informations visuelles, teste déjà la fonctionnalité vidéo proactive de Gemini 4 Live pour décrire l’environnement d’un utilisateur et identifier les objets lorsqu’ils entrent dans le cadre.",
-        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "title_fr": "Silicon Valley, est-ce là votre roi ?",
+        "title_original": "Silicon Valley, is this your king?",
+        "summary_fr": "| Bloomberg via Getty Images Vous savez, de nombreux promoteurs de l'IA m'ont dit que Jensen Huang était un génie indispensable, que Nvidia – non, l'ensemble du secteur de l'IA – ne pouvait absolument pas se passer de lui, qu'il était extrêmement compétent et qu'il avait négocié des accords de chaîne d'approvisionnement que personne d'autre n'aurait pu conclure. Et ce que j'ai vu lors de l'audition devant la commission bancaire du Sénat, c'était un homme qui prétendait ne presque rien savoir de l'entreprise qu'il avait fondée et dirigée, un petit bonhomme qui avait fait un petit couac sexuel.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
         "source": "The Verge · IA",
-        "published_at": "2026-12-02T19:01:43+00:00",
+        "published_at": "2026-12-03T23:15:00+00:00",
         "alert": false
       },
       {
-        "id": "c9c81e8b66532d5d",
+        "id": "17a389dca8e01484",
         "topic": "ia",
-        "title_fr": "« Ce qui paraît détestable aujourd’hui sera banal dans dix ans » : Tacit dévoile un casque pour parler à ses agents IA sans être entendu",
-        "title_original": "« Ce qui paraît détestable aujourd’hui sera banal dans dix ans » : Tacit dévoile un casque pour parler à ses agents IA sans être entendu",
-        "summary_fr": "La start-up californienne Tacit a dévoilé un casque capable de transformer en texte des mots simplement articulés, sans que la voix ne soit utilisée. Une technologie encore au stade de la précommande, mais pour laquelle elle a déjà levé 93,5 millions de dollars.",
-        "url": "https://www.numerama.com/tech/2390277-ce-qui-parait-detestable-aujourdhui-sera-banal-dans-dix-ans-tacit-devoile-un-casque-pour-parler-a-ses-agents-ia-sans-etre-entendu.html",
-        "source": "Numerama",
-        "published_at": "2026-12-02T16:53:58+00:00",
-        "alert": false
-      },
-      {
-        "id": "42bb37b7cf42d760",
-        "topic": "ia",
-        "title_fr": "L’IA CellGemma a trouvé comment rendre des tumeurs résistantes attaquables, et n’importe quel labo peut l’utiliser",
-        "title_original": "L’IA CellGemma a trouvé comment rendre des tumeurs résistantes attaquables, et n’importe quel labo peut l’utiliser",
-        "summary_fr": "Google DeepMind a publié ce mardi 1er décembre CellGemma, un modèle d'IA ouvert qui prédit comment une cellule humaine réagit à un médicament ou à une modification génétique. En laboratoire, ses prédictions ont déjà rendu des cellules cancéreuses résistantes vulnérables à une immunothérapie.",
-        "url": "https://www.numerama.com/tech/2389591-lia-cellgemma-a-trouve-comment-rendre-des-tumeurs-resistantes-attaquables-et-nimporte-quel-labo-peut-lutiliser.html",
-        "source": "Numerama",
-        "published_at": "2026-12-02T16:29:37+00:00",
-        "alert": false
-      },
-      {
-        "id": "6a66afa091817e5a",
-        "topic": "ia",
-        "title_fr": "Instagram interdit les « contenus IA réalistes non étiquetés » dans les recommandations",
-        "title_original": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-        "summary_fr": "| Image : Meta Meta introduit de nouvelles règles pour aider les utilisateurs d'Instagram et de Facebook à éviter de voir dans leur fil d'actualité des contenus générés par l'IA qui n'ont pas été clairement identifiés comme tels. Dans le cadre des nouvelles modifications annoncées aujourd'hui, Meta déclare qu'elle étend ses exigences en matière d'étiquetage de l'IA aux images photoréalistes, tout en faisant en sorte que les « contenus réalistes générés par l'IA et non étiquetés » ne puissent pas apparaître dans les recommandations.",
-        "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "title_fr": "Les rumeurs d'une apocalypse du chiffrement par l'IA persistent",
+        "title_original": "Rumors of the encryption AI apocalypse keep coming",
+        "summary_fr": "Des normes de chiffrement plus avancées sont nécessaires « dès que possible », a déclaré un groupe composé de certaines des entreprises technologiques les plus puissantes au monde. Les rumeurs annonçant la fin du chiffrement ne semblent pas s'apaiser.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
         "source": "The Verge · IA",
-        "published_at": "2026-12-02T16:00:00+00:00",
+        "published_at": "2026-12-03T22:59:14+00:00",
         "alert": false
       },
       {
-        "id": "04fd5729b012e4c6",
+        "id": "62a6364748bf3626",
         "topic": "ia",
-        "title_fr": "Présentation de MolmoWeb 2 : faire progresser les agents Web visuels ouverts grâce à l’apprentissage par renforcement",
-        "title_original": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "title_fr": "OpenAI fait l'objet d'une plainte relative aux droits de l'homme concernant sa pollution climatique",
+        "title_original": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "summary_fr": "La plainte fait valoir qu’OpenAI « ne prend pas de mesures adéquates pour prévenir ou atténuer les atteintes aux droits de l’homme auxquelles ses activités et ses services contribuent par le biais du changement climatique ». Les projets de l'entreprise visant à augmenter la capacité de ses centres de données d'ici la fin de la décennie généreront autant de pollution climatique que l'Irlande et la Norvège réunies en un an, ce qui alimentera les catastrophes climatiques, affirment les associations.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "source": "The Verge · IA",
+        "published_at": "2026-12-03T20:22:46+00:00",
+        "alert": false
+      },
+      {
+        "id": "68c31709ce94f478",
+        "topic": "ia",
+        "title_fr": "Google propose un nouvel outil de création de jeux pour la « co-création » avec l'IA",
+        "title_original": "Google has a new game-making tool for ‘co-creation’ with AI",
+        "summary_fr": "Google affirme que des studios, notamment Ustwo (qui est distinct du développeur de Monument Valley, Ustwo Games) et Plai, ont déjà utilisé Pillowfort pour créer des jeux. Voici ce que Pillowfort propose aujourd'hui, selon Google : Commencez par un plan, vos propres créations graphiques, ou les deux : démarrez avec quelques questions guidées sur votre concept, vos mécanismes, votre joueur et votre style visuel, ou importez vos propres croquis dessinés à la main… Lire l'article complet sur The Verge.",
+        "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+        "source": "The Verge · IA",
+        "published_at": "2026-12-03T18:00:00+00:00",
+        "alert": false
+      },
+      {
+        "id": "9c94fff4d9893696",
+        "topic": "ia",
+        "title_fr": "Mon agent d’achat IA m’a laissé tomber lors du Black Friday",
+        "title_original": "My AI shopping agent failed me on Black Friday",
+        "summary_fr": "La promesse est que l'IA pourrait rechercher des articles, passer par le processus de paiement sur les sites des commerçants et finaliser les achats de manière autonome une fois qu'un utilisateur humain a approuvé la dépense. Le New York Times a rapporté que les commandes passées par des agents utilisant Link, un portefeuille numérique développé par Stripe, ont représenté des dépenses de… Lire l'article complet sur The Verge.",
+        "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+        "source": "The Verge · IA",
+        "published_at": "2026-12-03T17:42:52+00:00",
+        "alert": false
+      },
+      {
+        "id": "3c934b639cb78320",
+        "topic": "ia",
+        "title_fr": "LinkedIn compte toujours une multitude de publications sur l’IA",
+        "title_original": "LinkedIn still has a ton of AI posts",
+        "summary_fr": "Ceci malgré une politique annoncée en mai visant à limiter la visibilité des publications, commentaires et réponses de type « AI slop » sur sa plateforme, qu'elle définit comme « des contenus générés par l'IA, nécessitant peu d'efforts, qui peuvent sembler soignés en apparence, mais qui manquent de véritable originalité ou de substance ». Si vous ne savez pas si cela inclut les derniers conseils de carrière que vous avez vus sur la plateforme, voici la description faite par LinkedIn des contenus assistés par l'IA par rapport aux contenus « AI slop » : LinkedI… Lire l'article complet sur The Verge.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+        "source": "The Verge · IA",
+        "published_at": "2026-12-03T17:30:05+00:00",
+        "alert": false
+      },
+      {
+        "id": "e6e04a9b442adc42",
+        "topic": "ia",
+        "title_fr": "Molmo 3 : apporter une compréhension et un ancrage 3D à un modèle vision-langage ouvert",
+        "title_original": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
         "summary_fr": "",
-        "url": "https://huggingface.co/blog/allenai/molmoweb2",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
         "source": "Hugging Face Blog",
-        "published_at": "2026-12-02T15:59:23+00:00",
+        "published_at": "2026-12-03T15:55:32+00:00",
         "alert": false
       }
     ]
@@ -533,17 +399,17 @@
         "symbol": "^FCHI",
         "name": "CAC 40",
         "asset_type": "indice",
-        "last": 8376.37,
-        "var_1d": 0.21,
-        "var_5d": 3.3,
-        "var_1m": 2.43,
-        "var_ytd": 2.21,
-        "ma50": 8028.44,
-        "ma200": 8194.08,
-        "rsi14": 63.9,
+        "last": 8365.59,
+        "var_1d": 0.08,
+        "var_5d": 3.17,
+        "var_1m": 2.3,
+        "var_ytd": 2.08,
+        "ma50": 8028.23,
+        "ma200": 8194.03,
+        "rsi14": 63.5,
         "as_of": "2026-12-03",
         "explanations": [
-          "📅 Sur la séance : +0,21 % (en hausse, quasi stable).",
+          "📅 Sur la séance : +0,08 % (en hausse, quasi stable).",
           "📈 Tendance mitigée : les moyennes mobiles ne dessinent pas de direction claire.",
           "🌡️ RSI 64 : zone normale, pas d'excès particulier."
         ]
@@ -552,36 +418,36 @@
         "symbol": "^GSPC",
         "name": "S&P 500",
         "asset_type": "indice",
-        "last": 7401.26,
-        "var_1d": -0.04,
-        "var_5d": 2.78,
-        "var_1m": -1.86,
-        "var_ytd": 7.91,
-        "ma50": 7575.13,
-        "ma200": 7362.46,
-        "rsi14": 49.2,
-        "as_of": "2026-12-02",
+        "last": 7405.98,
+        "var_1d": 0.06,
+        "var_5d": 3.11,
+        "var_1m": -2.15,
+        "var_ytd": 7.98,
+        "ma50": 7569.13,
+        "ma200": 7365.08,
+        "rsi14": 49.5,
+        "as_of": "2026-12-03",
         "explanations": [
-          "📅 Sur la séance : -0,04 % (en baisse, quasi stable).",
+          "📅 Sur la séance : +0,06 % (en hausse, quasi stable).",
           "📈 Repli à court terme : le prix est repassé sous sa MM50 mais reste au-dessus de sa MM200 (tendance de fond encore positive).",
-          "🌡️ RSI 49 : élan neutre, ni euphorie ni panique."
+          "🌡️ RSI 50 : élan neutre, ni euphorie ni panique."
         ]
       },
       {
         "symbol": "CW8.PA",
         "name": "Amundi MSCI World (PEA)",
         "asset_type": "etf",
-        "last": 709.65,
-        "var_1d": 0.47,
-        "var_5d": 6.72,
-        "var_1m": 1.22,
-        "var_ytd": 16.96,
-        "ma50": 703.23,
+        "last": 708.86,
+        "var_1d": 0.36,
+        "var_5d": 6.6,
+        "var_1m": 1.1,
+        "var_ytd": 16.83,
+        "ma50": 703.22,
         "ma200": 670.25,
-        "rsi14": 56.2,
-        "as_of": "2026-12-03",
+        "rsi14": 55.9,
+        "as_of": "2026-12-02",
         "explanations": [
-          "📅 Sur la séance : +0,47 % (en hausse, mouvement modéré).",
+          "📅 Sur la séance : +0,36 % (en hausse, mouvement modéré).",
           "📈 Tendance haussière : le prix est au-dessus de sa moyenne à 50 jours ET à 200 jours (MM50 > MM200). Les acheteurs dominent depuis des mois.",
           "🌡️ RSI 56 : zone normale, pas d'excès particulier."
         ]
@@ -590,63 +456,63 @@
         "symbol": "MC.PA",
         "name": "LVMH",
         "asset_type": "action",
-        "last": 398.45,
-        "var_1d": 0.76,
-        "var_5d": 0.75,
-        "var_1m": -2.93,
-        "var_ytd": -36.02,
-        "ma50": 387.87,
-        "ma200": 444.12,
-        "rsi14": 55.1,
-        "as_of": "2026-12-03",
+        "last": 395.45,
+        "var_1d": -0.64,
+        "var_5d": 2.56,
+        "var_1m": -0.12,
+        "var_ytd": -36.5,
+        "ma50": 387.73,
+        "ma200": 444.84,
+        "rsi14": 53.0,
+        "as_of": "2026-12-02",
         "explanations": [
-          "📅 Sur la séance : +0,76 % (en hausse, mouvement modéré).",
+          "📅 Sur la séance : -0,64 % (en baisse, mouvement modéré).",
           "📈 Rebond fragile : le prix remonte au-dessus de sa MM50 mais reste sous sa MM200 (tendance de fond pas encore redressée).",
-          "🌡️ RSI 55 : zone normale, pas d'excès particulier."
+          "🌡️ RSI 53 : élan neutre, ni euphorie ni panique."
         ]
       },
       {
         "symbol": "TTE.PA",
         "name": "TotalEnergies",
         "asset_type": "action",
-        "last": 82.04,
-        "var_1d": -0.26,
-        "var_5d": 4.7,
-        "var_1m": 0.58,
-        "var_ytd": 51.38,
-        "ma50": 79.8,
-        "ma200": 75.07,
-        "rsi14": 59.2,
-        "as_of": "2026-12-03",
+        "last": 82.25,
+        "var_1d": 2.21,
+        "var_5d": 6.43,
+        "var_1m": -0.56,
+        "var_ytd": 51.77,
+        "ma50": 79.76,
+        "ma200": 74.97,
+        "rsi14": 60.3,
+        "as_of": "2026-12-02",
         "explanations": [
-          "📅 Sur la séance : -0,26 % (en baisse, quasi stable).",
+          "📅 Sur la séance : +2,21 % (en hausse, mouvement marqué).",
           "📈 Tendance haussière : le prix est au-dessus de sa moyenne à 50 jours ET à 200 jours (MM50 > MM200). Les acheteurs dominent depuis des mois.",
-          "🌡️ RSI 59 : zone normale, pas d'excès particulier."
+          "🌡️ RSI 60 : zone normale, pas d'excès particulier."
         ]
       },
       {
         "symbol": "AIR.PA",
         "name": "Airbus",
         "asset_type": "action",
-        "last": 202.95,
-        "var_1d": 0.17,
-        "var_5d": 4.7,
-        "var_1m": 1.42,
-        "var_ytd": 1.47,
-        "ma50": 195.09,
-        "ma200": 188.02,
-        "rsi14": 56.3,
-        "as_of": "2026-12-03",
+        "last": 202.6,
+        "var_1d": 6.4,
+        "var_5d": 6.63,
+        "var_1m": 4.8,
+        "var_ytd": 1.3,
+        "ma50": 194.92,
+        "ma200": 187.9,
+        "rsi14": 56.0,
+        "as_of": "2026-12-02",
         "explanations": [
-          "📅 Sur la séance : +0,17 % (en hausse, quasi stable).",
+          "📅 Sur la séance : +6,40 % (en hausse, forte secousse).",
           "📈 Tendance haussière : le prix est au-dessus de sa moyenne à 50 jours ET à 200 jours (MM50 > MM200). Les acheteurs dominent depuis des mois.",
           "🌡️ RSI 56 : zone normale, pas d'excès particulier."
         ]
       }
     ],
     "lesson": {
-      "title": "Les taux de la BCE",
-      "text": "Quand la banque centrale monte ses taux, emprunter coûte plus cher et la bourse a tendance à moins aimer ; quand elle les baisse, c'est souvent plutôt favorable."
+      "title": "La moyenne mobile (MM)",
+      "text": "La moyenne des prix sur N jours, qui lisse le « bruit ». La MM50 donne la tendance de quelques semaines, la MM200 la tendance de fond."
     }
   },
   "other": {},
@@ -664,20 +530,20 @@
       },
       "worker_encheres_it": {
         "status": "ok",
-        "raw_items": 10,
-        "new_items": 2
+        "raw_items": 11,
+        "new_items": 4
       },
       "worker_pc_grand_est": {
         "status": "ok",
-        "raw_items": 13,
-        "new_items": 9
+        "raw_items": 12,
+        "new_items": 1
       },
       "worker_tech_cyber": {
         "status": "ok",
-        "raw_items": 55,
-        "new_items": 42
+        "raw_items": 51,
+        "new_items": 39
       }
     },
-    "duplicates_skipped": 26
+    "duplicates_skipped": 31
   }
 }

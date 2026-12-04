@@ -3,8 +3,8 @@
   "worker": "worker_encheres_it",
   "category": "encheres",
   "description": "Enchères publiques de matériel informatique (Grand Est)",
-  "generated_at": "2026-12-03T10:22:54+01:00",
-  "duration_s": 1.5,
+  "generated_at": "2026-12-04T08:01:12+01:00",
+  "duration_s": 3.0,
   "status": "ok",
   "errors": [],
   "items": [
@@ -31,12 +31,34 @@
       }
     },
     {
-      "id": "75d41aa126ac0ab3",
-      "title": "Atelier JANIN à Nancy, Lorraine (attribué à). Paire de vi... - 89922913-235 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTJYLU45WlVQUk9rXzNkVG91b1FMblI2RmhXVTJBSENNSkpXV2tuVTFZdVUtQTNTbm0tbHZyM0FraVhlakVpT0VZbFJScE13SlBrVnFudG9hMFRYcGNBUTZ4ZFkxVHVaM0VhLXBJc3Vsb1EyNlJpd2FSWlVBamdTOFd2WUk3dDVuRDVvM3Q0QnhpMTlmQndTNEFwX3hJcFRReXpWcnZweS1OOG5IX1E?oc=5",
+      "id": "bd2212e47086a104",
+      "title": "Au 38 Rue Saubotte, 33540 Sauveterre-de-Guyenne : 1 vér... - 90162664-4 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1oyMHFmZHNmOVN1U0tDV2RibW1aelc5d09nN2JrN2lkcnM2QklQc3VCS3BlZ1VzRVpDcHpMSThxWkVvRXpBU2xQb1FBM1pFaDZmb1ozZHJBQlpsaEN6MWJCZnluYnNpNXk4bkxzb0EtZmp1QS1LVGE3VWxMVEVaSXlNMDVPQS0xZldwajR3V29KS09DTVk0MmI1aEs1LVVELWhuUnFWb015eEd2R0o4eGdodTZmbC1aOHB5UWNYQ1YtOGw0cnMwaG53?oc=5",
       "source": "Interencheres (RSS)",
-      "summary": "Atelier JANIN à Nancy, Lorraine (attribué à). Paire de vi... - 89922913-235 Interencheres",
-      "published_at": "2026-12-01T13:20:41+00:00",
+      "summary": "Au 38 Rue Saubotte, 33540 Sauveterre-de-Guyenne : 1 vér... - 90162664-4 Interencheres",
+      "published_at": "2026-12-02T07:27:00+00:00",
+      "region": "",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": null,
+        "organisme": "Interencheres",
+        "region_confirmee": false
+      }
+    },
+    {
+      "id": "e4c17a89e1b3fb07",
+      "title": "DAUM Nancy Grand vase balustre à col évasé et base circu... - 89927303-6 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEdmMkUzMWplNC1WNFhUR1BwY2tlTlFHR3d6aUdUY3gzM0FUN3BRdUhVWTI1eDZ0bFN3X3g3TThqQjlkUXZGeUozN1RTOTM4eUN4dHV2aVhodThfc3d5MGZBNEVZZmQwazBFS1BEOUNhQ2Z1YmNNOW54WEJoMzliNEhVTEdvWkItM0tDeHNuNm1fb1RvSWhKOE95MUcxRGc4LXM1YkwzN3lweHBCVTlMWVlTMmVvOEVGdi1v?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "DAUM Nancy Grand vase balustre à col évasé et base circu... - 89927303-6 Interencheres",
+      "published_at": "2026-12-03T20:32:40+00:00",
       "region": "Meurthe-et-Moselle (54)",
       "tags": [
         "enchères",
@@ -75,6 +97,28 @@
       }
     },
     {
+      "id": "b8fb64a159f7a621",
+      "title": "Ateliers Emile GALLE, Nancy - Lorraine (d'après). Clef de... - 89922876-199 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaTZ6clpwUmlvYWNDTnJoTUlmVkthTjBOZjdrSHFwZTFCVklySVdpdjlmRFloc3h5ZW5rdDNVQVl2em9CNGZ4VmlrSlhMVFJ6Q3J3LWNNa1pvTTEzWjlfLVlDY1FkUEk1TFhZVW00NlBtQ0huUFlBTTAycTRZUUdrNjVMXzFlb1NnQmY4TmVjN21jdVVvQlpkUzZEbnBicUJMRnRjRlBHeUx0Zm1IeFE?oc=5",
+      "source": "Interencheres (RSS)",
+      "summary": "Ateliers Emile GALLE, Nancy - Lorraine (d'après). Clef de... - 89922876-199 Interencheres",
+      "published_at": "2026-12-01T13:20:41+00:00",
+      "region": "Meurthe-et-Moselle (54)",
+      "tags": [
+        "enchères",
+        "rss"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "enchere",
+        "plateforme": "Interencheres",
+        "departement": "54",
+        "organisme": "Interencheres",
+        "region_confirmee": true
+      }
+    },
+    {
       "id": "87db8245b3d4b5cc",
       "title": "DAUM, Nancy - Lorraine. Très belle paire de tulipes Art N... - 89922878-201 - Interencheres",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQjdSbkthMGFoanVwT01Gb2lvRkxJWEhIb0FndGRpNmFXbnNIOVNWb0hVMXpmS2tGemYwdUdGRWVVdEwyNk9acTkwdy1UWFlPWDQyUGQzUWwxNV9Ya05NOHYwdENYODFlQW5hU2c3WEt4a3FwSm93cllmbUhpNVFFaXQyaTlrczJFbC1UeDg3QmJNS2RyMjlGaUxBUjVidkxVU2ZfMVZoQjNSd1o1WFE?oc=5",
@@ -97,12 +141,12 @@
       }
     },
     {
-      "id": "507a4349d2106f74",
-      "title": "DAUM NANCY vase quadrangulaire en pâte de verre givré, dé... - 90221816-59 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObThIcnJKQzFndUVsM3ZqakxBZElSZ043UjJPbXAwNlJXNHdGV0ZqX09EVVFWdS0wU3JRYkx2Z0tKajNxbzlyRVd4UUd4aWRFeGxKNjhNUTdlR0l6Y0dLNVlmYzU5VmhpMk1EdF9HX0lnX2x1MU9qX1FYalp2NVFqWmR3MFQwQ1ZvZldPdmlLRU50M2RQNGM3R2ZJNXIwM3J3dnc?oc=5",
+      "id": "713877ba1e7a0728",
+      "title": "GALLE - Nancy \"Anemone Coronaria\" Vase en verre multicouc... - 90256106-193 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ1pvSHNfTTI4QVUyOWdpUzYyREtMOEdObS1hNEhVb0FPNmNfcjllU2dhVWtZaU1TaWFUVC1CQXlOUlpDR0NvZ0JYQ3RJUWVrZnVJUUFNSmRScXd5THNJNFVoQWgtdTEwdThZYThTMkkwNkpOWVMwQU9udFFsNUpTTFJKcFNhRVh6Q0FlTU1aZzNqT2N1N2J1NlQ3MldQaWtTcXM1VTFfb0NqMGtoR1ZEM001Sk83dlptTVE?oc=5",
       "source": "Interencheres (RSS)",
-      "summary": "DAUM NANCY vase quadrangulaire en pâte de verre givré, dé... - 90221816-59 Interencheres",
-      "published_at": "2026-11-30T18:11:58+00:00",
+      "summary": "GALLE - Nancy \"Anemone Coronaria\" Vase en verre multicouc... - 90256106-193 Interencheres",
+      "published_at": "2026-12-03T18:38:06+00:00",
       "region": "Meurthe-et-Moselle (54)",
       "tags": [
         "enchères",
@@ -119,34 +163,12 @@
       }
     },
     {
-      "id": "ff82e53faa2a97a0",
-      "title": "DAUM, Nancy - Lorraine. Belle tulipe Art Nouveau à décor ... - 89922879-202 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUjRQaTJTenRjdFZnZGNYQzNKNHB0cGJzdm1Fb0o2V21SN2dJMWM4RDVvREtzTUJHTEdPU0ZyNkV5bm9wMjZRZE5ZRDZWNjFtNjNraWNQRndiaGx3dnRkb3BUOUJSeFRqb2JUX2NILXRjZnBJZEVRR0dzTXBiNnRQbWVWcG02dWNYaVlsODVtR0pqdmFNeWQ2SEtZZERqem1jSHI2azhmamZfZVZKWUE?oc=5",
+      "id": "fa552d0bc808f12c",
+      "title": "André DELATTE à Nancy Coupe sur talon en pâte de verre m... - 89927306-8 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORWZibFdYN1NkSkNLTmlCR0NLQTZTNEk0RWJVcjNMQW12YUptWlZjZmxRLUY2ZklsRC1LaFVoUmlIUzhoX3pYaTY2SlNveWlVUFBIbXFYUGQyWERxcFVfR0JxXzY2b0ltd1Ytel9KdVFNa3A4cnhzZGV3WXhrM0paVlViME1sbkdob3hPUHBCLXFhRVA4ajVjdE9iWFEyVHpFWWtnamd2c2hjRE1NMEpEaWpZcWNiaGFMS0Vn?oc=5",
       "source": "Interencheres (RSS)",
-      "summary": "DAUM, Nancy - Lorraine. Belle tulipe Art Nouveau à décor ... - 89922879-202 Interencheres",
-      "published_at": "2026-12-01T13:20:41+00:00",
-      "region": "Meurthe-et-Moselle (54)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "54",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
-      "id": "1aaffab98ae25be9",
-      "title": "Amalric WALTER (1870-1959), Nancy. Beau support de pendul... - 89922897-220 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnNsc2VXbWQ4andSdmltbUlYcUNzVXRUbV9oTW9Ga3loWlVoaW5UaDExMVZWVVhLZGlyRUxqRk9ZNC1XR0pCOG1tSldzWGQwMHFORWlrRjJOYWtWdEY3QlFmbFI3OXpPU0Q0eEY5UEsxWEFVaE1xWllxdjBmWHhnSm5wdDY3M3BIdURtUDFYV2hFNVBmdmo0c3NPQklMZWRKZGxkbm1rYkhxbkEzR3c?oc=5",
-      "source": "Interencheres (RSS)",
-      "summary": "Amalric WALTER (1870-1959), Nancy. Beau support de pendul... - 89922897-220 Interencheres",
-      "published_at": "2026-11-30T21:21:29+00:00",
+      "summary": "André DELATTE à Nancy Coupe sur talon en pâte de verre m... - 89927306-8 Interencheres",
+      "published_at": "2026-12-03T20:32:41+00:00",
       "region": "Meurthe-et-Moselle (54)",
       "tags": [
         "enchères",
@@ -212,7 +234,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVhheFBGVGg1WXNiVHNyQ2FpdnJoSjhkZGVGc0FOQjlVbjROdVdOeG9wX0Q4Tm9rNDN0eUlMNVpYaGRvSVVtWHZldmd0SWIyYUVnblk2ZE9OTW9aai1nQUMtc2psZEg3eWxEeUp3YjJpMjA3S0Z6NS1WMFh6eHVpZkVZV012aVdxd3UwVFhrNkk3YzM1NGxlZXVCenhOZmdGSEl1cVVodjl1cnYyank5b3RhNmttMU9xazlWaExyNWE5d1RkeWNKWHJVVFdSOTQ3V1RxRkpCY0IyTDE4?oc=5",
       "source": "Presse (RSS)",
       "summary": "VIDÉO - Les souvenirs du club de basket l'ESSM Le Portel vendus aux enchères ici.fr",
-      "published_at": "2026-11-25T05:30:03+00:00",
+      "published_at": "2026-11-25T08:00:00+00:00",
       "region": "",
       "tags": [
         "enchères",
