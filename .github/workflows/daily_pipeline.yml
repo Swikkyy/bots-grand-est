@@ -2,6 +2,8 @@ name: Daily Pipeline
 
 on:
   schedule:
+    # GitHub retarde ou perd parfois des déclenchements : on multiplie les tentatives (06h-09h UTC).
+    # Le job "guard" n'en laisse passer qu'une par jour, entre 8h et 11h heure de Paris.
     - cron: "11 6 * * 1-5"
     - cron: "41 6 * * 1-5"
     - cron: "11 7 * * 1-5"
