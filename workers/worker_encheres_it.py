@@ -19,7 +19,7 @@ from common.geo import detect_departement, region_label
 WORKER_NAME = "worker_encheres_it"
 CATEGORY = "encheres"
 
-SOURCES = [  # best-effort : adaptez les URLs si un site change
+SOURCES = [  # best-effort : Interencheres (403) et Agorastore (404) retirés, couverts par les RSS ci-dessous
     {"name": "Ventes Domaniales", "url": "https://www.encheres-domaine.gouv.fr/hermes/"},
 ]
 
