@@ -7,7 +7,7 @@ import time
 import traceback
 from datetime import date, datetime, timedelta
 
-from analyst import nlp, pedagogy
+from analyst import nlp
 from analyst.scoring import score_item
 from analyst.templates import build_pitch
 from common.base import now_iso, write_json_atomic
@@ -16,6 +16,7 @@ from config import settings as S
 
 MAX_PER_TOPIC = 8
 TOPICS = ("cyber", "hardware", "ia")
+RETIRED_CATEGORIES = {"bourse"}  # anciens fichiers data/raw éventuels : ignorés
 
 
 def load_json(path, default):
@@ -100,12 +101,13 @@ def run() -> dict:
 
     business, encheres, composants, other = [], [], [], {}
     tech_candidates = {t: [] for t in TOPICS}
-    assets = []
     seen_ids, new_history = set(), {}
     stats = {"by_worker": {}, "duplicates_skipped": 0}
 
     for p in payloads:
         w, cat = p["worker"], p["category"]
+        if cat in RETIRED_CATEGORIES:
+            continue
         stats["by_worker"][w] = {"status": p["status"], "raw_items": len(p["items"]), "new_items": 0}
         for item in p["items"]:
             iid = item["id"]
@@ -124,8 +126,6 @@ def run() -> dict:
             elif cat == "tech_cyber":
                 topic = item.get("data", {}).get("topic", "")
                 tech_candidates.setdefault(topic, []).append((item, record))
-            elif cat == "bourse":
-                assets.append(item["data"])
             else:
                 other.setdefault(cat, []).append(enrich_other(item))
                 if item.get("dedupe", True):
@@ -145,17 +145,12 @@ def run() -> dict:
     for lst in (business, encheres, composants):
         lst.sort(key=lambda x: x["score"], reverse=True)
 
-    for a in assets:
-        a["explanations"] = pedagogy.explain_asset(a)["lines"]
-
     brief = {
         "generated_at": now_iso(),
         "date": today.isoformat(),
         "business": {"opportunities": business, "encheres": encheres},
         "composants": composants,
         "tech": tech,
-        "bourse": {"weather": pedagogy.market_weather(assets), "assets": assets,
-                   "lesson": pedagogy.concept_of_the_day(today)} if assets else None,
         "other": other,
         "stats": stats,
     }
