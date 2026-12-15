@@ -1,38 +1,26 @@
 {
-  "started_at": "2026-12-15T08:01:07+01:00",
-  "finished_at": "2026-12-15T08:02:32+01:00",
+  "started_at": "2026-12-15T14:29:56+01:00",
+  "finished_at": "2026-12-15T14:30:20+01:00",
   "results": [
-    {
-      "worker": "worker_bourse",
-      "script": "workers/worker_bourse.py",
-      "status": "ok",
-      "returncode": 0,
-      "n_items": 6,
-      "errors": [],
-      "stderr_tail": "",
-      "duration_s": 1.8
-    },
     {
       "worker": "worker_composants_occasion",
       "script": "workers/worker_composants_occasion.py",
-      "status": "error",
-      "returncode": 1,
+      "status": "ok",
+      "returncode": 0,
       "n_items": 0,
-      "errors": [
-        "GN · pièces portables pro: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=batterie+OR+chargeur+OR+dalle+ThinkPad+OR+Latitude+OR+EliteBook+when%3A14d&hl=fr&gl=FR&ceid=FR:fr (Caused by ResponseError('too many 429 error responses'))"
-      ],
-      "stderr_tail": "[INFO][worker_composants_occasion] source facultative ignorée Dealabs · composants PC: 404 Client Error: Not Found for url: https://www.dealabs.com/rss/groupe/composants-pc\n[WARN][worker_composants_occasion] GN · pièces portables pro: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=batterie+OR+chargeur+OR+dalle+ThinkPad+OR+Latitude+OR+EliteBook+when%3A14d&hl=fr&gl=FR&ceid=FR:fr (Caused by ResponseError('too many 429 error responses'))\n",
-      "duration_s": 13.8
+      "errors": [],
+      "stderr_tail": "[INFO][worker_composants_occasion] source facultative ignorée Dealabs · composants PC: 404 Client Error: Not Found for url: https://www.dealabs.com/rss/groupe/composants-pc\n",
+      "duration_s": 3.0
     },
     {
       "worker": "worker_encheres_it",
       "script": "workers/worker_encheres_it.py",
       "status": "ok",
       "returncode": 0,
-      "n_items": 8,
+      "n_items": 7,
       "errors": [],
       "stderr_tail": "",
-      "duration_s": 2.8
+      "duration_s": 2.1
     },
     {
       "worker": "worker_pc_grand_est",
@@ -42,17 +30,17 @@
       "n_items": 13,
       "errors": [],
       "stderr_tail": "",
-      "duration_s": 84.9
+      "duration_s": 24.1
     },
     {
       "worker": "worker_tech_cyber",
       "script": "workers/worker_tech_cyber.py",
       "status": "ok",
       "returncode": 0,
-      "n_items": 40,
+      "n_items": 43,
       "errors": [],
       "stderr_tail": "",
-      "duration_s": 4.6
+      "duration_s": 5.1
     }
   ]
 }

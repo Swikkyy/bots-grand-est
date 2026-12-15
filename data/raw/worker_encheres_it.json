@@ -3,8 +3,8 @@
   "worker": "worker_encheres_it",
   "category": "encheres",
   "description": "Enchères publiques de matériel informatique (Grand Est)",
-  "generated_at": "2026-12-15T08:01:10+01:00",
-  "duration_s": 2.5,
+  "generated_at": "2026-12-15T14:29:58+01:00",
+  "duration_s": 1.9,
   "status": "ok",
   "errors": [],
   "items": [
@@ -141,34 +141,12 @@
       }
     },
     {
-      "id": "16047971ee14b3a3",
-      "title": "DAUM Nancy Suite de trois tulipes en verre marmoréen vi... - 90302094-241 - Interencheres",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVzZVSUxBX2hQR2wxUVdrcWZuWndrYlJUNldBa0kydTYzakM5NXM3N0ZLNGtlSUlCeGFuWElDTGZqOWRkWTBkZ1phVk5qS1BmMWU4Q3B0aDRXeGxsb2hybWJUN3llYkxCVHduY1BnaGI5NldMNmxVWGRZV0pJTjF2NnNXQmlEd2c3Z3hUZ2pNLS03ZVRIY3dyUy1Td1pweGxtbkFpTXZyOE9lMWpMdkxYdGVJelpmTzdIb09jZlFhOFNnTjBD?oc=5",
+      "id": "14a0b9b4bd4a80f1",
+      "title": "Ensemble informatique comprenant 2 UC DELL Optiplex 380, ... - 90264344-37 - Interencheres",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOb20zOC1uZ2FSa05rT0pzeGpQQXZmcVJ2Y1lPTW9GRnZLSkRNcGd4Z2lRZ3JOWU9zdXVLTm44eVh3cHdlUWVRSkNlSXpUTThWSjJJbHpwcFNwNWNsbU1mX2M5dDA2dW1mSFhXeEloQUVETmFxYi1GZlUteC1YamR1OFhFMkVueUd2a3pYaGIwcEJHTzR1R19kOV9GeU9IOUNUckstQm0tWm5aNGhTanJEdnRQQUV4RXRldWQta0dIM3lLZ2JvdEZjTTViS0Jlc1IxQnJPZDR2cVFaRjdVREN0eTVjU192S3NsaFZTVGJZVVVvOGRTZzNhMWo4b3JLZHRIT3JEbjRoejRkRFJpM2lSNUxmdlBaS3JrbGc?oc=5",
       "source": "Interencheres (RSS)",
-      "summary": "DAUM Nancy Suite de trois tulipes en verre marmoréen vi... - 90302094-241 Interencheres",
-      "published_at": "2026-12-14T21:50:19+00:00",
-      "region": "Meurthe-et-Moselle (54)",
-      "tags": [
-        "enchères",
-        "rss"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "enchere",
-        "plateforme": "Interencheres",
-        "departement": "54",
-        "organisme": "Interencheres",
-        "region_confirmee": true
-      }
-    },
-    {
-      "id": "06ebdd7f10757ba8",
-      "title": "LOT DE 7 UNITÉS CENTRALES HP Z420 - SANS DISQUE DUR - BON ÉTAT d'occasion aux enchères - Agorastore",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVpHVUNoRWtvQjdBczJWUTRfS2RnMHU2UkZnZlZOU25YWXgtR0M2cnpKbFU5R0dBQS04MGs2SnRYblNJVWlqZGNrdnNNZjRNMDlzQlVadUNwWTI3WWZmUTFqNVhRQkdFTklQVE03LUdBN0c4bFllZ2c1cklhWlo2QWd4X2dIMUdxcXE3LXhSX1J3YlI3TENodXVFenhLakprRDIzSHJjMWloNGwwbGNRMFg1SVdRMS1nM2c?oc=5",
-      "source": "Agorastore (RSS)",
-      "summary": "LOT DE 7 UNITÉS CENTRALES HP Z420 - SANS DISQUE DUR - BON ÉTAT d'occasion aux enchères Agorastore",
-      "published_at": "2026-11-26T11:07:25+00:00",
+      "summary": "Ensemble informatique comprenant 2 UC DELL Optiplex 380, ... - 90264344-37 Interencheres",
+      "published_at": "2026-12-15T01:15:00+00:00",
       "region": "",
       "tags": [
         "enchères",
@@ -178,9 +156,9 @@
       "dedupe": true,
       "data": {
         "kind": "enchere",
-        "plateforme": "Agorastore",
+        "plateforme": "Interencheres",
         "departement": null,
-        "organisme": "Agorastore",
+        "organisme": "Interencheres",
         "region_confirmee": false
       }
     }
