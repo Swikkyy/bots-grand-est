@@ -3,49 +3,11 @@
   "worker": "worker_composants_occasion",
   "category": "composants_occasion",
   "description": "Composants informatiques d'occasion / reconditionnés : offres, lots, baisses de prix",
-  "generated_at": "2026-12-04T08:01:12+01:00",
-  "duration_s": 3.4,
-  "status": "ok",
-  "errors": [],
-  "items": [
-    {
-      "id": "e4590ac8834b0509",
-      "title": "Un joueur achète un Gigabyte Aero X16 avec une RTX 5070 et 32 Go de RAM pour 535 € au lieu de 1 600 € grâce à une offre surprenante - La Crème Du Gaming",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdVFzU1VoeWFvMzhPUzRmM2RuZlJZVk1FOGtBY1NaUkppc1BLRTZvSk94LTBMbjkxaGYzNjZnSnFLQjRsR0JEa09OMXVnMXl5U2VtT2ZNN3RxakdzdmZfWmI2a0otOU1ZeVJRVDN2dUZrUmNsODZTOWVtZTF6LXFsd3ZrbmJ5U1hMMmltM2JwT2QxMnd0TWJYdENVVDB2bWJDVm81M2pZNWlZTnNkUEl6MmZPS1U3MHJEWktpNWtwMWJrT3BCODB3ZlRiM0p1bGpRVFJUNC1fMnJhVWUwLWk4X1NXOU11TFJSZ0QyVDJZenVESk40N1hiekNzMmZhWVdUMkxDVVFOalJfQUpmbGdtUWVB?oc=5",
-      "source": "La Crème Du Gaming",
-      "summary": "RAM · neuf · 535 € (-67 %) · 16.719 €/Go",
-      "published_at": "2026-12-01T14:00:48+00:00",
-      "region": "",
-      "tags": [
-        "composants",
-        "ram",
-        "neuf"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "composant",
-        "component": "RAM",
-        "condition": "neuf",
-        "quantity": null,
-        "discount_pct": 66.6,
-        "fleet_models": [],
-        "rare": false,
-        "price_eur": 535.0,
-        "old_price_eur": 1600.0,
-        "capacity_gb": 32.0,
-        "price_per_gb": 16.719,
-        "specs": {
-          "ddr": null,
-          "format": null,
-          "ecc": false
-        },
-        "interest_score": 7,
-        "interest_reasons": [
-          "+3 baisse de prix 67 %",
-          "+1 forte rotation en reconditionnement"
-        ]
-      }
-    }
-  ]
+  "generated_at": "2026-12-15T08:01:21+01:00",
+  "duration_s": 13.6,
+  "status": "error",
+  "errors": [
+    "GN · pièces portables pro: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=batterie+OR+chargeur+OR+dalle+ThinkPad+OR+Latitude+OR+EliteBook+when%3A14d&hl=fr&gl=FR&ceid=FR:fr (Caused by ResponseError('too many 429 error responses'))"
+  ],
+  "items": []
 }

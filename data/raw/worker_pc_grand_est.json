@@ -3,45 +3,70 @@
   "worker": "worker_pc_grand_est",
   "category": "business_pc",
   "description": "Opportunités de reprise/rachat de PC dans le Grand Est",
-  "generated_at": "2026-12-04T08:02:19+01:00",
-  "duration_s": 70.8,
+  "generated_at": "2026-12-15T08:02:32+01:00",
+  "duration_s": 84.6,
   "status": "ok",
   "errors": [],
   "items": [
     {
-      "id": "afcb9591ac6c4704",
-      "title": "5 RM — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602303517",
+      "id": "77052084f1742f59",
+      "title": "REALISATION ET LA MAINTENANCE D'UN DISPOSITIF DE MISE A DISPOSITION TEMPORAIRE DE MATERIELS INFORMATIQUES ET DE COMMUNICATION PERMETTANT DE REPONDRE A L'URGENCE - AVEC OPTION D'ACHAT, SAFE DEVICES",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119267",
+      "source": "BOAMP",
+      "summary": "Association Pleiades — REALISATION ET LA MAINTENANCE D'UN DISPOSITIF DE MISE A \r\nDISPOSITION TEMPORAIRE DE MATERIELS INFORMATIQUES ET DE COMMUNICATION \r\nPERMETTANT DE REPONDRE A L'URGENCE - AVEC OPTION D'ACHAT, SAFE DEVICES",
+      "published_at": "2026-12-11",
+      "region": "Marne (51)",
+      "tags": [
+        "boamp",
+        "marché public"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "boamp",
+        "organisme": "Association Pleiades",
+        "departement": "51",
+        "deadline": "2027-01-29T11:00:00+00:00",
+        "reference": "26-119267",
+        "type_marche": [
+          "SERVICES"
+        ]
+      }
+    },
+    {
+      "id": "8e6205aa3223d9de",
+      "title": "GP IMMOBILIER — Redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602402859",
       "source": "BODACC",
-      "summary": "Liquidation judiciaire · Troyes (10) · activité détectée: conseil",
-      "published_at": "2026-11-30",
+      "summary": "Redressement judiciaire · Torvilliers (10) · activité détectée: immobilier",
+      "published_at": "2026-12-15",
       "region": "Aube (10)",
       "tags": [
         "bodacc",
-        "liquidation judiciaire"
+        "redressement judiciaire"
       ],
       "lang": "fr",
       "dedupe": true,
       "data": {
         "kind": "bodacc",
-        "organisme": "5 RM",
-        "ville": "Troyes",
+        "organisme": "GP IMMOBILIER",
+        "ville": "Torvilliers",
         "departement": "10",
-        "procedure": "Liquidation judiciaire",
+        "procedure": "Redressement judiciaire",
         "activite": [
-          "conseil"
+          "immobilier"
         ],
         "tribunal": "Greffe du Tribunal de Commerce de Troyes"
       }
     },
     {
-      "id": "03e05d2461ad953b",
-      "title": "LORRIMO — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323528",
+      "id": "df38f9f9459d877e",
+      "title": "CATHYMAY SASU — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602403157",
       "source": "BODACC",
-      "summary": "Liquidation judiciaire · Champigneulles (54) · activité détectée: agence, conseil, immobilier",
-      "published_at": "2026-12-03",
-      "region": "Meurthe-et-Moselle (54)",
+      "summary": "Liquidation judiciaire · Sarreguemines (57) · activité détectée: formation",
+      "published_at": "2026-12-15",
+      "region": "Moselle (57)",
       "tags": [
         "bodacc",
         "liquidation judiciaire"
@@ -50,26 +75,24 @@
       "dedupe": true,
       "data": {
         "kind": "bodacc",
-        "organisme": "LORRIMO",
-        "ville": "Champigneulles",
-        "departement": "54",
+        "organisme": "CATHYMAY SASU",
+        "ville": "Sarreguemines",
+        "departement": "57",
         "procedure": "Liquidation judiciaire",
         "activite": [
-          "agence",
-          "conseil",
-          "immobilier"
+          "formation"
         ],
-        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+        "tribunal": "Greffe du Tribunal Judiciaire de Sarreguemines"
       }
     },
     {
-      "id": "7bd75dbb300be3b9",
-      "title": "TIZZY — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323558",
+      "id": "45d5ecc56e9d4c7a",
+      "title": "AC DERMA — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602403155",
       "source": "BODACC",
-      "summary": "Liquidation judiciaire · Nancy (54) · activité détectée: numérique",
-      "published_at": "2026-12-03",
-      "region": "Meurthe-et-Moselle (54)",
+      "summary": "Liquidation judiciaire · Forbach (57) · activité détectée: formation",
+      "published_at": "2026-12-15",
+      "region": "Moselle (57)",
       "tags": [
         "bodacc",
         "liquidation judiciaire"
@@ -78,24 +101,24 @@
       "dedupe": true,
       "data": {
         "kind": "bodacc",
-        "organisme": "TIZZY",
-        "ville": "Nancy",
-        "departement": "54",
+        "organisme": "AC DERMA",
+        "ville": "Forbach",
+        "departement": "57",
         "procedure": "Liquidation judiciaire",
         "activite": [
-          "numérique"
+          "formation"
         ],
-        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+        "tribunal": "Greffe du Tribunal Judiciaire de Sarreguemines"
       }
     },
     {
-      "id": "fd9d8d02b371e0f5",
-      "title": "DEVELEC54 — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323540",
+      "id": "330eebf5f6443164",
+      "title": "IMMORUN — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602394098",
       "source": "BODACC",
-      "summary": "Liquidation judiciaire · Nancy (54) · activité détectée: informatique",
-      "published_at": "2026-12-03",
-      "region": "Meurthe-et-Moselle (54)",
+      "summary": "Liquidation judiciaire · MAIZIÈRES-LES-METZ (57) · activité détectée: immobilier",
+      "published_at": "2026-12-13",
+      "region": "Moselle (57)",
       "tags": [
         "bodacc",
         "liquidation judiciaire"
@@ -104,50 +127,24 @@
       "dedupe": true,
       "data": {
         "kind": "bodacc",
-        "organisme": "DEVELEC54",
-        "ville": "Nancy",
-        "departement": "54",
+        "organisme": "IMMORUN",
+        "ville": "MAIZIÈRES-LES-METZ",
+        "departement": "57",
         "procedure": "Liquidation judiciaire",
-        "activite": [
-          "informatique"
-        ],
-        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
-      }
-    },
-    {
-      "id": "7a05b482f64e7954",
-      "title": "TINE IMMO — Redressement judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323526",
-      "source": "BODACC",
-      "summary": "Redressement judiciaire · Nancy (54) · activité détectée: immobilier",
-      "published_at": "2026-12-03",
-      "region": "Meurthe-et-Moselle (54)",
-      "tags": [
-        "bodacc",
-        "redressement judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "TINE IMMO",
-        "ville": "Nancy",
-        "departement": "54",
-        "procedure": "Redressement judiciaire",
         "activite": [
           "immobilier"
         ],
-        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+        "tribunal": "Greffe du Tribunal Judiciaire de Metz"
       }
     },
     {
-      "id": "191b33a481a53e5d",
-      "title": "ZENIUM — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323559",
+      "id": "a1f9761648957239",
+      "title": "JOBFIRST FRANCE — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602394099",
       "source": "BODACC",
-      "summary": "Liquidation judiciaire · Houdemont (54) · activité détectée: ingénierie",
-      "published_at": "2026-12-03",
-      "region": "Meurthe-et-Moselle (54)",
+      "summary": "Liquidation judiciaire · METZ (57) · activité détectée: agence",
+      "published_at": "2026-12-13",
+      "region": "Moselle (57)",
       "tags": [
         "bodacc",
         "liquidation judiciaire"
@@ -156,24 +153,24 @@
       "dedupe": true,
       "data": {
         "kind": "bodacc",
-        "organisme": "ZENIUM",
-        "ville": "Houdemont",
-        "departement": "54",
+        "organisme": "JOBFIRST FRANCE",
+        "ville": "METZ",
+        "departement": "57",
         "procedure": "Liquidation judiciaire",
         "activite": [
-          "ingénierie"
+          "agence"
         ],
-        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+        "tribunal": "Greffe du Tribunal Judiciaire de Metz"
       }
     },
     {
-      "id": "3c4e6f457be508a9",
-      "title": "RED-E-GROUP — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323554",
+      "id": "6fdff29ec2e34115",
+      "title": "NAV CONCEPT — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602383398",
       "source": "BODACC",
-      "summary": "Liquidation judiciaire · Nancy (54) · activité détectée: conseil",
-      "published_at": "2026-12-03",
-      "region": "Meurthe-et-Moselle (54)",
+      "summary": "Liquidation judiciaire · Neufgrange (57) · activité détectée: conseil",
+      "published_at": "2026-12-11",
+      "region": "Moselle (57)",
       "tags": [
         "bodacc",
         "liquidation judiciaire"
@@ -182,122 +179,155 @@
       "dedupe": true,
       "data": {
         "kind": "bodacc",
-        "organisme": "RED-E-GROUP",
-        "ville": "Nancy",
-        "departement": "54",
+        "organisme": "NAV CONCEPT",
+        "ville": "Neufgrange",
+        "departement": "57",
         "procedure": "Liquidation judiciaire",
         "activite": [
           "conseil"
         ],
-        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
+        "tribunal": "Greffe du Tribunal Judiciaire de Sarreguemines"
       }
     },
     {
-      "id": "1937edc63da5a7ca",
-      "title": "AVISIOTIS — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323538",
+      "id": "2326730a8223822c",
+      "title": "MANUFACTURE L.A.B. — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602403492",
       "source": "BODACC",
-      "summary": "Liquidation judiciaire · Heillecourt (54) · activité détectée: informatique",
-      "published_at": "2026-12-03",
-      "region": "Meurthe-et-Moselle (54)",
-      "tags": [
-        "bodacc",
-        "liquidation judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "AVISIOTIS",
-        "ville": "Heillecourt",
-        "departement": "54",
-        "procedure": "Liquidation judiciaire",
-        "activite": [
-          "informatique"
-        ],
-        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
-      }
-    },
-    {
-      "id": "090396641443532a",
-      "title": "FUTURE IS DATA FRANCE — Liquidation judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323546",
-      "source": "BODACC",
-      "summary": "Liquidation judiciaire · Nancy (54) · activité détectée: bureau, formation",
-      "published_at": "2026-12-03",
-      "region": "Meurthe-et-Moselle (54)",
-      "tags": [
-        "bodacc",
-        "liquidation judiciaire"
-      ],
-      "lang": "fr",
-      "dedupe": true,
-      "data": {
-        "kind": "bodacc",
-        "organisme": "FUTURE IS DATA FRANCE",
-        "ville": "Nancy",
-        "departement": "54",
-        "procedure": "Liquidation judiciaire",
-        "activite": [
-          "bureau",
-          "formation"
-        ],
-        "tribunal": "Greffe du Tribunal des Activités Economiques de Nancy"
-      }
-    },
-    {
-      "id": "bc21839b605c4104",
-      "title": "EX PROFESSO AGENCEMENT — Redressement judiciaire",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602303813",
-      "source": "BODACC",
-      "summary": "Redressement judiciaire · HOERDT (67) · activité détectée: agence",
-      "published_at": "2026-11-30",
+      "summary": "Liquidation judiciaire · STRASBOURG (67) · activité détectée: conseil",
+      "published_at": "2026-12-15",
       "region": "Bas-Rhin (67)",
       "tags": [
         "bodacc",
-        "redressement judiciaire"
+        "liquidation judiciaire"
       ],
       "lang": "fr",
       "dedupe": true,
       "data": {
         "kind": "bodacc",
-        "organisme": "EX PROFESSO AGENCEMENT",
-        "ville": "HOERDT",
+        "organisme": "MANUFACTURE L.A.B.",
+        "ville": "STRASBOURG",
         "departement": "67",
-        "procedure": "Redressement judiciaire",
+        "procedure": "Liquidation judiciaire",
         "activite": [
-          "agence"
+          "conseil"
         ],
         "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
       }
     },
     {
-      "id": "507ed951d47c9cca",
-      "title": "L’étrange seconde vie de Surcouf après sa faillite - Le Quotidien des Entreprises",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazR1SkdwWmMtalFDZkxRa25sTG9nbUhkVnlDX1hDdGM3MEFLZTQ0LVBYSU1WYndadjlYQ1k2a0N0XzR6WUtERVI0bVhIbzFveEt4WDRqaFRITkUta3g2SmtWNUlRTEtyQnlOX3lrNDZlNHl5NTFidnl6Ni1EcXhKeXpJQXBPUlpBajBoX3JGTzFwejVPVTlabGh0Z2FtVFRhcmFyTE1R?oc=5",
-      "source": "RSS · Le Quotidien des Entreprises",
-      "summary": "L’étrange seconde vie de Surcouf après sa faillite Le Quotidien des Entreprises",
-      "published_at": "2026-12-03T07:31:00+00:00",
-      "region": "",
+      "id": "828632a45b1ea0f2",
+      "title": "WAKE-UP STUDIO — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602403499",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · STRASBOURG (67) · activité détectée: conseil",
+      "published_at": "2026-12-15",
+      "region": "Bas-Rhin (67)",
       "tags": [
-        "rss",
-        "presse"
+        "bodacc",
+        "liquidation judiciaire"
       ],
       "lang": "fr",
       "dedupe": true,
       "data": {
-        "kind": "news",
-        "organisme": "Le Quotidien des Entreprises",
-        "departement": null
+        "kind": "bodacc",
+        "organisme": "WAKE-UP STUDIO",
+        "ville": "STRASBOURG",
+        "departement": "67",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "conseil"
+        ],
+        "tribunal": "Greffe du Tribunal Judiciaire de Strasbourg"
       }
     },
     {
-      "id": "d7041a9371d77ba0",
-      "title": "Liquidation de NovAsco : les salariés licenciés entrent en procédure contre l'investisseur Greybull au printemps 2027 - ici.fr",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdEtXUmkxcVdZVUFqVmxXYkZSRXhneEgyY290aVpZUjBMU2xHZzJESVh2Xzlya2JLSTZkSklLaUZxT2NNQUpaRFRPMTNzb29ucmlrYU9mdnNCalhQUmtaNE5KS29Lb0h0ZTUtblY4OHFfNmdHX3FMVWpYNmlVclc2ZlIzSklBb0xyc2ZXSnhKcDk1dHhLYkc3SkkxZTdLbzVFQzZPSEx4R0FlWS1jRDR4M21RTGpBOEhaQm5UbmFTd080QkJGYlJiejJzMmVKQmE5ZEdNNWxPRHB2TWE1XzFvdXhqbUdqNEZBVmJFOUhLeXlEdUloZ21jQ1JUdjdxcGM4N0V1NDBNV1N0UGZpcFJuNDBBY2xRTV9vX2VscEtmcVAtZmFCX1E?oc=5",
-      "source": "RSS · ici.fr",
-      "summary": "Liquidation de NovAsco : les salariés licenciés entrent en procédure contre l'investisseur Greybull au printemps 2027 ici.fr",
-      "published_at": "2026-12-04T06:32:30+00:00",
+      "id": "d5a90cc48f9b55e7",
+      "title": "KorpMédia SAS — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602394533",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Epinal (88) · activité détectée: communication",
+      "published_at": "2026-12-13",
+      "region": "Vosges (88)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "KorpMédia SAS",
+        "ville": "Epinal",
+        "departement": "88",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "communication"
+        ],
+        "tribunal": "Greffe du Tribunal de Commerce d'Epinal"
+      }
+    },
+    {
+      "id": "76c5d509b7b95187",
+      "title": "GRAND EST INFORMATIQUE — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602394528",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Escles (88) · activité détectée: conseil, informatique, logiciel",
+      "published_at": "2026-12-13",
+      "region": "Vosges (88)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "GRAND EST INFORMATIQUE",
+        "ville": "Escles",
+        "departement": "88",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "conseil",
+          "informatique",
+          "logiciel"
+        ],
+        "tribunal": "Greffe du Tribunal de Commerce d'Epinal"
+      }
+    },
+    {
+      "id": "1f50c5fb8216916c",
+      "title": "SYNAPSE CONSEIL — Liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602394545",
+      "source": "BODACC",
+      "summary": "Liquidation judiciaire · Gérardmer (88) · activité détectée: conseil",
+      "published_at": "2026-12-13",
+      "region": "Vosges (88)",
+      "tags": [
+        "bodacc",
+        "liquidation judiciaire"
+      ],
+      "lang": "fr",
+      "dedupe": true,
+      "data": {
+        "kind": "bodacc",
+        "organisme": "SYNAPSE CONSEIL",
+        "ville": "Gérardmer",
+        "departement": "88",
+        "procedure": "Liquidation judiciaire",
+        "activite": [
+          "conseil"
+        ],
+        "tribunal": "Greffe du Tribunal de Commerce d'Epinal"
+      }
+    },
+    {
+      "id": "1e9b38203fb8b31e",
+      "title": "De la success-story au redressement judiciaire : après 45 ans de règne, Gifi et ses 5 300 salariés attendent encore un repreneur - France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNbkFab0tOckh6S3VIUnMwNldkcC1pZDZmXzN3Vk1fMUVNQWJXcWxuMjl2RWtPUERJWXBYNnh3dnhMZjM3WTBJeVoybm5jaGlBSTNvcVU5V0UzLWlLVTlDdmxYYmxrZXdXNVAtQ2dLMGNaOGtIWHBiSV81eko0aDZKMUtzZWNMeGZ6bnZxYU5fOEk1RnVVQTRvdU05NWd5RzNIaTdNc19na2l6a2JpQU5hVEJES3hnM19tU0xKWUlQQ0RLaHZfUkJKZlJBeS15NEhwcFE4MGNQbm1IWmRJejBGdkpoREdTcGdfQ1RmNnJsM2lUMmFzUVY1ZjhrM0xFVU1oM3BZS3hyaWNxVUFIWlFVZGJ2dnJQbTBsUWViaEUtQTVBNkd6bl9MN2R3UzJVUk9Ud0VlS3poOUdjRU0?oc=5",
+      "source": "RSS · France 3 Régions",
+      "summary": "De la success-story au redressement judiciaire : après 45 ans de règne, Gifi et ses 5 300 salariés attendent encore un repreneur France 3 Régions",
+      "published_at": "2026-12-14T05:50:01+00:00",
       "region": "",
       "tags": [
         "rss",
@@ -307,7 +337,7 @@
       "dedupe": true,
       "data": {
         "kind": "news",
-        "organisme": "ici.fr",
+        "organisme": "France 3 Régions",
         "departement": null
       }
     }
