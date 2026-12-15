@@ -58,11 +58,12 @@ def run_url() -> str | None:
 def build_header(brief, now):
     biz = brief["business"]
     n_opp = len(biz["opportunities"]) + len(biz["encheres"])
+    n_comp = len(brief.get("composants") or [])
     n_tech = sum(len(v) for v in brief["tech"].values())
     return {"title": f"☀️ Briefing du {fr_date(now)}", "color": PURPLE,
             "description": (f"🏢 **{n_opp}** nouvelle(s) opportunité(s) PC / enchères\n"
-                            f"🛰️ **{n_tech}** info(s) Tech & Cyber\n"
-                            f"📊 Bourse : {brief['bourse']['weather']['emoji'] + ' ' + brief['bourse']['weather']['label'] if brief.get('bourse') else 'indisponible'}")}
+                            f"🔧 **{n_comp}** offre(s) composants occasion / reconditionné\n"
+                            f"🛰️ **{n_tech}** info(s) Tech & Cyber")}
 
 
 def opp_line(o):
@@ -96,11 +97,14 @@ def build_business(brief):
     return embeds
 
 
+def fmt_num(x, nd: int = 2) -> str:
+    return format(x, f",.{nd}f").replace(",", "§").replace(".", ",").replace("§", " ")
+
+
 def build_composants(brief):
     items = brief.get("composants") or []
     if not items:
         return []
-    from analyst.pedagogy import fmt_num
     lines = []
     for c in items[:8]:
         bits = []
@@ -135,27 +139,9 @@ def build_tech(brief):
     return embeds
 
 
-def build_bourse(brief):
-    b = brief.get("bourse")
-    if not b:
-        return [{"title": "3️⃣ Météo Bourse", "color": GOLD, "description": "Données de marché indisponibles aujourd'hui."}]
-    w = b["weather"]
-    fields = []
-    for a in b["assets"]:
-        from analyst.pedagogy import fmt_num, fmt_pct
-        name = cut(f"{a['name']} — {fmt_num(a.get('last'))} ({fmt_pct(a.get('var_1d'))})", 250)
-        fields.append({"name": name, "value": cut("\n".join(a.get("explanations", [])) or "n/d", 1000), "inline": False})
-    lesson = b["lesson"]
-    return [
-        {"title": f"3️⃣ {w['emoji']} Météo Bourse : {w['label']}", "description": w["text"], "color": GOLD,
-         "fields": fields[:6], "footer": {"text": "Information pédagogique, pas un conseil en investissement."}},
-        {"title": f"🎓 Leçon du jour : {lesson['title']}", "description": lesson["text"], "color": GOLD},
-    ]
-
-
 def build_brief_embeds(brief, now, manager_errors):
     embeds = [build_header(brief, now)]
-    for name, fn in (("business", build_business), ("composants", build_composants), ("tech", build_tech), ("bourse", build_bourse)):
+    for name, fn in (("business", build_business), ("composants", build_composants), ("tech", build_tech)):
         try:
             embeds += fn(brief)
         except Exception as exc:  # noqa: BLE001
